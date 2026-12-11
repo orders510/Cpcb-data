@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "sample": true,
+    "generatedAt": "2026-12-11T14:00:00.000Z"
+  },
+  "builds": [
+    {
+      "id": "entry-gaming",
+      "name": "Entry gaming",
+      "tagline": "1080p games at comfortable settings.",
+      "useCase": "gaming",
+      "budgetMax": 1000,
+      "partIds": [
+        "cpu-r5-7600",
+        "mb-b650m",
+        "gpu-rtx-4060",
+        "ram-16-ddr5",
+        "ssd-1tb",
+        "cooler-included",
+        "psu-550",
+        "case-matx"
+      ]
+    },
+    {
+      "id": "mid-gaming",
+      "name": "Mid-range gaming",
+      "tagline": "1440p in most current games.",
+      "useCase": "gaming",
+      "budgetMax": 1600,
+      "partIds": [
+        "cpu-r5-9600x",
+        "mb-b650",
+        "gpu-rtx-5070",
+        "ram-32-ddr5",
+        "ssd-2tb",
+        "cooler-tower",
+        "psu-750",
+        "case-atx"
+      ]
+    },
+    {
+      "id": "high-gaming",
+      "name": "High-end gaming",
+      "tagline": "High settings, with room for a large graphics card.",
+      "useCase": "gaming",
+      "budgetMax": 2500,
+      "partIds": [
+        "cpu-r7-7800x3d",
+        "mb-b850",
+        "gpu-rtx-5070ti",
+        "ram-32-ddr5",
+        "ssd-2tb",
+        "cooler-240",
+        "psu-850",
+        "case-air"
+      ]
+    },
+    {
+      "id": "streaming",
+      "name": "Streaming and creation",
+      "tagline": "Play, record, and edit on one PC.",
+      "useCase": "streaming",
+      "budgetMax": 1800,
+      "partIds": [
+        "cpu-r7-9700x",
+        "mb-b650",
+        "gpu-rtx-5070",
+        "ram-32-ddr5",
+        "ssd-2tb",
+        "cooler-tower",
+        "psu-750",
+        "case-atx"
+      ]
+    },
+    {
+      "id": "workstation",
+      "name": "Workstation",
+      "tagline": "More cores and memory for heavy projects.",
+      "useCase": "workstation",
+      "budgetMax": 2500,
+      "partIds": [
+        "cpu-r9-9900x",
+        "mb-x870",
+        "gpu-rtx-5070",
+        "ram-64-ddr5",
+        "ssd-4tb",
+        "cooler-360",
+        "psu-850",
+        "case-air"
+      ]
+    }
+  ]
+}

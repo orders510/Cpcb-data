@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-11T17:12:07.000Z"
+    "generatedAt": "2026-12-11T19:07:24.000Z"
   },
   "categories": [
     {
@@ -67,7 +67,8 @@
             "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/674517/amd-ryzen-5-7600-raphael-am5-38ghz-6-core-boxed-processor-wraith-stealth-cooler-included"
+        "retailerUrl": "https://www.microcenter.com/product/674517/amd-ryzen-5-7600-raphael-am5-38ghz-6-core-boxed-processor-wraith-stealth-cooler-included",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "socket": "AM5",
       "drawWatts": 65,
@@ -94,7 +95,8 @@
             "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included"
+        "retailerUrl": "https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "socket": "AM5",
       "drawWatts": 65,
@@ -119,7 +121,8 @@
             "price": 348
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1753575-REG/amd_100_100000910wof_ryzen_7_7800x3d_4_2.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1753575-REG/amd_100_100000910wof_ryzen_7_7800x3d_4_2.html",
+        "retailer": "B&H Photo"
       },
       "socket": "AM5",
       "drawWatts": 120,
@@ -145,7 +148,8 @@
             "price": 239.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included"
+        "retailerUrl": "https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "socket": "AM5",
       "drawWatts": 65,
@@ -171,7 +175,8 @@
             "price": 309.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/682198/amd-ryzen-9-9900x-granite-ridge-am5-440ghz-12-core-boxed-processor-heatsink-not-included"
+        "retailerUrl": "https://www.microcenter.com/product/682198/amd-ryzen-9-9900x-granite-ridge-am5-440ghz-12-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "socket": "AM5",
       "drawWatts": 120,
@@ -198,7 +203,8 @@
             "price": 244.97
           }
         ],
-        "retailerUrl": "https://www.amazon.com/dp/B0CGJ9STNF"
+        "retailerUrl": "https://www.amazon.com/dp/B0CGJ9STNF",
+        "retailer": "Amazon"
       },
       "socket": "LGA1700",
       "drawWatts": 150,
@@ -224,7 +230,8 @@
             "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/681099/gigabyte-b650m-gaming-plus-wifi-amd-am5-microatx-motherboard"
+        "retailerUrl": "https://www.microcenter.com/product/681099/gigabyte-b650m-gaming-plus-wifi-amd-am5-microatx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "socket": "AM5",
       "ramType": "DDR5",
@@ -251,7 +258,8 @@
             "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/dp/B0BHCCNSRH"
+        "retailerUrl": "https://www.amazon.com/dp/B0BHCCNSRH",
+        "retailer": "Amazon"
       },
       "socket": "AM5",
       "ramType": "DDR5",
@@ -278,7 +286,8 @@
             "price": 221.54
           }
         ],
-        "retailerUrl": "https://www.amazon.com/dp/B0DPLPLR88"
+        "retailerUrl": "https://www.amazon.com/dp/B0DPLPLR88",
+        "retailer": "Amazon"
       },
       "socket": "AM5",
       "ramType": "DDR5",
@@ -304,7 +313,8 @@
             "price": 248.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/685520/gigabyte-x870-aorus-elite-wifi7-amd-am5-atx-motherboard"
+        "retailerUrl": "https://www.microcenter.com/product/685520/gigabyte-x870-aorus-elite-wifi7-amd-am5-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "socket": "AM5",
       "ramType": "DDR5",
@@ -331,7 +341,8 @@
             "price": 169.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1757906-REG/asus_tuf_gaming_b760_plus_wifi.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1757906-REG/asus_tuf_gaming_b760_plus_wifi.html",
+        "retailer": "B&H Photo"
       },
       "socket": "LGA1700",
       "ramType": "DDR5",
@@ -357,7 +368,8 @@
             "price": 108.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/670067/msi-b760m-p-pro-intel-lga-1700-microatx-motherboard"
+        "retailerUrl": "https://www.microcenter.com/product/670067/msi-b760m-p-pro-intel-lga-1700-microatx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "socket": "LGA1700",
       "ramType": "DDR4",
@@ -383,7 +395,8 @@
             "price": 399
           }
         ],
-        "retailerUrl": "https://www.walmart.com/ip/MSI-GeForce-RTX-5050-8G-SHADOW-2X-OC-Graphics-Card-8GB-GDDR6-DPx3-HDMIx1-DLSS-4/17267771307"
+        "retailerUrl": "https://www.walmart.com/ip/MSI-GeForce-RTX-5050-8G-SHADOW-2X-OC-Graphics-Card-8GB-GDDR6-DPx3-HDMIx1-DLSS-4/17267771307",
+        "retailer": "Walmart"
       },
       "drawWatts": 130,
       "lengthMm": 240
@@ -409,7 +422,8 @@
             "price": 449
           }
         ],
-        "retailerUrl": "https://www.walmart.com/ip/PNY-GeForce-RTX-5060-8GB-Overclocked-Dual-Fan-GPU-DLSS-4/16262604019"
+        "retailerUrl": "https://www.walmart.com/ip/PNY-GeForce-RTX-5060-8GB-Overclocked-Dual-Fan-GPU-DLSS-4/16262604019",
+        "retailer": "Walmart"
       },
       "drawWatts": 145,
       "lengthMm": 250
@@ -434,7 +448,8 @@
             "price": 969
           }
         ],
-        "retailerUrl": "https://www.walmart.com/ip/PNY-GeForce-RTX-5070-Overclocked-Triple-Fan-Graphics-DLSS-4/15371260951"
+        "retailerUrl": "https://www.walmart.com/ip/PNY-GeForce-RTX-5070-Overclocked-Triple-Fan-Graphics-DLSS-4/15371260951",
+        "retailer": "Walmart"
       },
       "drawWatts": 250,
       "lengthMm": 304
@@ -460,7 +475,8 @@
             "price": 1599
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1875968-REG/asus_prime_rtx5070ti_o16ging_geforce_rtx_5070_ti.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1875968-REG/asus_prime_rtx5070ti_o16ging_geforce_rtx_5070_ti.html",
+        "retailer": "B&H Photo"
       },
       "drawWatts": 300,
       "lengthMm": 304
@@ -484,7 +500,8 @@
             "price": 1199.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1872846-REG/asus_tuf_rx9070xt_o16g_gaming_radeon_rx_9070_xt.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1872846-REG/asus_tuf_rx9070xt_o16g_gaming_radeon_rx_9070_xt.html",
+        "retailer": "B&H Photo"
       },
       "drawWatts": 304,
       "lengthMm": 330
@@ -509,7 +526,8 @@
             "price": 294.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/2006539-REG/corsair_cmh16gx5m1d6000z38w_vengeance_rgb_16gb_ddr5.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/2006539-REG/corsair_cmh16gx5m1d6000z38w_vengeance_rgb_16gb_ddr5.html",
+        "retailer": "B&H Photo"
       },
       "ramType": "DDR5",
       "capacityGb": 16
@@ -536,7 +554,8 @@
             "price": 586.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1942117-REG/corsair_cmk32gx5f6000c36_vengeance_ddr5_32gb_black.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1942117-REG/corsair_cmk32gx5f6000c36_vengeance_ddr5_32gb_black.html",
+        "retailer": "B&H Photo"
       },
       "ramType": "DDR5",
       "capacityGb": 32
@@ -561,7 +580,8 @@
             "price": 999.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1942119-REG/corsair_cmk64gx5d6000z40_vengeance_ddr5_64gb_gray.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1942119-REG/corsair_cmk64gx5d6000z40_vengeance_ddr5_64gb_gray.html",
+        "retailer": "B&H Photo"
       },
       "ramType": "DDR5",
       "capacityGb": 64
@@ -586,7 +606,8 @@
             "price": 399.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/616299/corsair-vengeance-lpx-32gb-%282-x-16gb%29-ddr4-3200-pc4-25600-cl16-dual-channel-desktop-memory-kit-cmk32gx4m2e3200-black"
+        "retailerUrl": "https://www.microcenter.com/product/616299/corsair-vengeance-lpx-32gb-%282-x-16gb%29-ddr4-3200-pc4-25600-cl16-dual-channel-desktop-memory-kit-cmk32gx4m2e3200-black",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "ramType": "DDR4",
       "capacityGb": 32
@@ -613,7 +634,8 @@
             "price": 229.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/686632/samsung-990-evo-plus-1tb"
+        "retailerUrl": "https://www.microcenter.com/product/686632/samsung-990-evo-plus-1tb",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "capacityGb": 1000
     },
@@ -639,7 +661,8 @@
             "price": 379.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1855150-REG/samsung_mz_v9s2t0b_am_2tb_990_evo_plus.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1855150-REG/samsung_mz_v9s2t0b_am_2tb_990_evo_plus.html",
+        "retailer": "B&H Photo"
       },
       "capacityGb": 2000
     },
@@ -664,7 +687,8 @@
             "price": 899.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/682896/wd-black-sn850x-4tb-112l-bics5-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd"
+        "retailerUrl": "https://www.microcenter.com/product/682896/wd-black-sn850x-4tb-112l-bics5-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "capacityGb": 4000
     },
@@ -717,7 +741,8 @@
             "price": 49.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/704460/thermalright-peerless-assassin-120-se-cpu-air-cooler"
+        "retailerUrl": "https://www.microcenter.com/product/704460/thermalright-peerless-assassin-120-se-cpu-air-cooler",
+        "retailer": "Micro Center"
       },
       "sockets": [
         "AM5",
@@ -746,7 +771,8 @@
             "price": 111.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/697190/arctic-liquid-freezer-iii-pro-240mm-all-in-one-liquid-cpu-cooling-kit-black"
+        "retailerUrl": "https://www.microcenter.com/product/697190/arctic-liquid-freezer-iii-pro-240mm-all-in-one-liquid-cpu-cooling-kit-black",
+        "retailer": "Micro Center"
       },
       "sockets": [
         "AM5",
@@ -775,7 +801,8 @@
             "price": 119.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/695239/arctic-liquid-freezer-iii-pro-360mm-all-in-one-liquid-cpu-cooling-kit-black"
+        "retailerUrl": "https://www.microcenter.com/product/695239/arctic-liquid-freezer-iii-pro-360mm-all-in-one-liquid-cpu-cooling-kit-black",
+        "retailer": "Micro Center"
       },
       "sockets": [
         "AM5",
@@ -803,7 +830,8 @@
             "price": 49.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/699577/lian-li-rb550-550-watt-80-plus-bronze-certified-atx-non-modular-power-supply"
+        "retailerUrl": "https://www.microcenter.com/product/699577/lian-li-rb550-550-watt-80-plus-bronze-certified-atx-non-modular-power-supply",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "wattage": 550
     },
@@ -827,7 +855,8 @@
             "price": 69.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/dp/B0G3CNY2VW"
+        "retailerUrl": "https://www.amazon.com/dp/B0G3CNY2VW",
+        "retailer": "Amazon"
       },
       "wattage": 650
     },
@@ -853,7 +882,8 @@
             "price": 123.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1859549-REG/corsair_cp_9020285_na_rm750x_750w_cybenetics_gold.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1859549-REG/corsair_cp_9020285_na_rm750x_750w_cybenetics_gold.html",
+        "retailer": "B&H Photo"
       },
       "wattage": 750
     },
@@ -878,7 +908,8 @@
             "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1860766-REG/seasonic_electronics_focus_gx_850_atx3_850w_focus_v4_gx.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1860766-REG/seasonic_electronics_focus_gx_850_atx3_850w_focus_v4_gx.html",
+        "retailer": "B&H Photo"
       },
       "wattage": 850
     },
@@ -903,7 +934,8 @@
             "price": 169.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1859546-REG/corsair_cp_9020271_na_rm1000x_1000w_cybenetics_gold.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1859546-REG/corsair_cp_9020271_na_rm1000x_1000w_cybenetics_gold.html",
+        "retailer": "B&H Photo"
       },
       "wattage": 1000
     },
@@ -927,7 +959,8 @@
             "price": 99.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1720373-REG/fractal_design_fd_c_por1m_06_pop_mini_air_rgb.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1720373-REG/fractal_design_fd_c_por1m_06_pop_mini_air_rgb.html",
+        "retailer": "B&H Photo"
       },
       "supportedFormFactors": [
         "ITX",
@@ -957,7 +990,8 @@
             "price": 104.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/665996/fractal-design-pop-air-rgb-tempered-glass-atx-mid-tower-computer-case-black"
+        "retailerUrl": "https://www.microcenter.com/product/665996/fractal-design-pop-air-rgb-tempered-glass-atx-mid-tower-computer-case-black",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "supportedFormFactors": [
         "ITX",
@@ -987,7 +1021,8 @@
             "price": 154.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1752177-REG/fractal_design_fd_c_nor1c_02_north_mid_tower_atx_case.html"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1752177-REG/fractal_design_fd_c_nor1c_02_north_mid_tower_atx_case.html",
+        "retailer": "B&H Photo"
       },
       "supportedFormFactors": [
         "ITX",
@@ -1016,7 +1051,8 @@
             "price": 154.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/665645/fractal-design-ridge-mini-itx-mini-tower-computer-case-black"
+        "retailerUrl": "https://www.microcenter.com/product/665645/fractal-design-ridge-mini-itx-mini-tower-computer-case-black",
+        "retailer": "Micro Center"
       },
       "supportedFormFactors": [
         "ITX"

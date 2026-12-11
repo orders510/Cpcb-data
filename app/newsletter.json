@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-11T17:12:07.000Z"
+    "generatedAt": "2026-12-11T19:07:24.000Z"
   },
   "items": [
     {
@@ -19,7 +19,9 @@
       "kind": "deal",
       "title": "Ryzen 5 9600X is $159.99 at Micro Center",
       "summary": "Micro Center lists it at $159.99, down from $279.99, for in-store pickup.",
-      "body": "Micro Center's product page shows the AMD Ryzen 5 9600X at $159.99 today, marked down $120 from $279.99. It is in-store pickup only and quantities can run out, so check the page before you drive over. Where to look: https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included Prices are estimates and change often. Custom PC Building does not sell individual parts. This is here to help you plan a parts list."
+      "body": "Micro Center's product page shows the AMD Ryzen 5 9600X at $159.99 today, marked down $120 from $279.99. It is in-store pickup only and quantities can run out, so check the page before you drive over. Where to look: https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included Prices are estimates and change often. Custom PC Building does not sell individual parts. This is here to help you plan a parts list.",
+      "sourceUrl": "https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included",
+      "sourceName": "Micro Center"
     },
     {
       "id": "2026-12-10-deal-ryzen-7-9700x",
@@ -27,7 +29,9 @@
       "kind": "deal",
       "title": "Ryzen 7 9700X is $239.99 at Micro Center",
       "summary": "Listed at $239.99, down from $359.99, for in-store pickup.",
-      "body": "Micro Center's product page shows the AMD Ryzen 7 9700X at $239.99, marked down $120 from $359.99. Like the 9600X deal, it is in-store pickup only. Where to look: https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included Prices are estimates and can change at any time. Custom PC Building does not sell individual parts."
+      "body": "Micro Center's product page shows the AMD Ryzen 7 9700X at $239.99, marked down $120 from $359.99. Like the 9600X deal, it is in-store pickup only. Where to look: https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included Prices are estimates and can change at any time. Custom PC Building does not sell individual parts.",
+      "sourceUrl": "https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included",
+      "sourceName": "Micro Center"
     },
     {
       "id": "2026-12-09-ssd-prices",
@@ -35,7 +39,9 @@
       "kind": "news",
       "title": "SSD prices may finally start to fall",
       "summary": "Flash memory spot prices dropped more than 20% in a week, though store prices have not caught up yet.",
-      "body": "Tom's Hardware reports that spot prices for the flash chips inside SSDs fell about 20% in the past week, citing TrendForce. DDR5 memory spot prices slipped a bit over 4%. Store prices for drives have not dropped yet, but a lasting fall in spot prices should bring them down in time. If you are planning a build, it may be worth waiting a few weeks on storage. Source: https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent"
+      "body": "Tom's Hardware reports that spot prices for the flash chips inside SSDs fell about 20% in the past week, citing TrendForce. DDR5 memory spot prices slipped a bit over 4%. Store prices for drives have not dropped yet, but a lasting fall in spot prices should bring them down in time. If you are planning a build, it may be worth waiting a few weeks on storage. Source: https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
+      "sourceName": "Tom's Hardware"
     },
     {
       "id": "2026-12-09-wattage",
@@ -51,7 +57,9 @@
       "kind": "news",
       "title": "Intel will not fix a Hyper-Threading bug in 12th to 14th Gen chips",
       "summary": "A rare thread delay bug is marked \"No Fix\", but a BIOS update may help.",
-      "body": "Tom's Hardware reports that Intel now lists a Hyper-Threading bug as \"No Fix\" for 12th, 13th, and 14th Gen Core processors. In certain cases one thread can delay the other on the same core. Intel has not said how often it happens, and a motherboard BIOS update may reduce it. If you already own one of these chips, like a Core i5-14600K, keep your BIOS up to date. Source: https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it"
+      "body": "Tom's Hardware reports that Intel now lists a Hyper-Threading bug as \"No Fix\" for 12th, 13th, and 14th Gen Core processors. In certain cases one thread can delay the other on the same core. Intel has not said how often it happens, and a motherboard BIOS update may reduce it. If you already own one of these chips, like a Core i5-14600K, keep your BIOS up to date. Source: https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
+      "sourceName": "Tom's Hardware"
     },
     {
       "id": "2026-12-05-crucial-micron",
@@ -59,7 +67,9 @@
       "kind": "news",
       "title": "Micron has moved away from consumer storage",
       "summary": "The maker of Crucial drives is now putting nearly all its flash into data center SSDs.",
-      "body": "Tom's Hardware reports that Micron's CEO said the company is now almost entirely focused on data center SSDs. Micron had already announced in December 2025 that it was dropping its Crucial-branded consumer memory and SSD business. For shoppers that means fewer Crucial products over time, so other brands will fill more of the shelf. Source: https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
+      "body": "Tom's Hardware reports that Micron's CEO said the company is now almost entirely focused on data center SSDs. Micron had already announced in December 2025 that it was dropping its Crucial-branded consumer memory and SSD business. For shoppers that means fewer Crucial products over time, so other brands will fill more of the shelf. Source: https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+      "sourceName": "Tom's Hardware"
     },
     {
       "id": "2026-12-04-nova-lake-coolers",
@@ -67,7 +77,9 @@
       "kind": "news",
       "title": "Intel's next chips will reuse your CPU cooler",
       "summary": "Core Ultra Series 4 arrives in January with a new socket, but many existing coolers still fit.",
-      "body": "Tom's Hardware reports that Intel's Core Ultra Series 4 (Nova Lake) launches at CES in January 2027 and uses a new LGA 1954 socket, so it needs a new 900-series motherboard. Noctua and MSI have both said their existing LGA 1851 coolers will fit the new socket without new mounting kits. Source: https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
+      "body": "Tom's Hardware reports that Intel's Core Ultra Series 4 (Nova Lake) launches at CES in January 2027 and uses a new LGA 1954 socket, so it needs a new 900-series motherboard. Noctua and MSI have both said their existing LGA 1851 coolers will fit the new socket without new mounting kits. Source: https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+      "sourceName": "Tom's Hardware"
     }
   ]
 }

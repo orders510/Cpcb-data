@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "meta": {
-    "sample": true,
-    "generatedAt": "2026-12-11T14:00:00.000Z"
+    "sample": false,
+    "generatedAt": "2026-12-11T17:12:07.000Z"
   },
   "builds": [
     {
@@ -10,7 +10,7 @@
       "name": "Entry gaming",
       "tagline": "1080p games at comfortable settings.",
       "useCase": "gaming",
-      "budgetMax": 1000,
+      "budgetMax": 1400,
       "partIds": [
         "cpu-r5-7600",
         "mb-b650m",
@@ -27,7 +27,7 @@
       "name": "Mid-range gaming",
       "tagline": "1440p in most current games.",
       "useCase": "gaming",
-      "budgetMax": 1600,
+      "budgetMax": 2600,
       "partIds": [
         "cpu-r5-9600x",
         "mb-b650",
@@ -44,7 +44,7 @@
       "name": "High-end gaming",
       "tagline": "High settings, with room for a large graphics card.",
       "useCase": "gaming",
-      "budgetMax": 2500,
+      "budgetMax": 3600,
       "partIds": [
         "cpu-r7-7800x3d",
         "mb-b850",
@@ -61,7 +61,7 @@
       "name": "Streaming and creation",
       "tagline": "Play, record, and edit on one PC.",
       "useCase": "streaming",
-      "budgetMax": 1800,
+      "budgetMax": 2700,
       "partIds": [
         "cpu-r7-9700x",
         "mb-b650",
@@ -78,7 +78,7 @@
       "name": "Workstation",
       "tagline": "More cores and memory for heavy projects.",
       "useCase": "workstation",
-      "budgetMax": 2500,
+      "budgetMax": 3900,
       "partIds": [
         "cpu-r9-9900x",
         "mb-x870",

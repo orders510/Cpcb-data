@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "meta": {
-    "sample": true,
-    "generatedAt": "2026-12-11T14:00:00.000Z"
+    "sample": false,
+    "generatedAt": "2026-12-11T17:12:07.000Z"
   },
   "items": [
     {
@@ -14,12 +14,28 @@
       "body": "If you want a PC before the new year, send your list from the Configure tab or use Contact to call or email. The shop will talk the list through with you and set a time."
     },
     {
-      "id": "2026-12-10-gpu-dip",
+      "id": "2026-12-11-deal-ryzen-5-9600x",
+      "date": "2026-12-11",
+      "kind": "deal",
+      "title": "Ryzen 5 9600X is $159.99 at Micro Center",
+      "summary": "Micro Center lists it at $159.99, down from $279.99, for in-store pickup.",
+      "body": "Micro Center's product page shows the AMD Ryzen 5 9600X at $159.99 today, marked down $120 from $279.99. It is in-store pickup only and quantities can run out, so check the page before you drive over. Where to look: https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included Prices are estimates and change often. Custom PC Building does not sell individual parts. This is here to help you plan a parts list."
+    },
+    {
+      "id": "2026-12-10-deal-ryzen-7-9700x",
       "date": "2026-12-10",
       "kind": "deal",
-      "title": "Graphics card estimates dipped",
-      "summary": "Several gaming cards in today's file are lower than the previous figures.",
-      "body": "The mid-range and high-end cards moved down in this morning's sample file. Watch a card or a ready-made build if you want a note the next time an estimate falls."
+      "title": "Ryzen 7 9700X is $239.99 at Micro Center",
+      "summary": "Listed at $239.99, down from $359.99, for in-store pickup.",
+      "body": "Micro Center's product page shows the AMD Ryzen 7 9700X at $239.99, marked down $120 from $359.99. Like the 9600X deal, it is in-store pickup only. Where to look: https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included Prices are estimates and can change at any time. Custom PC Building does not sell individual parts."
+    },
+    {
+      "id": "2026-12-09-ssd-prices",
+      "date": "2026-12-09",
+      "kind": "news",
+      "title": "SSD prices may finally start to fall",
+      "summary": "Flash memory spot prices dropped more than 20% in a week, though store prices have not caught up yet.",
+      "body": "Tom's Hardware reports that spot prices for the flash chips inside SSDs fell about 20% in the past week, citing TrendForce. DDR5 memory spot prices slipped a bit over 4%. Store prices for drives have not dropped yet, but a lasting fall in spot prices should bring them down in time. If you are planning a build, it may be worth waiting a few weeks on storage. Source: https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent"
     },
     {
       "id": "2026-12-09-wattage",
@@ -30,28 +46,28 @@
       "body": "A 750W supply can deliver up to 750 watts. The PC draws less most of the time. Leaving spare room keeps the machine quieter when a game spikes. The configurator checks that spare room for the parts you pick."
     },
     {
-      "id": "2026-12-08-memory",
-      "date": "2026-12-08",
-      "kind": "news",
-      "title": "Memory estimates are still moving",
-      "summary": "DDR5 prices in the sample file have not sat still this fall.",
-      "body": "32GB and 64GB kits jumped around between November and this week. If memory is a big part of your budget, watch the kit you have in mind and decide after you talk the list through with the shop."
-    },
-    {
-      "id": "2026-12-07-resolution",
+      "id": "2026-12-07-intel-ht-bug",
       "date": "2026-12-07",
-      "kind": "tip",
-      "title": "1080p and 1440p, briefly",
-      "summary": "1080p is easier on the graphics card. 1440p looks sharper and asks more of it.",
-      "body": "A 1080p monitor has fewer pixels to draw, so an entry graphics card can keep up. 1440p is why the mid-range and high-end lists spend more on the card. Match the card to the monitor you have, or the one you want."
+      "kind": "news",
+      "title": "Intel will not fix a Hyper-Threading bug in 12th to 14th Gen chips",
+      "summary": "A rare thread delay bug is marked \"No Fix\", but a BIOS update may help.",
+      "body": "Tom's Hardware reports that Intel now lists a Hyper-Threading bug as \"No Fix\" for 12th, 13th, and 14th Gen Core processors. In certain cases one thread can delay the other on the same core. Intel has not said how often it happens, and a motherboard BIOS update may reduce it. If you already own one of these chips, like a Core i5-14600K, keep your BIOS up to date. Source: https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it"
     },
     {
-      "id": "2026-12-06-how-a-list-works",
-      "date": "2026-12-06",
-      "kind": "shop",
-      "title": "How a list becomes a build",
-      "summary": "You start with a budget. The shop writes a parts list and talks it through with you.",
-      "body": "Sending a configuration from this app starts that conversation. Nothing is ordered until you and the shop agree. If you would rather bring your own parts, say so in the configurator."
+      "id": "2026-12-05-crucial-micron",
+      "date": "2026-12-05",
+      "kind": "news",
+      "title": "Micron has moved away from consumer storage",
+      "summary": "The maker of Crucial drives is now putting nearly all its flash into data center SSDs.",
+      "body": "Tom's Hardware reports that Micron's CEO said the company is now almost entirely focused on data center SSDs. Micron had already announced in December 2025 that it was dropping its Crucial-branded consumer memory and SSD business. For shoppers that means fewer Crucial products over time, so other brands will fill more of the shelf. Source: https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
+    },
+    {
+      "id": "2026-12-04-nova-lake-coolers",
+      "date": "2026-12-04",
+      "kind": "news",
+      "title": "Intel's next chips will reuse your CPU cooler",
+      "summary": "Core Ultra Series 4 arrives in January with a new socket, but many existing coolers still fit.",
+      "body": "Tom's Hardware reports that Intel's Core Ultra Series 4 (Nova Lake) launches at CES in January 2027 and uses a new LGA 1954 socket, so it needs a new 900-series motherboard. Noctua and MSI have both said their existing LGA 1851 coolers will fit the new socket without new mounting kits. Source: https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
     }
   ]
 }

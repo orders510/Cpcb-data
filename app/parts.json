@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "meta": {
-    "sample": true,
-    "generatedAt": "2026-12-11T14:00:00.000Z"
+    "sample": false,
+    "generatedAt": "2026-12-11T17:12:07.000Z"
   },
   "categories": [
     {
@@ -58,32 +58,16 @@
         "everyday"
       ],
       "price": {
-        "current": 179,
-        "previous": 189,
+        "current": 159.99,
+        "previous": 159.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 209
-          },
-          {
-            "date": "2026-11-20",
-            "price": 199
-          },
-          {
-            "date": "2026-11-27",
-            "price": 199
-          },
-          {
-            "date": "2026-12-04",
-            "price": 189
-          },
-          {
             "date": "2026-12-11",
-            "price": 179
+            "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Ryzen%205%207600"
+        "retailerUrl": "https://www.microcenter.com/product/674517/amd-ryzen-5-7600-raphael-am5-38ghz-6-core-boxed-processor-wraith-stealth-cooler-included"
       },
       "socket": "AM5",
       "drawWatts": 65,
@@ -101,32 +85,16 @@
         "everyday"
       ],
       "price": {
-        "current": 219,
-        "previous": 239,
+        "current": 159.99,
+        "previous": 159.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 279
-          },
-          {
-            "date": "2026-11-20",
-            "price": 259
-          },
-          {
-            "date": "2026-11-27",
-            "price": 249
-          },
-          {
-            "date": "2026-12-04",
-            "price": 239
-          },
-          {
             "date": "2026-12-11",
-            "price": 219
+            "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Ryzen%205%209600X"
+        "retailerUrl": "https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included"
       },
       "socket": "AM5",
       "drawWatts": 65,
@@ -142,32 +110,16 @@
         "gaming"
       ],
       "price": {
-        "current": 349,
-        "previous": 379,
+        "current": 348,
+        "previous": 348,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 399
-          },
-          {
-            "date": "2026-11-20",
-            "price": 389
-          },
-          {
-            "date": "2026-11-27",
-            "price": 379
-          },
-          {
-            "date": "2026-12-04",
-            "price": 379
-          },
-          {
             "date": "2026-12-11",
-            "price": 349
+            "price": 348
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Ryzen%207%207800X3D"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1753575-REG/amd_100_100000910wof_ryzen_7_7800x3d_4_2.html"
       },
       "socket": "AM5",
       "drawWatts": 120,
@@ -184,32 +136,16 @@
         "workstation"
       ],
       "price": {
-        "current": 309,
-        "previous": 329,
+        "current": 239.99,
+        "previous": 239.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 349
-          },
-          {
-            "date": "2026-11-20",
-            "price": 339
-          },
-          {
-            "date": "2026-11-27",
-            "price": 329
-          },
-          {
-            "date": "2026-12-04",
-            "price": 329
-          },
-          {
             "date": "2026-12-11",
-            "price": 309
+            "price": 239.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Ryzen%207%209700X"
+        "retailerUrl": "https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included"
       },
       "socket": "AM5",
       "drawWatts": 65,
@@ -226,32 +162,16 @@
         "streaming"
       ],
       "price": {
-        "current": 429,
-        "previous": 469,
+        "current": 309.99,
+        "previous": 309.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 499
-          },
-          {
-            "date": "2026-11-20",
-            "price": 489
-          },
-          {
-            "date": "2026-11-27",
-            "price": 479
-          },
-          {
-            "date": "2026-12-04",
-            "price": 469
-          },
-          {
             "date": "2026-12-11",
-            "price": 429
+            "price": 309.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Ryzen%209%209900X"
+        "retailerUrl": "https://www.microcenter.com/product/682198/amd-ryzen-9-9900x-granite-ridge-am5-440ghz-12-core-boxed-processor-heatsink-not-included"
       },
       "socket": "AM5",
       "drawWatts": 120,
@@ -269,32 +189,16 @@
         "workstation"
       ],
       "price": {
-        "current": 199,
-        "previous": 219,
+        "current": 244.97,
+        "previous": 244.97,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 239
-          },
-          {
-            "date": "2026-11-20",
-            "price": 229
-          },
-          {
-            "date": "2026-11-27",
-            "price": 219
-          },
-          {
-            "date": "2026-12-04",
-            "price": 219
-          },
-          {
             "date": "2026-12-11",
-            "price": 199
+            "price": 244.97
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Intel%20Core%20i5-14600K"
+        "retailerUrl": "https://www.amazon.com/dp/B0CGJ9STNF"
       },
       "socket": "LGA1700",
       "drawWatts": 150,
@@ -303,7 +207,7 @@
     {
       "id": "mb-b650m",
       "category": "motherboard",
-      "name": "Gigabyte B650M DS3H",
+      "name": "Gigabyte B650M Gaming Plus WiFi",
       "summary": "A compact board for a smaller case.",
       "tier": "entry",
       "uses": [
@@ -311,32 +215,16 @@
         "everyday"
       ],
       "price": {
-        "current": 119,
-        "previous": 129,
+        "current": 159.99,
+        "previous": 159.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 139
-          },
-          {
-            "date": "2026-11-20",
-            "price": 129
-          },
-          {
-            "date": "2026-11-27",
-            "price": 129
-          },
-          {
-            "date": "2026-12-04",
-            "price": 129
-          },
-          {
             "date": "2026-12-11",
-            "price": 119
+            "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Gigabyte%20B650M%20DS3H"
+        "retailerUrl": "https://www.microcenter.com/product/681099/gigabyte-b650m-gaming-plus-wifi-amd-am5-microatx-motherboard"
       },
       "socket": "AM5",
       "ramType": "DDR5",
@@ -354,32 +242,16 @@
         "everyday"
       ],
       "price": {
-        "current": 179,
-        "previous": 179,
+        "current": 159.99,
+        "previous": 159.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 189
-          },
-          {
-            "date": "2026-11-20",
-            "price": 189
-          },
-          {
-            "date": "2026-11-27",
-            "price": 179
-          },
-          {
-            "date": "2026-12-04",
-            "price": 179
-          },
-          {
             "date": "2026-12-11",
-            "price": 179
+            "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=MSI%20MAG%20B650%20Tomahawk%20WiFi"
+        "retailerUrl": "https://www.amazon.com/dp/B0BHCCNSRH"
       },
       "socket": "AM5",
       "ramType": "DDR5",
@@ -397,32 +269,16 @@
         "workstation"
       ],
       "price": {
-        "current": 209,
-        "previous": 229,
+        "current": 221.54,
+        "previous": 221.54,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 249
-          },
-          {
-            "date": "2026-11-20",
-            "price": 239
-          },
-          {
-            "date": "2026-11-27",
-            "price": 229
-          },
-          {
-            "date": "2026-12-04",
-            "price": 229
-          },
-          {
             "date": "2026-12-11",
-            "price": 209
+            "price": 221.54
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=ASUS%20TUF%20Gaming%20B850-PLUS%20WIFI"
+        "retailerUrl": "https://www.amazon.com/dp/B0DPLPLR88"
       },
       "socket": "AM5",
       "ramType": "DDR5",
@@ -439,32 +295,16 @@
         "streaming"
       ],
       "price": {
-        "current": 289,
-        "previous": 309,
+        "current": 248.99,
+        "previous": 248.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 329
-          },
-          {
-            "date": "2026-11-20",
-            "price": 319
-          },
-          {
-            "date": "2026-11-27",
-            "price": 309
-          },
-          {
-            "date": "2026-12-04",
-            "price": 309
-          },
-          {
             "date": "2026-12-11",
-            "price": 289
+            "price": 248.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Gigabyte%20X870%20AORUS%20ELITE%20WIFI7"
+        "retailerUrl": "https://www.microcenter.com/product/685520/gigabyte-x870-aorus-elite-wifi7-amd-am5-atx-motherboard"
       },
       "socket": "AM5",
       "ramType": "DDR5",
@@ -473,7 +313,7 @@
     {
       "id": "mb-b760",
       "category": "motherboard",
-      "name": "MSI PRO B760-P WIFI",
+      "name": "ASUS TUF Gaming B760-PLUS WIFI",
       "summary": "A standard Intel board that uses DDR5 memory.",
       "tier": "mid",
       "uses": [
@@ -482,32 +322,16 @@
         "workstation"
       ],
       "price": {
-        "current": 139,
-        "previous": 149,
+        "current": 169.99,
+        "previous": 169.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 159
-          },
-          {
-            "date": "2026-11-20",
-            "price": 149
-          },
-          {
-            "date": "2026-11-27",
-            "price": 149
-          },
-          {
-            "date": "2026-12-04",
-            "price": 149
-          },
-          {
             "date": "2026-12-11",
-            "price": 139
+            "price": 169.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=MSI%20PRO%20B760-P%20WIFI"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1757906-REG/asus_tuf_gaming_b760_plus_wifi.html"
       },
       "socket": "LGA1700",
       "ramType": "DDR5",
@@ -516,7 +340,7 @@
     {
       "id": "mb-b760-ddr4",
       "category": "motherboard",
-      "name": "MSI PRO B760M-A DDR4",
+      "name": "MSI PRO B760M-P DDR4",
       "summary": "A compact Intel board that uses DDR4 memory.",
       "tier": "entry",
       "uses": [
@@ -524,32 +348,16 @@
         "everyday"
       ],
       "price": {
-        "current": 109,
-        "previous": 119,
+        "current": 108.99,
+        "previous": 108.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 129
-          },
-          {
-            "date": "2026-11-20",
-            "price": 119
-          },
-          {
-            "date": "2026-11-27",
-            "price": 119
-          },
-          {
-            "date": "2026-12-04",
-            "price": 119
-          },
-          {
             "date": "2026-12-11",
-            "price": 109
+            "price": 108.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=MSI%20PRO%20B760M-A%20DDR4"
+        "retailerUrl": "https://www.microcenter.com/product/670067/msi-b760m-p-pro-intel-lga-1700-microatx-motherboard"
       },
       "socket": "LGA1700",
       "ramType": "DDR4",
@@ -558,7 +366,7 @@
     {
       "id": "gpu-rtx-4060",
       "category": "gpu",
-      "name": "NVIDIA GeForce RTX 4060",
+      "name": "MSI GeForce RTX 5050 8G Shadow 2X OC",
       "summary": "Comfortable 1080p gaming.",
       "tier": "entry",
       "uses": [
@@ -566,40 +374,24 @@
         "everyday"
       ],
       "price": {
-        "current": 279,
-        "previous": 299,
+        "current": 399,
+        "previous": 399,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 329
-          },
-          {
-            "date": "2026-11-20",
-            "price": 309
-          },
-          {
-            "date": "2026-11-27",
-            "price": 299
-          },
-          {
-            "date": "2026-12-04",
-            "price": 299
-          },
-          {
             "date": "2026-12-11",
-            "price": 279
+            "price": 399
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=NVIDIA%20GeForce%20RTX%204060"
+        "retailerUrl": "https://www.walmart.com/ip/MSI-GeForce-RTX-5050-8G-SHADOW-2X-OC-Graphics-Card-8GB-GDDR6-DPx3-HDMIx1-DLSS-4/17267771307"
       },
-      "drawWatts": 115,
+      "drawWatts": 130,
       "lengthMm": 240
     },
     {
       "id": "gpu-rtx-5060",
       "category": "gpu",
-      "name": "NVIDIA GeForce RTX 5060",
+      "name": "PNY GeForce RTX 5060 8GB OC",
       "summary": "A step up for 1080p, and lighter 1440p.",
       "tier": "mid",
       "uses": [
@@ -608,32 +400,16 @@
         "streaming"
       ],
       "price": {
-        "current": 329,
-        "previous": 349,
+        "current": 449,
+        "previous": 449,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 379
-          },
-          {
-            "date": "2026-11-20",
-            "price": 359
-          },
-          {
-            "date": "2026-11-27",
-            "price": 349
-          },
-          {
-            "date": "2026-12-04",
-            "price": 349
-          },
-          {
             "date": "2026-12-11",
-            "price": 329
+            "price": 449
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=NVIDIA%20GeForce%20RTX%205060"
+        "retailerUrl": "https://www.walmart.com/ip/PNY-GeForce-RTX-5060-8GB-Overclocked-Dual-Fan-GPU-DLSS-4/16262604019"
       },
       "drawWatts": 145,
       "lengthMm": 250
@@ -641,7 +417,7 @@
     {
       "id": "gpu-rtx-5070",
       "category": "gpu",
-      "name": "NVIDIA GeForce RTX 5070",
+      "name": "PNY GeForce RTX 5070 12GB OC",
       "summary": "Made for 1440p gaming.",
       "tier": "high",
       "uses": [
@@ -649,32 +425,16 @@
         "streaming"
       ],
       "price": {
-        "current": 549,
-        "previous": 599,
+        "current": 969,
+        "previous": 969,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 629
-          },
-          {
-            "date": "2026-11-20",
-            "price": 599
-          },
-          {
-            "date": "2026-11-27",
-            "price": 579
-          },
-          {
-            "date": "2026-12-04",
-            "price": 599
-          },
-          {
             "date": "2026-12-11",
-            "price": 549
+            "price": 969
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=NVIDIA%20GeForce%20RTX%205070"
+        "retailerUrl": "https://www.walmart.com/ip/PNY-GeForce-RTX-5070-Overclocked-Triple-Fan-Graphics-DLSS-4/15371260951"
       },
       "drawWatts": 250,
       "lengthMm": 304
@@ -682,7 +442,7 @@
     {
       "id": "gpu-rtx-5070ti",
       "category": "gpu",
-      "name": "NVIDIA GeForce RTX 5070 Ti",
+      "name": "ASUS Prime GeForce RTX 5070 Ti 16GB OC",
       "summary": "High settings at 1440p, and some 4K.",
       "tier": "top",
       "uses": [
@@ -691,80 +451,48 @@
         "workstation"
       ],
       "price": {
-        "current": 749,
-        "previous": 799,
+        "current": 1599,
+        "previous": 1599,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 849
-          },
-          {
-            "date": "2026-11-20",
-            "price": 799
-          },
-          {
-            "date": "2026-11-27",
-            "price": 779
-          },
-          {
-            "date": "2026-12-04",
-            "price": 799
-          },
-          {
             "date": "2026-12-11",
-            "price": 749
+            "price": 1599
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=NVIDIA%20GeForce%20RTX%205070%20Ti"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1875968-REG/asus_prime_rtx5070ti_o16ging_geforce_rtx_5070_ti.html"
       },
       "drawWatts": 300,
-      "lengthMm": 340
+      "lengthMm": 304
     },
     {
       "id": "gpu-rx-7800xt",
       "category": "gpu",
-      "name": "AMD Radeon RX 7800 XT",
-      "summary": "A strong 1440p card from AMD.",
-      "tier": "mid",
+      "name": "ASUS TUF Gaming Radeon RX 9070 XT 16GB OC",
+      "summary": "A strong 1440p card from AMD, with room for some 4K.",
+      "tier": "high",
       "uses": [
         "gaming"
       ],
       "price": {
-        "current": 429,
-        "previous": 449,
+        "current": 1199.99,
+        "previous": 1199.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 489
-          },
-          {
-            "date": "2026-11-20",
-            "price": 469
-          },
-          {
-            "date": "2026-11-27",
-            "price": 449
-          },
-          {
-            "date": "2026-12-04",
-            "price": 449
-          },
-          {
             "date": "2026-12-11",
-            "price": 429
+            "price": 1199.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Radeon%20RX%207800%20XT"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1872846-REG/asus_tuf_rx9070xt_o16g_gaming_radeon_rx_9070_xt.html"
       },
-      "drawWatts": 263,
-      "lengthMm": 280
+      "drawWatts": 304,
+      "lengthMm": 330
     },
     {
       "id": "ram-16-ddr5",
       "category": "ram",
-      "name": "Teamgroup T-Create 16GB DDR5-6000",
+      "name": "Corsair Vengeance RGB 16GB DDR5-6000",
       "summary": "Enough for everyday use and most games.",
       "tier": "entry",
       "uses": [
@@ -772,32 +500,16 @@
         "gaming"
       ],
       "price": {
-        "current": 64,
-        "previous": 79,
+        "current": 294.99,
+        "previous": 294.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 89
-          },
-          {
-            "date": "2026-11-20",
-            "price": 79
-          },
-          {
-            "date": "2026-11-27",
-            "price": 74
-          },
-          {
-            "date": "2026-12-04",
-            "price": 79
-          },
-          {
             "date": "2026-12-11",
-            "price": 64
+            "price": 294.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Teamgroup%20T-Create%2016GB%20DDR5-6000"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/2006539-REG/corsair_cmh16gx5m1d6000z38w_vengeance_rgb_16gb_ddr5.html"
       },
       "ramType": "DDR5",
       "capacityGb": 16
@@ -815,32 +527,16 @@
         "everyday"
       ],
       "price": {
-        "current": 104,
-        "previous": 124,
+        "current": 586.99,
+        "previous": 586.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 139
-          },
-          {
-            "date": "2026-11-20",
-            "price": 129
-          },
-          {
-            "date": "2026-11-27",
-            "price": 119
-          },
-          {
-            "date": "2026-12-04",
-            "price": 124
-          },
-          {
             "date": "2026-12-11",
-            "price": 104
+            "price": 586.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Corsair%20Vengeance%2032GB%20DDR5-6000"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1942117-REG/corsair_cmk32gx5f6000c36_vengeance_ddr5_32gb_black.html"
       },
       "ramType": "DDR5",
       "capacityGb": 32
@@ -848,7 +544,7 @@
     {
       "id": "ram-64-ddr5",
       "category": "ram",
-      "name": "G.Skill Ripjaws 64GB DDR5-6000",
+      "name": "Corsair Vengeance 64GB DDR5-6000",
       "summary": "Room for big projects and lots of apps at once.",
       "tier": "high",
       "uses": [
@@ -856,32 +552,16 @@
         "streaming"
       ],
       "price": {
-        "current": 198,
-        "previous": 219,
+        "current": 999.99,
+        "previous": 999.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 239
-          },
-          {
-            "date": "2026-11-20",
-            "price": 229
-          },
-          {
-            "date": "2026-11-27",
-            "price": 219
-          },
-          {
-            "date": "2026-12-04",
-            "price": 219
-          },
-          {
             "date": "2026-12-11",
-            "price": 198
+            "price": 999.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=G.Skill%20Ripjaws%2064GB%20DDR5-6000"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1942119-REG/corsair_cmk64gx5d6000z40_vengeance_ddr5_64gb_gray.html"
       },
       "ramType": "DDR5",
       "capacityGb": 64
@@ -889,7 +569,7 @@
     {
       "id": "ram-32-ddr4",
       "category": "ram",
-      "name": "Corsair Vengeance 32GB DDR4-3600",
+      "name": "Corsair Vengeance LPX 32GB DDR4-3200",
       "summary": "32GB for motherboards that take DDR4.",
       "tier": "mid",
       "uses": [
@@ -897,32 +577,16 @@
         "everyday"
       ],
       "price": {
-        "current": 79,
-        "previous": 89,
+        "current": 399.99,
+        "previous": 399.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 99
-          },
-          {
-            "date": "2026-11-20",
-            "price": 89
-          },
-          {
-            "date": "2026-11-27",
-            "price": 89
-          },
-          {
-            "date": "2026-12-04",
-            "price": 89
-          },
-          {
             "date": "2026-12-11",
-            "price": 79
+            "price": 399.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Corsair%20Vengeance%2032GB%20DDR4-3600"
+        "retailerUrl": "https://www.microcenter.com/product/616299/corsair-vengeance-lpx-32gb-%282-x-16gb%29-ddr4-3200-pc4-25600-cl16-dual-channel-desktop-memory-kit-cmk32gx4m2e3200-black"
       },
       "ramType": "DDR4",
       "capacityGb": 32
@@ -930,7 +594,7 @@
     {
       "id": "ssd-1tb",
       "category": "storage",
-      "name": "WD Black SN770 1TB",
+      "name": "Samsung 990 EVO Plus 1TB",
       "summary": "Room for Windows, apps, and a handful of games.",
       "tier": "entry",
       "uses": [
@@ -940,32 +604,16 @@
         "workstation"
       ],
       "price": {
-        "current": 72,
-        "previous": 79,
+        "current": 229.99,
+        "previous": 229.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 89
-          },
-          {
-            "date": "2026-11-20",
-            "price": 84
-          },
-          {
-            "date": "2026-11-27",
-            "price": 79
-          },
-          {
-            "date": "2026-12-04",
-            "price": 79
-          },
-          {
             "date": "2026-12-11",
-            "price": 72
+            "price": 229.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=WD%20Black%20SN770%201TB"
+        "retailerUrl": "https://www.microcenter.com/product/686632/samsung-990-evo-plus-1tb"
       },
       "capacityGb": 1000
     },
@@ -982,32 +630,16 @@
         "workstation"
       ],
       "price": {
-        "current": 128,
-        "previous": 139,
+        "current": 379.99,
+        "previous": 379.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 159
-          },
-          {
-            "date": "2026-11-20",
-            "price": 149
-          },
-          {
-            "date": "2026-11-27",
-            "price": 139
-          },
-          {
-            "date": "2026-12-04",
-            "price": 139
-          },
-          {
             "date": "2026-12-11",
-            "price": 128
+            "price": 379.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Samsung%20990%20EVO%20Plus%202TB"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1855150-REG/samsung_mz_v9s2t0b_am_2tb_990_evo_plus.html"
       },
       "capacityGb": 2000
     },
@@ -1023,32 +655,16 @@
         "gaming"
       ],
       "price": {
-        "current": 249,
-        "previous": 279,
+        "current": 899.99,
+        "previous": 899.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 299
-          },
-          {
-            "date": "2026-11-20",
-            "price": 289
-          },
-          {
-            "date": "2026-11-27",
-            "price": 279
-          },
-          {
-            "date": "2026-12-04",
-            "price": 279
-          },
-          {
             "date": "2026-12-11",
-            "price": 249
+            "price": 899.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=WD%20Black%20SN850X%204TB"
+        "retailerUrl": "https://www.microcenter.com/product/682896/wd-black-sn850x-4tb-112l-bics5-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd"
       },
       "capacityGb": 4000
     },
@@ -1068,27 +684,10 @@
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 0
-          },
-          {
-            "date": "2026-11-20",
-            "price": 0
-          },
-          {
-            "date": "2026-11-27",
-            "price": 0
-          },
-          {
-            "date": "2026-12-04",
-            "price": 0
-          },
-          {
             "date": "2026-12-11",
             "price": 0
           }
-        ],
-        "retailerUrl": "https://www.amazon.com/s?k=Cooler%20included%20in%20the%20box"
+        ]
       },
       "sockets": [
         "AM5",
@@ -1099,7 +698,7 @@
     {
       "id": "cooler-tower",
       "category": "cooling",
-      "name": "Thermalright Peerless Assassin 120",
+      "name": "Thermalright Peerless Assassin 120 SE",
       "summary": "A quiet air cooler for most processors.",
       "tier": "mid",
       "uses": [
@@ -1109,32 +708,16 @@
         "workstation"
       ],
       "price": {
-        "current": 36,
-        "previous": 42,
+        "current": 49.99,
+        "previous": 49.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 45
-          },
-          {
-            "date": "2026-11-20",
-            "price": 42
-          },
-          {
-            "date": "2026-11-27",
-            "price": 42
-          },
-          {
-            "date": "2026-12-04",
-            "price": 42
-          },
-          {
             "date": "2026-12-11",
-            "price": 36
+            "price": 49.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Thermalright%20Peerless%20Assassin%20120"
+        "retailerUrl": "https://www.microcenter.com/product/704460/thermalright-peerless-assassin-120-se-cpu-air-cooler"
       },
       "sockets": [
         "AM5",
@@ -1145,7 +728,7 @@
     {
       "id": "cooler-240",
       "category": "cooling",
-      "name": "ARCTIC Liquid Freezer III 240",
+      "name": "ARCTIC Liquid Freezer III Pro 240",
       "summary": "Liquid cooling for hotter processors.",
       "tier": "high",
       "uses": [
@@ -1154,32 +737,16 @@
         "workstation"
       ],
       "price": {
-        "current": 89,
-        "previous": 99,
+        "current": 111.99,
+        "previous": 111.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 109
-          },
-          {
-            "date": "2026-11-20",
-            "price": 99
-          },
-          {
-            "date": "2026-11-27",
-            "price": 99
-          },
-          {
-            "date": "2026-12-04",
-            "price": 99
-          },
-          {
             "date": "2026-12-11",
-            "price": 89
+            "price": 111.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=ARCTIC%20Liquid%20Freezer%20III%20240"
+        "retailerUrl": "https://www.microcenter.com/product/697190/arctic-liquid-freezer-iii-pro-240mm-all-in-one-liquid-cpu-cooling-kit-black"
       },
       "sockets": [
         "AM5",
@@ -1190,7 +757,7 @@
     {
       "id": "cooler-360",
       "category": "cooling",
-      "name": "ARCTIC Liquid Freezer III 360",
+      "name": "ARCTIC Liquid Freezer III Pro 360",
       "summary": "More cooling headroom for hot, high-core processors.",
       "tier": "top",
       "uses": [
@@ -1199,32 +766,16 @@
         "gaming"
       ],
       "price": {
-        "current": 119,
-        "previous": 129,
+        "current": 119.99,
+        "previous": 119.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 139
-          },
-          {
-            "date": "2026-11-20",
-            "price": 129
-          },
-          {
-            "date": "2026-11-27",
-            "price": 129
-          },
-          {
-            "date": "2026-12-04",
-            "price": 129
-          },
-          {
             "date": "2026-12-11",
-            "price": 119
+            "price": 119.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=ARCTIC%20Liquid%20Freezer%20III%20360"
+        "retailerUrl": "https://www.microcenter.com/product/695239/arctic-liquid-freezer-iii-pro-360mm-all-in-one-liquid-cpu-cooling-kit-black"
       },
       "sockets": [
         "AM5",
@@ -1235,7 +786,7 @@
     {
       "id": "psu-550",
       "category": "psu",
-      "name": "Corsair CX550",
+      "name": "Lian Li RB550 550W",
       "summary": "Enough for an entry graphics card.",
       "tier": "entry",
       "uses": [
@@ -1243,32 +794,16 @@
         "gaming"
       ],
       "price": {
-        "current": 59,
-        "previous": 59,
+        "current": 49.99,
+        "previous": 49.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 64
-          },
-          {
-            "date": "2026-11-20",
-            "price": 59
-          },
-          {
-            "date": "2026-11-27",
-            "price": 59
-          },
-          {
-            "date": "2026-12-04",
-            "price": 59
-          },
-          {
             "date": "2026-12-11",
-            "price": 59
+            "price": 49.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Corsair%20CX550"
+        "retailerUrl": "https://www.microcenter.com/product/699577/lian-li-rb550-550-watt-80-plus-bronze-certified-atx-non-modular-power-supply"
       },
       "wattage": 550
     },
@@ -1283,32 +818,16 @@
         "everyday"
       ],
       "price": {
-        "current": 69,
-        "previous": 74,
+        "current": 69.99,
+        "previous": 69.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 79
-          },
-          {
-            "date": "2026-11-20",
-            "price": 74
-          },
-          {
-            "date": "2026-11-27",
-            "price": 74
-          },
-          {
-            "date": "2026-12-04",
-            "price": 74
-          },
-          {
             "date": "2026-12-11",
-            "price": 69
+            "price": 69.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=MSI%20MAG%20A650BN"
+        "retailerUrl": "https://www.amazon.com/dp/B0G3CNY2VW"
       },
       "wattage": 650
     },
@@ -1325,32 +844,16 @@
         "workstation"
       ],
       "price": {
-        "current": 109,
-        "previous": 109,
+        "current": 123.99,
+        "previous": 123.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 119
-          },
-          {
-            "date": "2026-11-20",
-            "price": 114
-          },
-          {
-            "date": "2026-11-27",
-            "price": 109
-          },
-          {
-            "date": "2026-12-04",
-            "price": 109
-          },
-          {
             "date": "2026-12-11",
-            "price": 109
+            "price": 123.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Corsair%20RM750x"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1859549-REG/corsair_cp_9020285_na_rm750x_750w_cybenetics_gold.html"
       },
       "wattage": 750
     },
@@ -1366,32 +869,16 @@
         "workstation"
       ],
       "price": {
-        "current": 129,
-        "previous": 139,
+        "current": 159.99,
+        "previous": 159.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 149
-          },
-          {
-            "date": "2026-11-20",
-            "price": 139
-          },
-          {
-            "date": "2026-11-27",
-            "price": 139
-          },
-          {
-            "date": "2026-12-04",
-            "price": 139
-          },
-          {
             "date": "2026-12-11",
-            "price": 129
+            "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Seasonic%20Focus%20GX-850"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1860766-REG/seasonic_electronics_focus_gx_850_atx3_850w_focus_v4_gx.html"
       },
       "wattage": 850
     },
@@ -1407,39 +894,23 @@
         "workstation"
       ],
       "price": {
-        "current": 169,
-        "previous": 189,
+        "current": 169.99,
+        "previous": 169.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 199
-          },
-          {
-            "date": "2026-11-20",
-            "price": 189
-          },
-          {
-            "date": "2026-11-27",
-            "price": 179
-          },
-          {
-            "date": "2026-12-04",
-            "price": 189
-          },
-          {
             "date": "2026-12-11",
-            "price": 169
+            "price": 169.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Corsair%20RM1000x"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1859546-REG/corsair_cp_9020271_na_rm1000x_1000w_cybenetics_gold.html"
       },
       "wattage": 1000
     },
     {
       "id": "case-matx",
       "category": "case",
-      "name": "Lian Li Lancool 205M",
+      "name": "Fractal Design Pop Mini Air",
       "summary": "A smaller tower for compact motherboards.",
       "tier": "entry",
       "uses": [
@@ -1447,43 +918,27 @@
         "everyday"
       ],
       "price": {
-        "current": 79,
-        "previous": 79,
+        "current": 99.99,
+        "previous": 99.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 89
-          },
-          {
-            "date": "2026-11-20",
-            "price": 84
-          },
-          {
-            "date": "2026-11-27",
-            "price": 79
-          },
-          {
-            "date": "2026-12-04",
-            "price": 79
-          },
-          {
             "date": "2026-12-11",
-            "price": 79
+            "price": 99.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Lian%20Li%20Lancool%20205M"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1720373-REG/fractal_design_fd_c_por1m_06_pop_mini_air_rgb.html"
       },
       "supportedFormFactors": [
         "ITX",
         "mATX"
       ],
-      "maxGpuLengthMm": 330
+      "maxGpuLengthMm": 365
     },
     {
       "id": "case-atx",
       "category": "case",
-      "name": "Fractal Design Pop Air",
+      "name": "Fractal Design Pop Air RGB",
       "summary": "A standard tower that fits most parts.",
       "tier": "mid",
       "uses": [
@@ -1493,32 +948,16 @@
         "workstation"
       ],
       "price": {
-        "current": 99,
-        "previous": 89,
+        "current": 104.99,
+        "previous": 104.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 79
-          },
-          {
-            "date": "2026-11-20",
-            "price": 84
-          },
-          {
-            "date": "2026-11-27",
-            "price": 89
-          },
-          {
-            "date": "2026-12-04",
-            "price": 89
-          },
-          {
             "date": "2026-12-11",
-            "price": 99
+            "price": 104.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Fractal%20Design%20Pop%20Air"
+        "retailerUrl": "https://www.microcenter.com/product/665996/fractal-design-pop-air-rgb-tempered-glass-atx-mid-tower-computer-case-black"
       },
       "supportedFormFactors": [
         "ITX",
@@ -1539,32 +978,16 @@
         "workstation"
       ],
       "price": {
-        "current": 139,
-        "previous": 149,
+        "current": 154.99,
+        "previous": 154.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 159
-          },
-          {
-            "date": "2026-11-20",
-            "price": 149
-          },
-          {
-            "date": "2026-11-27",
-            "price": 149
-          },
-          {
-            "date": "2026-12-04",
-            "price": 149
-          },
-          {
             "date": "2026-12-11",
-            "price": 139
+            "price": 154.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Fractal%20Design%20North"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1752177-REG/fractal_design_fd_c_nor1c_02_north_mid_tower_atx_case.html"
       },
       "supportedFormFactors": [
         "ITX",
@@ -1576,7 +999,7 @@
     {
       "id": "case-itx",
       "category": "case",
-      "name": "Cooler Master NR200P",
+      "name": "Fractal Design Ridge",
       "summary": "A very small case. Only Mini-ITX motherboards fit.",
       "tier": "mid",
       "uses": [
@@ -1584,37 +1007,21 @@
         "gaming"
       ],
       "price": {
-        "current": 109,
-        "previous": 119,
+        "current": 154.99,
+        "previous": 154.99,
         "lastUpdated": "2026-12-11",
         "history": [
           {
-            "date": "2026-11-13",
-            "price": 129
-          },
-          {
-            "date": "2026-11-20",
-            "price": 119
-          },
-          {
-            "date": "2026-11-27",
-            "price": 119
-          },
-          {
-            "date": "2026-12-04",
-            "price": 119
-          },
-          {
             "date": "2026-12-11",
-            "price": 109
+            "price": 154.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/s?k=Cooler%20Master%20NR200P"
+        "retailerUrl": "https://www.microcenter.com/product/665645/fractal-design-ridge-mini-itx-mini-tower-computer-case-black"
       },
       "supportedFormFactors": [
         "ITX"
       ],
-      "maxGpuLengthMm": 300
+      "maxGpuLengthMm": 325
     }
   ]
 }

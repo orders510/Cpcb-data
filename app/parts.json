@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-11T19:07:24.000Z"
+    "generatedAt": "2026-12-11T19:30:50.000Z"
   },
   "categories": [
     {
@@ -72,7 +72,8 @@
       },
       "socket": "AM5",
       "drawWatts": 65,
-      "includesCooler": true
+      "includesCooler": true,
+      "image": "images/cpu-r5-7600.webp"
     },
     {
       "id": "cpu-r5-9600x",
@@ -100,7 +101,8 @@
       },
       "socket": "AM5",
       "drawWatts": 65,
-      "includesCooler": false
+      "includesCooler": false,
+      "image": "images/cpu-r5-9600x.webp"
     },
     {
       "id": "cpu-r7-7800x3d",
@@ -126,7 +128,8 @@
       },
       "socket": "AM5",
       "drawWatts": 120,
-      "includesCooler": false
+      "includesCooler": false,
+      "image": "images/cpu-r7-7800x3d.webp"
     },
     {
       "id": "cpu-r7-9700x",
@@ -153,7 +156,8 @@
       },
       "socket": "AM5",
       "drawWatts": 65,
-      "includesCooler": false
+      "includesCooler": false,
+      "image": "images/cpu-r7-9700x.webp"
     },
     {
       "id": "cpu-r9-9900x",
@@ -180,7 +184,8 @@
       },
       "socket": "AM5",
       "drawWatts": 120,
-      "includesCooler": false
+      "includesCooler": false,
+      "image": "images/cpu-r9-9900x.webp"
     },
     {
       "id": "cpu-i5-14600k",
@@ -208,7 +213,8 @@
       },
       "socket": "LGA1700",
       "drawWatts": 150,
-      "includesCooler": false
+      "includesCooler": false,
+      "image": "images/cpu-i5-14600k.webp"
     },
     {
       "id": "mb-b650m",
@@ -235,7 +241,8 @@
       },
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "mATX"
+      "formFactor": "mATX",
+      "image": "images/mb-b650m.webp"
     },
     {
       "id": "mb-b650",
@@ -263,7 +270,8 @@
       },
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "image": "images/mb-b650.webp"
     },
     {
       "id": "mb-b850",
@@ -291,7 +299,8 @@
       },
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "image": "images/mb-b850.webp"
     },
     {
       "id": "mb-x870",
@@ -318,7 +327,8 @@
       },
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "image": "images/mb-x870.webp"
     },
     {
       "id": "mb-b760",
@@ -373,7 +383,8 @@
       },
       "socket": "LGA1700",
       "ramType": "DDR4",
-      "formFactor": "mATX"
+      "formFactor": "mATX",
+      "image": "images/mb-b760-ddr4.webp"
     },
     {
       "id": "gpu-rtx-4060",
@@ -399,7 +410,8 @@
         "retailer": "Walmart"
       },
       "drawWatts": 130,
-      "lengthMm": 240
+      "lengthMm": 240,
+      "image": "images/gpu-rtx-4060.webp"
     },
     {
       "id": "gpu-rtx-5060",
@@ -426,7 +438,8 @@
         "retailer": "Walmart"
       },
       "drawWatts": 145,
-      "lengthMm": 250
+      "lengthMm": 250,
+      "image": "images/gpu-rtx-5060.webp"
     },
     {
       "id": "gpu-rtx-5070",
@@ -452,7 +465,8 @@
         "retailer": "Walmart"
       },
       "drawWatts": 250,
-      "lengthMm": 304
+      "lengthMm": 304,
+      "image": "images/gpu-rtx-5070.webp"
     },
     {
       "id": "gpu-rtx-5070ti",
@@ -479,7 +493,8 @@
         "retailer": "B&H Photo"
       },
       "drawWatts": 300,
-      "lengthMm": 304
+      "lengthMm": 304,
+      "image": "images/gpu-rtx-5070ti.webp"
     },
     {
       "id": "gpu-rx-7800xt",
@@ -504,7 +519,8 @@
         "retailer": "B&H Photo"
       },
       "drawWatts": 304,
-      "lengthMm": 330
+      "lengthMm": 330,
+      "image": "images/gpu-rx-7800xt.webp"
     },
     {
       "id": "ram-16-ddr5",
@@ -558,7 +574,8 @@
         "retailer": "B&H Photo"
       },
       "ramType": "DDR5",
-      "capacityGb": 32
+      "capacityGb": 32,
+      "image": "images/ram-32-ddr5.webp"
     },
     {
       "id": "ram-64-ddr5",
@@ -584,7 +601,8 @@
         "retailer": "B&H Photo"
       },
       "ramType": "DDR5",
-      "capacityGb": 64
+      "capacityGb": 64,
+      "image": "images/ram-64-ddr5.webp"
     },
     {
       "id": "ram-32-ddr4",
@@ -610,7 +628,8 @@
         "retailer": "Micro Center (in-store pickup)"
       },
       "ramType": "DDR4",
-      "capacityGb": 32
+      "capacityGb": 32,
+      "image": "images/ram-32-ddr4.webp"
     },
     {
       "id": "ssd-1tb",
@@ -637,7 +656,8 @@
         "retailerUrl": "https://www.microcenter.com/product/686632/samsung-990-evo-plus-1tb",
         "retailer": "Micro Center (in-store pickup)"
       },
-      "capacityGb": 1000
+      "capacityGb": 1000,
+      "image": "images/ssd-1tb.webp"
     },
     {
       "id": "ssd-2tb",
@@ -664,7 +684,8 @@
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1855150-REG/samsung_mz_v9s2t0b_am_2tb_990_evo_plus.html",
         "retailer": "B&H Photo"
       },
-      "capacityGb": 2000
+      "capacityGb": 2000,
+      "image": "images/ssd-2tb.webp"
     },
     {
       "id": "ssd-4tb",
@@ -690,7 +711,8 @@
         "retailerUrl": "https://www.microcenter.com/product/682896/wd-black-sn850x-4tb-112l-bics5-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd",
         "retailer": "Micro Center (in-store pickup)"
       },
-      "capacityGb": 4000
+      "capacityGb": 4000,
+      "image": "images/ssd-4tb.webp"
     },
     {
       "id": "cooler-included",
@@ -715,7 +737,8 @@
       },
       "sockets": [
         "AM5",
-        "LGA1700"
+        "LGA1700",
+        "LGA1851"
       ],
       "requiresIncludedCooler": true
     },
@@ -746,9 +769,12 @@
       },
       "sockets": [
         "AM5",
-        "LGA1700"
+        "AM4",
+        "LGA1700",
+        "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "image": "images/cooler-tower.webp"
     },
     {
       "id": "cooler-240",
@@ -776,9 +802,12 @@
       },
       "sockets": [
         "AM5",
-        "LGA1700"
+        "AM4",
+        "LGA1700",
+        "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "image": "images/cooler-240.webp"
     },
     {
       "id": "cooler-360",
@@ -806,9 +835,12 @@
       },
       "sockets": [
         "AM5",
-        "LGA1700"
+        "AM4",
+        "LGA1700",
+        "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "image": "images/cooler-360.webp"
     },
     {
       "id": "psu-550",
@@ -833,7 +865,8 @@
         "retailerUrl": "https://www.microcenter.com/product/699577/lian-li-rb550-550-watt-80-plus-bronze-certified-atx-non-modular-power-supply",
         "retailer": "Micro Center (in-store pickup)"
       },
-      "wattage": 550
+      "wattage": 550,
+      "image": "images/psu-550.webp"
     },
     {
       "id": "psu-650",
@@ -858,7 +891,8 @@
         "retailerUrl": "https://www.amazon.com/dp/B0G3CNY2VW",
         "retailer": "Amazon"
       },
-      "wattage": 650
+      "wattage": 650,
+      "image": "images/psu-650.webp"
     },
     {
       "id": "psu-750",
@@ -885,7 +919,8 @@
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1859549-REG/corsair_cp_9020285_na_rm750x_750w_cybenetics_gold.html",
         "retailer": "B&H Photo"
       },
-      "wattage": 750
+      "wattage": 750,
+      "image": "images/psu-750.webp"
     },
     {
       "id": "psu-850",
@@ -937,7 +972,8 @@
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1859546-REG/corsair_cp_9020271_na_rm1000x_1000w_cybenetics_gold.html",
         "retailer": "B&H Photo"
       },
-      "wattage": 1000
+      "wattage": 1000,
+      "image": "images/psu-1000.webp"
     },
     {
       "id": "case-matx",
@@ -998,7 +1034,8 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 380
+      "maxGpuLengthMm": 380,
+      "image": "images/case-atx.webp"
     },
     {
       "id": "case-air",
@@ -1057,7 +1094,3005 @@
       "supportedFormFactors": [
         "ITX"
       ],
-      "maxGpuLengthMm": 325
+      "maxGpuLengthMm": 325,
+      "image": "images/case-itx.webp"
+    },
+    {
+      "id": "cpu-r7-9800x3d",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 9800X3D",
+      "summary": "A top pick for high-frame-rate gaming.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming"
+      ],
+      "price": {
+        "current": 417,
+        "previous": 417,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 417
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1859346-REG/amd_100_100001084wof_ryzen_7_9800x3d_am5.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/cpu-r7-9800x3d.webp",
+      "socket": "AM5",
+      "drawWatts": 120,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-r9-9950x3d",
+      "category": "cpu",
+      "name": "AMD Ryzen 9 9950X3D",
+      "summary": "A top pick for high-frame-rate gaming.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming"
+      ],
+      "price": {
+        "current": 583.55,
+        "previous": 583.55,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 583.55
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1878570-REG/amd_ryzen_9_9950x3d_4_4.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/cpu-r9-9950x3d.webp",
+      "socket": "AM5",
+      "drawWatts": 170,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-r5-7600x",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 7600X",
+      "summary": "A good fit for 1080p and 1440p games and daily use.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 152.88,
+        "previous": 152.88,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 152.88
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0BBJDS62N",
+        "retailer": "Amazon"
+      },
+      "image": "images/cpu-r5-7600x.webp",
+      "socket": "AM5",
+      "drawWatts": 105,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-cu5-245k",
+      "category": "cpu",
+      "name": "Intel Core Ultra 5 245K",
+      "summary": "Plenty of cores for gaming plus creative work.",
+      "tier": "mid",
+      "uses": [
+        "workstation",
+        "streaming",
+        "gaming"
+      ],
+      "price": {
+        "current": 229.99,
+        "previous": 229.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 229.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1864521-REG/intel_core_ultra_5_245k.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/cpu-cu5-245k.webp",
+      "socket": "LGA1851",
+      "drawWatts": 125,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-cu9-285k",
+      "category": "cpu",
+      "name": "Intel Core Ultra 9 285K",
+      "summary": "Lots of cores for editing, rendering, and streaming.",
+      "tier": "top",
+      "uses": [
+        "workstation",
+        "streaming",
+        "gaming"
+      ],
+      "price": {
+        "current": 469.99,
+        "previous": 469.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 469.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/685300/intel-core-ultra-9-285k-arrow-lake-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-cu9-285k.webp",
+      "socket": "LGA1851",
+      "drawWatts": 125,
+      "includesCooler": false
+    },
+    {
+      "id": "cool-ps120se",
+      "category": "cooling",
+      "name": "Thermalright Phantom Spirit 120 SE",
+      "summary": "A quiet air cooler for most processors.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 54.99,
+        "previous": 54.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 54.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/704464/thermalright-phantom-spirit-120-se-cpu-air-cooler",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cool-ps120se.webp",
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cool-nhd15g2",
+      "category": "cooling",
+      "name": "Noctua NH-D15 G2",
+      "summary": "A quiet air cooler for most processors.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 169.99,
+        "previous": 169.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 169.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/704395/noctua-nh-d15-g2-dual-tower-cpu-cooler",
+        "retailer": "Micro Center"
+      },
+      "image": "images/cool-nhd15g2.webp",
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cool-lf3pro360",
+      "category": "cooling",
+      "name": "ARCTIC Liquid Freezer III Pro A-RGB 360 (White)",
+      "summary": "A 360mm liquid cooler for hotter processors.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 139.99,
+        "previous": 139.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 139.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/695241/arctic-liquid-freezer-iii-pro-argb-360mm-all-in-one-liquid-cpu-cooling-kit-white",
+        "retailer": "Micro Center"
+      },
+      "image": "images/cool-lf3pro360.webp",
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cool-hydroshift2-oled360",
+      "category": "cooling",
+      "name": "Lian Li HydroShift II OLED Curved 360TL",
+      "summary": "A 360mm liquid cooler for hotter processors.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 339.99,
+        "previous": 339.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 339.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/707602/lian-li-hydroshift-ii-oled-curved-360tl-360mm-all-in-one-liquid-cpu-cooling-kit-black",
+        "retailer": "Micro Center"
+      },
+      "image": "images/cool-hydroshift2-oled360.webp",
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "mb-msi-b850-gaming-plus",
+      "category": "motherboard",
+      "name": "MSI B850 GAMING PLUS WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 178.99,
+        "previous": 178.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 178.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/689511/msi-b850-gaming-plus-wifi-amd-am5-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-msi-b850-gaming-plus.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-gb-b850-aorus-elite",
+      "category": "motherboard",
+      "name": "Gigabyte B850 AORUS ELITE WIFI7",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 225.4,
+        "previous": 225.4,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 225.4
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0DQLHVQSF",
+        "retailer": "Amazon"
+      },
+      "image": "images/mb-gb-b850-aorus-elite.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-asus-strix-x870e-h",
+      "category": "motherboard",
+      "name": "Asus ROG STRIX X870E-H GAMING WIFI7",
+      "summary": "A full-size board with room to grow.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 399.99,
+        "previous": 399.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 399.99
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0FNQHJXDR",
+        "retailer": "Amazon"
+      },
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-asus-tuf-z890-plus",
+      "category": "motherboard",
+      "name": "Asus TUF GAMING Z890-PLUS WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 279.99,
+        "previous": 279.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 279.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/686455/asus-z890-plus-tuf-gaming-wifi-intel-lga-1851-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asus-tuf-z890-plus.webp",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "ram-gskill-z5neo-32-6000c30",
+      "category": "ram",
+      "name": "G.Skill Trident Z5 Neo RGB 32GB (2x16GB) DDR5-6000 CL30",
+      "summary": "The sweet spot for gaming and multitasking.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 599.99,
+        "previous": 599.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 599.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/653734/gskill-trident-z5-neo-rgb-series-32gb-(2-x-16gb",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ram-gskill-z5neo-32-6000c30.webp",
+      "ramType": "DDR5",
+      "capacityGb": 32
+    },
+    {
+      "id": "ram-corsair-veng-rgb-32-6000c36",
+      "category": "ram",
+      "name": "Corsair Vengeance RGB 32GB (2x16GB) DDR5-6000 CL36",
+      "summary": "The sweet spot for gaming and multitasking.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 599.99,
+        "previous": 599.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 599.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/688526/corsair-vengeance-rgb-32gb-(2-x-16gb",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ram-corsair-veng-rgb-32-6000c36.webp",
+      "ramType": "DDR5",
+      "capacityGb": 32
+    },
+    {
+      "id": "ssd-crucial-p310-1tb",
+      "category": "storage",
+      "name": "Crucial P310 1TB",
+      "summary": "Room for Windows, apps, and a handful of games.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 249.99,
+        "previous": 249.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 249.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/707193/crucial-p310-1tb-ssd-232l-micron-qlc-nandand-pcie-gen-4-x4-nvme-m2-2280-internal-solid-state-drive",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-crucial-p310-1tb.webp",
+      "capacityGb": 1000
+    },
+    {
+      "id": "ssd-kingston-nv3-2tb",
+      "category": "storage",
+      "name": "Kingston NV3 2TB",
+      "summary": "Room for a big game library.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 279.99,
+        "previous": 279.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 279.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1850029-REG/kingston_snv3s_2000g_2tb_nv3_m_2_2280.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/ssd-kingston-nv3-2tb.webp",
+      "capacityGb": 2000
+    },
+    {
+      "id": "ssd-samsung-990pro-2tb",
+      "category": "storage",
+      "name": "Samsung 990 PRO 2TB",
+      "summary": "Room for a big game library.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 599.77,
+        "previous": 599.77,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 599.77
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1726550-REG/samsung_mz_v9p2t0cw_2tb_990_pro_pcie.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/ssd-samsung-990pro-2tb.webp",
+      "capacityGb": 2000
+    },
+    {
+      "id": "ssd-samsung-9100pro-2tb",
+      "category": "storage",
+      "name": "Samsung 9100 PRO 2TB",
+      "summary": "Room for a big game library.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 379.99,
+        "previous": 379.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 379.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/691300/samsung-9100-pro-2tb-samsung-v-nand-tlc-nand-(v8",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-samsung-9100pro-2tb.webp",
+      "capacityGb": 2000
+    },
+    {
+      "id": "gpu-asus-dual-5060-oc",
+      "category": "gpu",
+      "name": "Asus DUAL OC GeForce RTX 5060 8GB (White)",
+      "summary": "Comfortable 1080p gaming.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 549.99,
+        "previous": 549.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 549.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/708616/asus-nvidia-geforce-rtx-5060-dual-white-edition-oc-dual-fan-graphics-card",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/gpu-asus-dual-5060-oc.webp",
+      "drawWatts": 145,
+      "lengthMm": 228
+    },
+    {
+      "id": "gpu-xfx-9060xt-16-swift",
+      "category": "gpu",
+      "name": "XFX Swift OC Radeon RX 9060 XT 16GB",
+      "summary": "Smooth 1080p and 1440p gaming.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 849.99,
+        "previous": 849.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 849.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/696363/xfx-amd-radeon-rx-9060-xt-swift-overclocked-triple-fan-16gb-gddr6-pcie-50-graphics-card",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/gpu-xfx-9060xt-16-swift.webp",
+      "drawWatts": 182,
+      "lengthMm": 270
+    },
+    {
+      "id": "gpu-sapphire-9070xt-pulse",
+      "category": "gpu",
+      "name": "Sapphire PULSE Radeon RX 9070 XT 16GB",
+      "summary": "High-refresh 1440p and solid 4K gaming.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 1249.99,
+        "previous": 1249.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 1249.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/690172/sapphire-technology-amd-radeon-rx-9070-xt-pulse-triple-fan-16gb-gddr6-pcie-50-graphics-card",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/gpu-sapphire-9070xt-pulse.webp",
+      "drawWatts": 304,
+      "lengthMm": 320
+    },
+    {
+      "id": "gpu-msi-5070ti-gaming-trio",
+      "category": "gpu",
+      "name": "MSI GAMING TRIO OC GeForce RTX 5070 Ti 16GB",
+      "summary": "Top-end 4K gaming and heavy creative work.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 1649.99,
+        "previous": 1649.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 1649.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/696024/msi-nvidia-geforce-rtx-5070-ti-gaming-trio-overclocked-triple-fan-16g-gddr7-pcie-50-graphics-card",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/gpu-msi-5070ti-gaming-trio.webp",
+      "drawWatts": 300,
+      "lengthMm": 338
+    },
+    {
+      "id": "gpu-msi-5080-gaming-trio",
+      "category": "gpu",
+      "name": "MSI GAMING TRIO OC GeForce RTX 5080 16GB (White)",
+      "summary": "Top-end 4K gaming and heavy creative work.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 2149.99,
+        "previous": 2149.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 2149.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1875458-REG/msi_g5080_16gtcw_geforce_rtx_5080_gaming.html",
+        "retailer": "B&H Photo"
+      },
+      "drawWatts": 360,
+      "lengthMm": 338
+    },
+    {
+      "id": "gpu-msi-5090-gaming-trio",
+      "category": "gpu",
+      "name": "MSI GAMING TRIO OC GeForce RTX 5090 32GB",
+      "summary": "Top-end 4K gaming and heavy creative work.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 7799,
+        "previous": 7799,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 7799
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1875465-REG/msi_g5090_32gtc_geforce_rtx_5090_gaming.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/gpu-msi-5090-gaming-trio.webp",
+      "drawWatts": 575,
+      "lengthMm": 359
+    },
+    {
+      "id": "case-lianli-a3-matx",
+      "category": "case",
+      "name": "Lian Li A3-mATX (White)",
+      "summary": "A smaller tower for compact motherboards.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 72.99,
+        "previous": 72.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 72.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1837356-REG/lian_li_a3w_us_a3_matx_26_3l_micro_form.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/case-lianli-a3-matx.webp",
+      "supportedFormFactors": [
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 415
+    },
+    {
+      "id": "psu-msi-a750gl",
+      "category": "psu",
+      "name": "MSI MAG A750GL PCIE5 750W",
+      "summary": "Enough for most mid-range builds.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 109.99,
+        "previous": 109.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 109.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/668906/msi-mag-a750gl-pcie5-750-watt-80-plus-gold-atx-fully-modular-power-supply-atx-30-compatible",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/psu-msi-a750gl.webp",
+      "wattage": 750
+    },
+    {
+      "id": "psu-corsair-rm850e",
+      "category": "psu",
+      "name": "Corsair RM850e 850W",
+      "summary": "Room for a high-end graphics card.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 124.99,
+        "previous": 124.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 124.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1887435-REG/corsair_cp_9020293_na_rme_series_rm850e_850w.html",
+        "retailer": "B&H Photo"
+      },
+      "wattage": 850
+    },
+    {
+      "id": "psu-msi-a850gl",
+      "category": "psu",
+      "name": "MSI MAG A850GL PCIE5 850W",
+      "summary": "Room for a high-end graphics card.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 105.25,
+        "previous": 105.25,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 105.25
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0CB9MSJ5N",
+        "retailer": "Amazon"
+      },
+      "image": "images/psu-msi-a850gl.webp",
+      "wattage": 850
+    },
+    {
+      "id": "psu-bequiet-pp13m-1000",
+      "category": "psu",
+      "name": "be quiet! Pure Power 13 M 1000W",
+      "summary": "Plenty of headroom for top-end graphics cards.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 139.99,
+        "previous": 139.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 139.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/700542/be-quiet-pure-power-13-m-1000-watt-80-plus-gold-atx-fully-modular-power-supply-atx-31-compatible",
+        "retailer": "Micro Center"
+      },
+      "image": "images/psu-bequiet-pp13m-1000.webp",
+      "wattage": 1000
+    },
+    {
+      "id": "ram-tcreate-expert-32-6000c30",
+      "category": "ram",
+      "name": "TeamGroup T-Create Expert 32GB (2x16GB) DDR5-6000 CL30 (White)",
+      "summary": "The sweet spot for gaming and multitasking.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 599.99,
+        "previous": 599.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 599.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/668885/teamgroup-t-create-expert-32gb-kit-(2-x-16gb",
+        "retailer": "Micro Center"
+      },
+      "image": "images/ram-tcreate-expert-32-6000c30.webp",
+      "ramType": "DDR5",
+      "capacityGb": 32
+    },
+    {
+      "id": "mb-asus-tuf-b860plus",
+      "category": "motherboard",
+      "name": "Asus TUF GAMING B860-PLUS WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 219.99,
+        "previous": 219.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 219.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/689577/asus-b860-plus-tuf-gaming-wifi-intel-lga-1851-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asus-tuf-b860plus.webp",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-asus-prime-b860m-a",
+      "category": "motherboard",
+      "name": "Asus PRIME B860M-A WIFI",
+      "summary": "A compact board for a smaller case.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 169.99,
+        "previous": 169.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 169.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1870452-REG/asus_prime_b860m_a_wifi_csm_lga.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/mb-asus-prime-b860m-a.webp",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "formFactor": "mATX"
+    },
+    {
+      "id": "mb-msi-z890-gamingplus",
+      "category": "motherboard",
+      "name": "MSI Z890 GAMING PLUS WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 209.99,
+        "previous": 209.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 209.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1856876-REG/msi_z890gamingpwifi_z890_gaming_plus_wifi.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/mb-msi-z890-gamingplus.webp",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-msi-z890s",
+      "category": "motherboard",
+      "name": "MSI PRO Z890-S WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 229.99,
+        "previous": 229.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 229.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/709401/msi-z890-s-pro-wifi-intel-lga-1851-atx-motherboard",
+        "retailer": "Micro Center"
+      },
+      "image": "images/mb-msi-z890s.webp",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-gb-z890m-aorus",
+      "category": "motherboard",
+      "name": "Gigabyte Z890M AORUS ELITE WIFI7 ICE",
+      "summary": "A compact board for a smaller case.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 208.99,
+        "previous": 208.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 208.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/687168/gigabyte-z890m-aorus-elite-wifi7-ice-intel-lga-1851-microatx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-gb-z890m-aorus.webp",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "formFactor": "mATX"
+    },
+    {
+      "id": "mb-asrock-z890-pro-rs",
+      "category": "motherboard",
+      "name": "ASRock Z890 Pro RS (White)",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 229.99,
+        "previous": 229.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 229.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/687305/asrock-z890-pro-rs-wifi-white-intel-lga-1851-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asrock-z890-pro-rs.webp",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-asrock-z890-steel",
+      "category": "motherboard",
+      "name": "ASRock Z890 Steel Legend WiFi",
+      "summary": "A full-size board with room to grow.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 259.99,
+        "previous": 259.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 259.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/687306/asrock-z890-steel-legend-wifi-intel-lga-1851-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asrock-z890-steel.webp",
+      "socket": "LGA1851",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-msi-b650s",
+      "category": "motherboard",
+      "name": "MSI PRO B650-S WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 159.99,
+        "previous": 159.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 159.99
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0FBTKLKGJ",
+        "retailer": "Amazon"
+      },
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-asus-strix-b650a",
+      "category": "motherboard",
+      "name": "Asus ROG STRIX B650-A GAMING WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 128.99,
+        "previous": 128.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 128.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/659715/asus-b650-a-rog-strix-gaming-wifi-amd-am5-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asus-strix-b650a.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-gb-b650m-aorus",
+      "category": "motherboard",
+      "name": "Gigabyte B650M AORUS ELITE AX",
+      "summary": "A compact board for a smaller case.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 158.99,
+        "previous": 158.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 158.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/659692/gigabyte-b650m-aorus-elite-ax-amd-am5-microatx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-gb-b650m-aorus.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "mATX"
+    },
+    {
+      "id": "mb-gb-b650i-aorus",
+      "category": "motherboard",
+      "name": "Gigabyte B650I AORUS ULTRA",
+      "summary": "A small board for a compact build.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 229.99,
+        "previous": 229.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 229.99
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B083R826VW",
+        "retailer": "Amazon"
+      },
+      "image": "images/mb-gb-b650i-aorus.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ITX"
+    },
+    {
+      "id": "mb-msi-b850-tomahawk",
+      "category": "motherboard",
+      "name": "MSI MAG B850 TOMAHAWK WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 179,
+        "previous": 179,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 179
+          }
+        ],
+        "retailerUrl": "https://www.walmart.com/ip/MSI-MAG-B850-TOMAHAWK-WIFI-AM5-AMD-B850-SATA-SATA-6Gbs-DDR5-Ryzen-9000-8000-7000-ATX-Motherboard/18656607227",
+        "retailer": "Walmart"
+      },
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-msi-b850p",
+      "category": "motherboard",
+      "name": "MSI PRO B850-P WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 228,
+        "previous": 228,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 228
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1876015-REG/msi_pro_b850_p_wifi_motherboard.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/mb-msi-b850p.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-asus-tuf-b850m",
+      "category": "motherboard",
+      "name": "Asus TUF GAMING B850M-PLUS WIFI7",
+      "summary": "A compact board for a smaller case.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 229.99,
+        "previous": 229.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 229.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/702394/asus-b850m-plus-tuf-gaming-wifi7-amd-am5-microatx-motherboard",
+        "retailer": "Micro Center"
+      },
+      "image": "images/mb-asus-tuf-b850m.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "mATX"
+    },
+    {
+      "id": "mb-asrock-b850-pro-rs",
+      "category": "motherboard",
+      "name": "ASRock B850 Pro RS WiFi",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 189.99,
+        "previous": 189.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 189.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/689787/asrock-b850-pro-rs-wifi-amd-am5-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asrock-b850-pro-rs.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-gb-b850i-aorus",
+      "category": "motherboard",
+      "name": "Gigabyte B850I AORUS PRO",
+      "summary": "A small board for a compact build.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 288.99,
+        "previous": 288.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 288.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/689448/gigabyte-b850i-aorus-pro-amd-am5-mini-itx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-gb-b850i-aorus.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ITX"
+    },
+    {
+      "id": "mb-asus-strix-b850i",
+      "category": "motherboard",
+      "name": "Asus ROG STRIX B850-I GAMING WIFI",
+      "summary": "A small board for a compact build.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 323.99,
+        "previous": 323.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 323.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/689379/asus-b850-i-rog-strix-gaming-wifi-amd-am5-mini-itx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asus-strix-b850i.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ITX"
+    },
+    {
+      "id": "mb-msi-x870p",
+      "category": "motherboard",
+      "name": "MSI PRO X870-P WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 195.49,
+        "previous": 195.49,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 195.49
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0DG3SSGLF",
+        "retailer": "Amazon"
+      },
+      "image": "images/mb-msi-x870p.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-gb-x870e-aorus",
+      "category": "motherboard",
+      "name": "Gigabyte X870E AORUS ELITE WIFI7",
+      "summary": "A full-size board with room to grow.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 288.99,
+        "previous": 288.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 288.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/685518/gigabyte-x870e-aorus-elite-wifi7-amd-am5-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-gb-x870e-aorus.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-asrock-x870-pro-rs",
+      "category": "motherboard",
+      "name": "ASRock X870 Pro RS WiFi",
+      "summary": "A full-size board with room to grow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 209.99,
+        "previous": 209.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 209.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/685414/asrock-x870-pro-rs-wifi-amd-am5-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asrock-x870-pro-rs.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-asus-tuf-x870plus",
+      "category": "motherboard",
+      "name": "Asus TUF GAMING X870-PLUS WIFI",
+      "summary": "A full-size board with room to grow.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 236.99,
+        "previous": 236.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 236.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/684480/asus-x870-plus-tuf-gaming-wifi-amd-am5-atx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asus-tuf-x870plus.webp",
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "gpu-asus-dual-5060ti-16-oc",
+      "category": "gpu",
+      "name": "Asus DUAL OC GeForce RTX 5060 Ti 16GB",
+      "summary": "Smooth 1080p and 1440p gaming.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 889,
+        "previous": 889,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 889
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1952297-REG/asus_dual_rtx5060ti_o16g_dual_geforce_rtx_5060.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/gpu-asus-dual-5060ti-16-oc.webp",
+      "drawWatts": 180,
+      "lengthMm": 229
+    },
+    {
+      "id": "gpu-asus-tuf-5070-oc",
+      "category": "gpu",
+      "name": "Asus TUF GAMING OC GeForce RTX 5070 12GB",
+      "summary": "High-refresh 1440p and solid 4K gaming.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 1099.99,
+        "previous": 1099.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 1099.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/691193/asus-nvidia-geforce-rtx-5070-tuf-gaming-overclocked-triple-fan-12gb-gddr7-pcie-50-graphics-card",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/gpu-asus-tuf-5070-oc.webp",
+      "drawWatts": 250,
+      "lengthMm": 329
+    },
+    {
+      "id": "gpu-gb-5080-windforce-sff",
+      "category": "gpu",
+      "name": "Gigabyte WINDFORCE OC SFF GeForce RTX 5080 16GB",
+      "summary": "Top-end 4K gaming and heavy creative work.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 1979.99,
+        "previous": 1979.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 1979.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/gpu-gb-5080-windforce-sff.webp",
+      "drawWatts": 360,
+      "lengthMm": 304
+    },
+    {
+      "id": "gpu-gb-9060xt-gaming",
+      "category": "gpu",
+      "name": "Gigabyte GAMING OC Radeon RX 9060 XT 16GB",
+      "summary": "Smooth 1080p and 1440p gaming.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 799.99,
+        "previous": 799.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 799.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/696371/gigabyte-amd-radeon-rx-9060-xt-gaming-overclocked-triple-fan-16gb-gddr6-pcie-50-graphics-card",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/gpu-gb-9060xt-gaming.webp",
+      "drawWatts": 160,
+      "lengthMm": 281
+    },
+    {
+      "id": "gpu-asus-prime-9060xt-16",
+      "category": "gpu",
+      "name": "Asus PRIME OC Radeon RX 9060 XT 16GB",
+      "summary": "Smooth 1080p and 1440p gaming.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 819.99,
+        "previous": 819.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 819.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1900328-REG/asus_prime_rx9060xt_o16g_radeon_rx_9060_xt.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/gpu-asus-prime-9060xt-16.webp",
+      "drawWatts": 160,
+      "lengthMm": 304
+    },
+    {
+      "id": "gpu-sapphire-9070xt-nitro",
+      "category": "gpu",
+      "name": "Sapphire NITRO+ Radeon RX 9070 XT 16GB",
+      "summary": "High-refresh 1440p and solid 4K gaming.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 1299.99,
+        "previous": 1299.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 1299.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/690170/sapphire-technology-amd-radeon-rx-9070-xt-nitro-triple-fan-16gb-gddr6-pcie-50-graphics-card",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/gpu-sapphire-9070xt-nitro.webp",
+      "drawWatts": 330,
+      "lengthMm": 331
+    },
+    {
+      "id": "gpu-gb-9070xt-gaming",
+      "category": "gpu",
+      "name": "Gigabyte GAMING OC Radeon RX 9070 XT 16GB",
+      "summary": "High-refresh 1440p and solid 4K gaming.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 1199.99,
+        "previous": 1199.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 1199.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/690004/gigabyte-amd-radeon-rx-9070-xt-gaming-overclocked-triple-fan-16gb-gddr6-pcie-50-graphics-card",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/gpu-gb-9070xt-gaming.webp",
+      "drawWatts": 304,
+      "lengthMm": 288
+    },
+    {
+      "id": "gpu-asus-prime-9070xt-oc",
+      "category": "gpu",
+      "name": "Asus PRIME OC Radeon RX 9070 XT 16GB",
+      "summary": "High-refresh 1440p and solid 4K gaming.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 1079.99,
+        "previous": 1079.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 1079.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1872844-REG/asus_prime_rx9070xt_o16g_radeon_rx_9070_xt.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/gpu-asus-prime-9070xt-oc.webp",
+      "drawWatts": 304,
+      "lengthMm": 312
+    },
+    {
+      "id": "ssd-wd-sn7100-2tb",
+      "category": "storage",
+      "name": "WD_BLACK SN7100 2TB",
+      "summary": "Room for a big game library.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 349.99,
+        "previous": 349.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 349.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/689863/Black_SN7100_2TB_3D_TLC_NAND_Flash_PCIe_Gen_4_x4_NVMe_M2_Internal_SSD",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-wd-sn7100-2tb.webp",
+      "capacityGb": 2000
+    },
+    {
+      "id": "ssd-wd-sn850x-1tb",
+      "category": "storage",
+      "name": "WD_BLACK SN850X 1TB",
+      "summary": "Room for Windows, apps, and a handful of games.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 299.99,
+        "previous": 299.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 299.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/682893/wd-black-sn850x-1tb-112l-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd-with-heatsink",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-wd-sn850x-1tb.webp",
+      "capacityGb": 1000
+    },
+    {
+      "id": "ssd-samsung-990pro-4tb",
+      "category": "storage",
+      "name": "Samsung 990 PRO 4TB",
+      "summary": "Lots of room for games, video, and projects.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 699.99,
+        "previous": 699.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 699.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1787633-REG/samsung_mz_v9p4t0b_am_4tb_non_hs_990.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/ssd-samsung-990pro-4tb.webp",
+      "capacityGb": 4000
+    },
+    {
+      "id": "ssd-crucial-bx500-1tb",
+      "category": "storage",
+      "name": "Crucial BX500 1TB",
+      "summary": "A 1TB 2.5-inch SATA drive, handy as extra storage.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 187,
+        "previous": 187,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 187
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1512570-REG/crucial_ct1000bx500ssd1_1tb_bx500_sata_iii.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/ssd-crucial-bx500-1tb.webp",
+      "capacityGb": 1000
+    },
+    {
+      "id": "ssd-crucial-bx500-2tb",
+      "category": "storage",
+      "name": "Crucial BX500 2TB",
+      "summary": "A 2TB 2.5-inch SATA drive, handy as extra storage.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 279,
+        "previous": 279,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 279
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1512571-REG/crucial_ct2000bx500ssd1_2tb_bx500_sata_iii.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/ssd-crucial-bx500-2tb.webp",
+      "capacityGb": 2000
+    },
+    {
+      "id": "ssd-samsung-870evo-500",
+      "category": "storage",
+      "name": "Samsung 870 EVO 500GB",
+      "summary": "A 500GB 2.5-inch SATA drive, handy as extra storage.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 216.69,
+        "previous": 216.69,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 216.69
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1606519-REG/samsung_mz_77e500b_am_500gb_870_evo_sata.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/ssd-samsung-870evo-500.webp",
+      "capacityGb": 500
+    },
+    {
+      "id": "ssd-samsung-870evo-2tb",
+      "category": "storage",
+      "name": "Samsung 870 EVO 2TB",
+      "summary": "A 2TB 2.5-inch SATA drive, handy as extra storage.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 499.99,
+        "previous": 499.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 499.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/632086/samsung-870-evo-2tb-ssd-3-bit-mlc-v-nand-sata-iii-6gb-s-25-internal-solid-state-drive",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-samsung-870evo-2tb.webp",
+      "capacityGb": 2000
+    },
+    {
+      "id": "psu-corsair-rm650e",
+      "category": "psu",
+      "name": "Corsair RM650e 650W",
+      "summary": "Enough for an entry or mid-range graphics card.",
+      "tier": "entry",
+      "uses": [
+        "everyday",
+        "gaming"
+      ],
+      "price": {
+        "current": 104.99,
+        "previous": 104.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 104.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1876191-REG/corsair_cp_9020302_na_rme_series_rm650e_650w.html",
+        "retailer": "B&H Photo"
+      },
+      "wattage": 650
+    },
+    {
+      "id": "psu-corsair-rm750e",
+      "category": "psu",
+      "name": "Corsair RM750e 750W",
+      "summary": "Enough for most mid-range builds.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 89.99,
+        "previous": 89.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 89.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/689528/corsair-rme-series-rm750e-750-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
+        "retailer": "Micro Center"
+      },
+      "image": "images/psu-corsair-rm750e.webp",
+      "wattage": 750
+    },
+    {
+      "id": "psu-corsair-rm850x",
+      "category": "psu",
+      "name": "Corsair RM850x 850W",
+      "summary": "Room for a high-end graphics card.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 139.99,
+        "previous": 139.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 139.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/686841/corsair-rm850x-850-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
+        "retailer": "Micro Center"
+      },
+      "image": "images/psu-corsair-rm850x.webp",
+      "wattage": 850
+    },
+    {
+      "id": "psu-corsair-rm1200e",
+      "category": "psu",
+      "name": "Corsair RM1200e 1200W",
+      "summary": "Plenty of headroom for top-end graphics cards.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 234.99,
+        "previous": 234.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 234.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/691915/corsair-rme-series-rm1200e-1200-watt-80-plus-gold-atx-fully-modular-power-supply-atx-30-compatible",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/psu-corsair-rm1200e.webp",
+      "wattage": 1200
+    },
+    {
+      "id": "psu-msi-a650gls",
+      "category": "psu",
+      "name": "MSI MAG A650GLS PCIE5 650W",
+      "summary": "Enough for an entry or mid-range graphics card.",
+      "tier": "entry",
+      "uses": [
+        "everyday",
+        "gaming"
+      ],
+      "price": {
+        "current": 74.99,
+        "previous": 74.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 74.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/701787/msi-mag-a650gls-pcie5-650-watt-80-plus-gold-atx-fully-modular-power-supply-atx-31-compatible",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/psu-msi-a650gls.webp",
+      "wattage": 650
+    },
+    {
+      "id": "psu-msi-a1000gl",
+      "category": "psu",
+      "name": "MSI MAG A1000GL PCIE5 1000W (White)",
+      "summary": "Plenty of headroom for top-end graphics cards.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 159.99,
+        "previous": 159.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 159.99
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0FXNV6Y7H",
+        "retailer": "Amazon"
+      },
+      "wattage": 1000
+    },
+    {
+      "id": "psu-seasonic-focusgx-1000",
+      "category": "psu",
+      "name": "Seasonic FOCUS GX-1000 ATX 3 1000W",
+      "summary": "Plenty of headroom for top-end graphics cards.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 199,
+        "previous": 199,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 199
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1860764-REG/seasonic_electronics_focus_gx_1000_atx3_1000w_focus_v4_gx.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/psu-seasonic-focusgx-1000.webp",
+      "wattage": 1000
+    },
+    {
+      "id": "psu-cm-mwegold-v3-850",
+      "category": "psu",
+      "name": "Cooler Master MWE Gold V3 850W",
+      "summary": "Room for a high-end graphics card.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 104.99,
+        "previous": 104.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 104.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1913572-REG/cooler_master_mpx8503afag2buv_mwe_gold_v3_850w.html",
+        "retailer": "B&H Photo"
+      },
+      "wattage": 850
+    },
+    {
+      "id": "psu-tt-toughpowergt-850",
+      "category": "psu",
+      "name": "Thermaltake Toughpower GT 850W",
+      "summary": "Room for a high-end graphics card.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 89.99,
+        "previous": 89.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 89.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/704875/thermaltake-toughpower-gt-850-watt-80-plus-gold-atx-fully-modular-power-supply-atx-31-compatible",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/psu-tt-toughpowergt-850.webp",
+      "wattage": 850
+    },
+    {
+      "id": "case-lianli-lancool207",
+      "category": "case",
+      "name": "Lian Li LANCOOL 207",
+      "summary": "A full-size tower with good airflow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 99.99,
+        "previous": 99.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 99.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/683129/lian-li-lancool-207-tempered-glass-atx-mid-tower-computer-case-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-lianli-lancool207.webp",
+      "supportedFormFactors": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 375
+    },
+    {
+      "id": "case-nzxt-h6flow",
+      "category": "case",
+      "name": "NZXT H6 Flow (White)",
+      "summary": "A full-size tower with good airflow.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 69.99,
+        "previous": 69.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 69.99
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0C89G9QDK",
+        "retailer": "Amazon"
+      },
+      "supportedFormFactors": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 365
+    },
+    {
+      "id": "case-nzxt-h7flow-2024",
+      "category": "case",
+      "name": "NZXT H7 Flow (2024) (White)",
+      "summary": "A full-size tower with good airflow.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 69.99,
+        "previous": 69.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 69.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1832873-REG/nzxt_cm_h72fw_01_h7_flow_mid_tower_case.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/case-nzxt-h7flow-2024.webp",
+      "supportedFormFactors": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 410
+    },
+    {
+      "id": "case-nzxt-h3flow",
+      "category": "case",
+      "name": "NZXT H3 Flow (White)",
+      "summary": "A smaller tower for compact motherboards.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 59.99,
+        "previous": 59.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 59.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1935176-REG/nzxt_cc_h31fw_01_h3_flow_micro_atx_case.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/case-nzxt-h3flow.webp",
+      "supportedFormFactors": [
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 352
+    },
+    {
+      "id": "case-corsair-3500x",
+      "category": "case",
+      "name": "Corsair 3500X (White)",
+      "summary": "A full-size tower with good airflow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 99.99,
+        "previous": 99.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 99.99
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0CZV22HDF",
+        "retailer": "Amazon"
+      },
+      "supportedFormFactors": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 425
+    },
+    {
+      "id": "case-corsair-frame4000d",
+      "category": "case",
+      "name": "Corsair FRAME 4000D RS",
+      "summary": "A full-size tower with good airflow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 84.99,
+        "previous": 84.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 84.99
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0DPJ9K8WK",
+        "retailer": "Amazon"
+      },
+      "image": "images/case-corsair-frame4000d.webp",
+      "supportedFormFactors": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 430
+    },
+    {
+      "id": "case-fractal-meshify3",
+      "category": "case",
+      "name": "Fractal Design Meshify 3",
+      "summary": "A full-size tower with good airflow.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 131.99,
+        "previous": 131.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 131.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/697570/fractal-design-meshify-3-tempered-glass-atx-mid-tower-computer-case-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-fractal-meshify3.webp",
+      "supportedFormFactors": [
+        "ATX",
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 349
+    },
+    {
+      "id": "case-asus-ap201",
+      "category": "case",
+      "name": "Asus PRIME AP201",
+      "summary": "A smaller tower for compact motherboards.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 69.99,
+        "previous": 69.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 69.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/651914/asus-prime-ap201-microatx-mini-tower-computer-case-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-asus-ap201.webp",
+      "supportedFormFactors": [
+        "mATX",
+        "ITX"
+      ],
+      "maxGpuLengthMm": 338
+    },
+    {
+      "id": "cool-hyper212-3dhp",
+      "category": "cooling",
+      "name": "Cooler Master Hyper 212 3DHP Black",
+      "summary": "A quiet air cooler for most processors.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 29.99,
+        "previous": 29.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 29.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1931232-REG/cooler_master_may_t2hp_217pk_r1_hyper_212_3dhp_black.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/cool-hyper212-3dhp.webp",
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cool-nzxt-krakencore-240",
+      "category": "cooling",
+      "name": "NZXT Kraken Core 240 RGB",
+      "summary": "A 240mm liquid cooler for hotter processors.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 95.99,
+        "previous": 95.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 95.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1935188-REG/nzxt_rl_kr24c_b1_kraken_core_240_rgb.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/cool-nzxt-krakencore-240.webp",
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cool-nzxt-krakenelite-360",
+      "category": "cooling",
+      "name": "NZXT Kraken Elite 360 RGB (2024)",
+      "summary": "A 360mm liquid cooler for hotter processors.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 299.99,
+        "previous": 299.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 299.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/686404/nzxt-kraken-elite-rgb-360mm-all-in-one-liquid-cpu-cooling-kit-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cool-nzxt-krakenelite-360.webp",
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cool-cm-360l-core",
+      "category": "cooling",
+      "name": "Cooler Master MasterLiquid 360L Core ARGB (White)",
+      "summary": "A 360mm liquid cooler for hotter processors.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 99.99,
+        "previous": 99.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 99.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1895465-REG/cooler_master_mlw_d36m_a18pz_rw_masterliquid_360l_core_argb.html",
+        "retailer": "B&H Photo"
+      },
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cool-msi-a15-360",
+      "category": "cooling",
+      "name": "MSI MAG CORELIQUID A15 360",
+      "summary": "A 360mm liquid cooler for hotter processors.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 89.99,
+        "previous": 89.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 89.99
+          }
+        ],
+        "retailerUrl": "https://www.walmart.com/ip/MSI-MAG-CORELIQUID-A15-360-WMT-ARGB-Liquid-CPU-Cooler-360mm-AIO-UNI-Bracket-Intel-AMD-LGA-1700-1851-AM4-AM5-Pre-installed-Fans-Black/19328119643",
+        "retailer": "Walmart"
+      },
+      "image": "images/cool-msi-a15-360.webp",
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cool-lianli-galahad2lcd-360",
+      "category": "cooling",
+      "name": "Lian Li Galahad II LCD 360 (White)",
+      "summary": "A 360mm liquid cooler for hotter processors.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 190.42,
+        "previous": 190.42,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 190.42
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0CRTX63XS",
+        "retailer": "Amazon"
+      },
+      "image": "images/cool-lianli-galahad2lcd-360.webp",
+      "sockets": [
+        "AM5",
+        "AM4",
+        "LGA1700",
+        "LGA1851"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cpu-r7-7700",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 7700",
+      "summary": "Strong for gaming and streaming at the same time. Comes with a cooler.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 263.99,
+        "previous": 263.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 263.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/674526/amd-ryzen-7-7700-raphael-am5-38ghz-8-core-boxed-processor-wraith-prism-cooler-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-r7-7700.webp",
+      "socket": "AM5",
+      "drawWatts": 65,
+      "includesCooler": true
+    },
+    {
+      "id": "cpu-r7-7700x",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 7700X",
+      "summary": "Strong for gaming and streaming at the same time.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 219.99,
+        "previous": 219.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 219.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/674502/amd-ryzen-7-7700x-raphael-am5-45ghz-8-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-r7-7700x.webp",
+      "socket": "AM5",
+      "drawWatts": 105,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-r9-7900x",
+      "category": "cpu",
+      "name": "AMD Ryzen 9 7900X",
+      "summary": "Plenty of cores for gaming plus creative work.",
+      "tier": "high",
+      "uses": [
+        "workstation",
+        "streaming",
+        "gaming"
+      ],
+      "price": {
+        "current": 279.99,
+        "previous": 279.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 279.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/674504/amd-ryzen-9-7900x-raphael-am5-47ghz-12-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-r9-7900x.webp",
+      "socket": "AM5",
+      "drawWatts": 170,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-r5-8400f",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 8400F",
+      "summary": "A good fit for 1080p and 1440p games and daily use. Comes with a cooler.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 129.99,
+        "previous": 129.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 129.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/680439/amd-ryzen-5-8400f-phoenix-am5-420ghz-6-core-boxed-processor-wraith-stealth-cooler-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-r5-8400f.webp",
+      "socket": "AM5",
+      "drawWatts": 65,
+      "includesCooler": true
+    },
+    {
+      "id": "cpu-r7-8700f",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 8700F",
+      "summary": "Strong for gaming and streaming at the same time. Comes with a cooler.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 199.99,
+        "previous": 199.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 199.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/680435/amd-ryzen-7-8700f-phoenix-am5-410ghz-8-core-boxed-processor-wraith-spire-cooler-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-r7-8700f.webp",
+      "socket": "AM5",
+      "drawWatts": 65,
+      "includesCooler": true
+    },
+    {
+      "id": "cpu-r7-9850x3d",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 9850X3D",
+      "summary": "A top pick for high-frame-rate gaming.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming"
+      ],
+      "price": {
+        "current": 454,
+        "previous": 454,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 454
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1944461-REG/amd_100_100001973wof_ryzen_7_9850x3d_4_7.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/cpu-r7-9850x3d.webp",
+      "socket": "AM5",
+      "drawWatts": 120,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-r9-9900x3d",
+      "category": "cpu",
+      "name": "AMD Ryzen 9 9900X3D",
+      "summary": "A top pick for high-frame-rate gaming.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming"
+      ],
+      "price": {
+        "current": 499.99,
+        "previous": 499.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 499.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1878569-REG/amd_ryzen_9_9900x3d_4_4.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/cpu-r9-9900x3d.webp",
+      "socket": "AM5",
+      "drawWatts": 120,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-r9-9950x",
+      "category": "cpu",
+      "name": "AMD Ryzen 9 9950X",
+      "summary": "Lots of cores for editing, rendering, and streaming.",
+      "tier": "top",
+      "uses": [
+        "workstation",
+        "streaming",
+        "gaming"
+      ],
+      "price": {
+        "current": 499.99,
+        "previous": 499.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 499.99
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/dp/B0D6NNRBGP",
+        "retailer": "Amazon"
+      },
+      "image": "images/cpu-r9-9950x.webp",
+      "socket": "AM5",
+      "drawWatts": 170,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-cu5-225",
+      "category": "cpu",
+      "name": "Intel Core Ultra 5 225",
+      "summary": "Strong for gaming and streaming at the same time. Comes with a cooler.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 165.99,
+        "previous": 165.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 165.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1860687-REG/intel_bx80768225_core_ultra_5_225.html",
+        "retailer": "B&H Photo"
+      },
+      "socket": "LGA1851",
+      "drawWatts": 65,
+      "includesCooler": true
+    },
+    {
+      "id": "cpu-cu5-225f",
+      "category": "cpu",
+      "name": "Intel Core Ultra 5 225F",
+      "summary": "Strong for gaming and streaming at the same time. Comes with a cooler.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 163.31,
+        "previous": 163.31,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 163.31
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1860688-REG/intel_bx80768225f_core_ultra_5_225f.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/cpu-cu5-225f.webp",
+      "socket": "LGA1851",
+      "drawWatts": 65,
+      "includesCooler": true
+    },
+    {
+      "id": "cpu-cu7-265",
+      "category": "cpu",
+      "name": "Intel Core Ultra 7 265",
+      "summary": "Lots of cores for editing, rendering, and streaming. Comes with a cooler.",
+      "tier": "high",
+      "uses": [
+        "workstation",
+        "streaming",
+        "gaming"
+      ],
+      "price": {
+        "current": 379.99,
+        "previous": 379.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 379.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1860689-REG/intel_bx80768265_core_ultra_7_265.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/cpu-cu7-265.webp",
+      "socket": "LGA1851",
+      "drawWatts": 65,
+      "includesCooler": true
+    },
+    {
+      "id": "cpu-cu7-270kplus",
+      "category": "cpu",
+      "name": "Intel Core Ultra 7 270K Plus",
+      "summary": "Lots of cores for editing, rendering, and streaming.",
+      "tier": "high",
+      "uses": [
+        "workstation",
+        "streaming",
+        "gaming"
+      ],
+      "price": {
+        "current": 279.99,
+        "previous": 279.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 279.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-37ghz-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-cu7-270kplus.webp",
+      "socket": "LGA1851",
+      "drawWatts": 125,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-cu5-250kplus",
+      "category": "cpu",
+      "name": "Intel Core Ultra 5 250K Plus",
+      "summary": "Lots of cores for editing, rendering, and streaming.",
+      "tier": "entry",
+      "uses": [
+        "workstation",
+        "streaming",
+        "gaming"
+      ],
+      "price": {
+        "current": 149.99,
+        "previous": 149.99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-12-11",
+            "price": 149.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/707438/intel-core-ultra-5-250k-plus-arrow-lake-42ghz-eighteen-core-lga-1851-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-cu5-250kplus.webp",
+      "socket": "LGA1851",
+      "drawWatts": 125,
+      "includesCooler": false
     }
   ]
 }

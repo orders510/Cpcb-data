@@ -1,0 +1,1620 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "sample": true,
+    "generatedAt": "2026-12-11T14:00:00.000Z"
+  },
+  "categories": [
+    {
+      "id": "cpu",
+      "label": "Processor",
+      "explanation": "The processor runs programs. A faster one helps games, creative apps, and having lots of things open."
+    },
+    {
+      "id": "motherboard",
+      "label": "Motherboard",
+      "explanation": "The motherboard is the board everything plugs into. It has to match the processor's socket."
+    },
+    {
+      "id": "gpu",
+      "label": "Graphics card",
+      "explanation": "The graphics card draws games and video. It is the main part that decides how smooth games look."
+    },
+    {
+      "id": "ram",
+      "label": "Memory",
+      "explanation": "Memory is short-term space for what you're doing right now. More of it helps many tabs, editing, and big games."
+    },
+    {
+      "id": "storage",
+      "label": "Storage",
+      "explanation": "Storage is where the PC keeps Windows, games, and files. Bigger means more room."
+    },
+    {
+      "id": "cooling",
+      "label": "Cooling",
+      "explanation": "Cooling keeps the processor from overheating. Some processors come with a cooler, and others need one."
+    },
+    {
+      "id": "psu",
+      "label": "Power supply",
+      "explanation": "The power supply feeds electricity to every part. It needs spare room above what the parts typically draw."
+    },
+    {
+      "id": "case",
+      "label": "Case",
+      "explanation": "The case is the box. It has to be big enough for the motherboard and the graphics card."
+    }
+  ],
+  "parts": [
+    {
+      "id": "cpu-r5-7600",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 7600",
+      "summary": "A good fit for 1080p games and daily use.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 179,
+        "previous": 189,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 209
+          },
+          {
+            "date": "2026-11-20",
+            "price": 199
+          },
+          {
+            "date": "2026-11-27",
+            "price": 199
+          },
+          {
+            "date": "2026-12-04",
+            "price": 189
+          },
+          {
+            "date": "2026-12-11",
+            "price": 179
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Ryzen%205%207600"
+      },
+      "socket": "AM5",
+      "drawWatts": 65,
+      "includesCooler": true
+    },
+    {
+      "id": "cpu-r5-9600x",
+      "category": "cpu",
+      "name": "AMD Ryzen 5 9600X",
+      "summary": "Newer and quicker, and still easy on power.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 219,
+        "previous": 239,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 279
+          },
+          {
+            "date": "2026-11-20",
+            "price": 259
+          },
+          {
+            "date": "2026-11-27",
+            "price": 249
+          },
+          {
+            "date": "2026-12-04",
+            "price": 239
+          },
+          {
+            "date": "2026-12-11",
+            "price": 219
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Ryzen%205%209600X"
+      },
+      "socket": "AM5",
+      "drawWatts": 65,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-r7-7800x3d",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 7800X3D",
+      "summary": "Extra cache that helps many games run faster.",
+      "tier": "high",
+      "uses": [
+        "gaming"
+      ],
+      "price": {
+        "current": 349,
+        "previous": 379,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 399
+          },
+          {
+            "date": "2026-11-20",
+            "price": 389
+          },
+          {
+            "date": "2026-11-27",
+            "price": 379
+          },
+          {
+            "date": "2026-12-04",
+            "price": 379
+          },
+          {
+            "date": "2026-12-11",
+            "price": 349
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Ryzen%207%207800X3D"
+      },
+      "socket": "AM5",
+      "drawWatts": 120,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-r7-9700x",
+      "category": "cpu",
+      "name": "AMD Ryzen 7 9700X",
+      "summary": "More cores for streaming software and work apps.",
+      "tier": "high",
+      "uses": [
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 309,
+        "previous": 329,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 349
+          },
+          {
+            "date": "2026-11-20",
+            "price": 339
+          },
+          {
+            "date": "2026-11-27",
+            "price": 329
+          },
+          {
+            "date": "2026-12-04",
+            "price": 329
+          },
+          {
+            "date": "2026-12-11",
+            "price": 309
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Ryzen%207%209700X"
+      },
+      "socket": "AM5",
+      "drawWatts": 65,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-r9-9900x",
+      "category": "cpu",
+      "name": "AMD Ryzen 9 9900X",
+      "summary": "Lots of cores for heavy creative work.",
+      "tier": "top",
+      "uses": [
+        "workstation",
+        "streaming"
+      ],
+      "price": {
+        "current": 429,
+        "previous": 469,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 499
+          },
+          {
+            "date": "2026-11-20",
+            "price": 489
+          },
+          {
+            "date": "2026-11-27",
+            "price": 479
+          },
+          {
+            "date": "2026-12-04",
+            "price": 469
+          },
+          {
+            "date": "2026-12-11",
+            "price": 429
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Ryzen%209%209900X"
+      },
+      "socket": "AM5",
+      "drawWatts": 120,
+      "includesCooler": false
+    },
+    {
+      "id": "cpu-i5-14600k",
+      "category": "cpu",
+      "name": "Intel Core i5-14600K",
+      "summary": "A fast Intel processor for games and work.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "workstation"
+      ],
+      "price": {
+        "current": 199,
+        "previous": 219,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 239
+          },
+          {
+            "date": "2026-11-20",
+            "price": 229
+          },
+          {
+            "date": "2026-11-27",
+            "price": 219
+          },
+          {
+            "date": "2026-12-04",
+            "price": 219
+          },
+          {
+            "date": "2026-12-11",
+            "price": 199
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Intel%20Core%20i5-14600K"
+      },
+      "socket": "LGA1700",
+      "drawWatts": 150,
+      "includesCooler": false
+    },
+    {
+      "id": "mb-b650m",
+      "category": "motherboard",
+      "name": "Gigabyte B650M DS3H",
+      "summary": "A compact board for a smaller case.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 119,
+        "previous": 129,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 139
+          },
+          {
+            "date": "2026-11-20",
+            "price": 129
+          },
+          {
+            "date": "2026-11-27",
+            "price": 129
+          },
+          {
+            "date": "2026-12-04",
+            "price": 129
+          },
+          {
+            "date": "2026-12-11",
+            "price": 119
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Gigabyte%20B650M%20DS3H"
+      },
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "mATX"
+    },
+    {
+      "id": "mb-b650",
+      "category": "motherboard",
+      "name": "MSI MAG B650 Tomahawk WiFi",
+      "summary": "A standard board with room to add parts later.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 179,
+        "previous": 179,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 189
+          },
+          {
+            "date": "2026-11-20",
+            "price": 189
+          },
+          {
+            "date": "2026-11-27",
+            "price": 179
+          },
+          {
+            "date": "2026-12-04",
+            "price": 179
+          },
+          {
+            "date": "2026-12-11",
+            "price": 179
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=MSI%20MAG%20B650%20Tomahawk%20WiFi"
+      },
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-b850",
+      "category": "motherboard",
+      "name": "ASUS TUF Gaming B850-PLUS WIFI",
+      "summary": "A newer board for Ryzen 7000 and 9000 processors.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 209,
+        "previous": 229,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 249
+          },
+          {
+            "date": "2026-11-20",
+            "price": 239
+          },
+          {
+            "date": "2026-11-27",
+            "price": 229
+          },
+          {
+            "date": "2026-12-04",
+            "price": 229
+          },
+          {
+            "date": "2026-12-11",
+            "price": 209
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=ASUS%20TUF%20Gaming%20B850-PLUS%20WIFI"
+      },
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-x870",
+      "category": "motherboard",
+      "name": "Gigabyte X870 AORUS ELITE WIFI7",
+      "summary": "More connections for extra drives and accessories.",
+      "tier": "top",
+      "uses": [
+        "workstation",
+        "streaming"
+      ],
+      "price": {
+        "current": 289,
+        "previous": 309,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 329
+          },
+          {
+            "date": "2026-11-20",
+            "price": 319
+          },
+          {
+            "date": "2026-11-27",
+            "price": 309
+          },
+          {
+            "date": "2026-12-04",
+            "price": 309
+          },
+          {
+            "date": "2026-12-11",
+            "price": 289
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Gigabyte%20X870%20AORUS%20ELITE%20WIFI7"
+      },
+      "socket": "AM5",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-b760",
+      "category": "motherboard",
+      "name": "MSI PRO B760-P WIFI",
+      "summary": "A standard Intel board that uses DDR5 memory.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "workstation"
+      ],
+      "price": {
+        "current": 139,
+        "previous": 149,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 159
+          },
+          {
+            "date": "2026-11-20",
+            "price": 149
+          },
+          {
+            "date": "2026-11-27",
+            "price": 149
+          },
+          {
+            "date": "2026-12-04",
+            "price": 149
+          },
+          {
+            "date": "2026-12-11",
+            "price": 139
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=MSI%20PRO%20B760-P%20WIFI"
+      },
+      "socket": "LGA1700",
+      "ramType": "DDR5",
+      "formFactor": "ATX"
+    },
+    {
+      "id": "mb-b760-ddr4",
+      "category": "motherboard",
+      "name": "MSI PRO B760M-A DDR4",
+      "summary": "A compact Intel board that uses DDR4 memory.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 109,
+        "previous": 119,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 129
+          },
+          {
+            "date": "2026-11-20",
+            "price": 119
+          },
+          {
+            "date": "2026-11-27",
+            "price": 119
+          },
+          {
+            "date": "2026-12-04",
+            "price": 119
+          },
+          {
+            "date": "2026-12-11",
+            "price": 109
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=MSI%20PRO%20B760M-A%20DDR4"
+      },
+      "socket": "LGA1700",
+      "ramType": "DDR4",
+      "formFactor": "mATX"
+    },
+    {
+      "id": "gpu-rtx-4060",
+      "category": "gpu",
+      "name": "NVIDIA GeForce RTX 4060",
+      "summary": "Comfortable 1080p gaming.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 279,
+        "previous": 299,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 329
+          },
+          {
+            "date": "2026-11-20",
+            "price": 309
+          },
+          {
+            "date": "2026-11-27",
+            "price": 299
+          },
+          {
+            "date": "2026-12-04",
+            "price": 299
+          },
+          {
+            "date": "2026-12-11",
+            "price": 279
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=NVIDIA%20GeForce%20RTX%204060"
+      },
+      "drawWatts": 115,
+      "lengthMm": 240
+    },
+    {
+      "id": "gpu-rtx-5060",
+      "category": "gpu",
+      "name": "NVIDIA GeForce RTX 5060",
+      "summary": "A step up for 1080p, and lighter 1440p.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming"
+      ],
+      "price": {
+        "current": 329,
+        "previous": 349,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 379
+          },
+          {
+            "date": "2026-11-20",
+            "price": 359
+          },
+          {
+            "date": "2026-11-27",
+            "price": 349
+          },
+          {
+            "date": "2026-12-04",
+            "price": 349
+          },
+          {
+            "date": "2026-12-11",
+            "price": 329
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=NVIDIA%20GeForce%20RTX%205060"
+      },
+      "drawWatts": 145,
+      "lengthMm": 250
+    },
+    {
+      "id": "gpu-rtx-5070",
+      "category": "gpu",
+      "name": "NVIDIA GeForce RTX 5070",
+      "summary": "Made for 1440p gaming.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming"
+      ],
+      "price": {
+        "current": 549,
+        "previous": 599,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 629
+          },
+          {
+            "date": "2026-11-20",
+            "price": 599
+          },
+          {
+            "date": "2026-11-27",
+            "price": 579
+          },
+          {
+            "date": "2026-12-04",
+            "price": 599
+          },
+          {
+            "date": "2026-12-11",
+            "price": 549
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=NVIDIA%20GeForce%20RTX%205070"
+      },
+      "drawWatts": 250,
+      "lengthMm": 304
+    },
+    {
+      "id": "gpu-rtx-5070ti",
+      "category": "gpu",
+      "name": "NVIDIA GeForce RTX 5070 Ti",
+      "summary": "High settings at 1440p, and some 4K.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 749,
+        "previous": 799,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 849
+          },
+          {
+            "date": "2026-11-20",
+            "price": 799
+          },
+          {
+            "date": "2026-11-27",
+            "price": 779
+          },
+          {
+            "date": "2026-12-04",
+            "price": 799
+          },
+          {
+            "date": "2026-12-11",
+            "price": 749
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=NVIDIA%20GeForce%20RTX%205070%20Ti"
+      },
+      "drawWatts": 300,
+      "lengthMm": 340
+    },
+    {
+      "id": "gpu-rx-7800xt",
+      "category": "gpu",
+      "name": "AMD Radeon RX 7800 XT",
+      "summary": "A strong 1440p card from AMD.",
+      "tier": "mid",
+      "uses": [
+        "gaming"
+      ],
+      "price": {
+        "current": 429,
+        "previous": 449,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 489
+          },
+          {
+            "date": "2026-11-20",
+            "price": 469
+          },
+          {
+            "date": "2026-11-27",
+            "price": 449
+          },
+          {
+            "date": "2026-12-04",
+            "price": 449
+          },
+          {
+            "date": "2026-12-11",
+            "price": 429
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=AMD%20Radeon%20RX%207800%20XT"
+      },
+      "drawWatts": 263,
+      "lengthMm": 280
+    },
+    {
+      "id": "ram-16-ddr5",
+      "category": "ram",
+      "name": "Teamgroup T-Create 16GB DDR5-6000",
+      "summary": "Enough for everyday use and most games.",
+      "tier": "entry",
+      "uses": [
+        "everyday",
+        "gaming"
+      ],
+      "price": {
+        "current": 64,
+        "previous": 79,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 89
+          },
+          {
+            "date": "2026-11-20",
+            "price": 79
+          },
+          {
+            "date": "2026-11-27",
+            "price": 74
+          },
+          {
+            "date": "2026-12-04",
+            "price": 79
+          },
+          {
+            "date": "2026-12-11",
+            "price": 64
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Teamgroup%20T-Create%2016GB%20DDR5-6000"
+      },
+      "ramType": "DDR5",
+      "capacityGb": 16
+    },
+    {
+      "id": "ram-32-ddr5",
+      "category": "ram",
+      "name": "Corsair Vengeance 32GB DDR5-6000",
+      "summary": "A comfortable amount for games and creative apps.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation",
+        "everyday"
+      ],
+      "price": {
+        "current": 104,
+        "previous": 124,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 139
+          },
+          {
+            "date": "2026-11-20",
+            "price": 129
+          },
+          {
+            "date": "2026-11-27",
+            "price": 119
+          },
+          {
+            "date": "2026-12-04",
+            "price": 124
+          },
+          {
+            "date": "2026-12-11",
+            "price": 104
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Corsair%20Vengeance%2032GB%20DDR5-6000"
+      },
+      "ramType": "DDR5",
+      "capacityGb": 32
+    },
+    {
+      "id": "ram-64-ddr5",
+      "category": "ram",
+      "name": "G.Skill Ripjaws 64GB DDR5-6000",
+      "summary": "Room for big projects and lots of apps at once.",
+      "tier": "high",
+      "uses": [
+        "workstation",
+        "streaming"
+      ],
+      "price": {
+        "current": 198,
+        "previous": 219,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 239
+          },
+          {
+            "date": "2026-11-20",
+            "price": 229
+          },
+          {
+            "date": "2026-11-27",
+            "price": 219
+          },
+          {
+            "date": "2026-12-04",
+            "price": 219
+          },
+          {
+            "date": "2026-12-11",
+            "price": 198
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=G.Skill%20Ripjaws%2064GB%20DDR5-6000"
+      },
+      "ramType": "DDR5",
+      "capacityGb": 64
+    },
+    {
+      "id": "ram-32-ddr4",
+      "category": "ram",
+      "name": "Corsair Vengeance 32GB DDR4-3600",
+      "summary": "32GB for motherboards that take DDR4.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 79,
+        "previous": 89,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 99
+          },
+          {
+            "date": "2026-11-20",
+            "price": 89
+          },
+          {
+            "date": "2026-11-27",
+            "price": 89
+          },
+          {
+            "date": "2026-12-04",
+            "price": 89
+          },
+          {
+            "date": "2026-12-11",
+            "price": 79
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Corsair%20Vengeance%2032GB%20DDR4-3600"
+      },
+      "ramType": "DDR4",
+      "capacityGb": 32
+    },
+    {
+      "id": "ssd-1tb",
+      "category": "storage",
+      "name": "WD Black SN770 1TB",
+      "summary": "Room for Windows, apps, and a handful of games.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 72,
+        "previous": 79,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 89
+          },
+          {
+            "date": "2026-11-20",
+            "price": 84
+          },
+          {
+            "date": "2026-11-27",
+            "price": 79
+          },
+          {
+            "date": "2026-12-04",
+            "price": 79
+          },
+          {
+            "date": "2026-12-11",
+            "price": 72
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=WD%20Black%20SN770%201TB"
+      },
+      "capacityGb": 1000
+    },
+    {
+      "id": "ssd-2tb",
+      "category": "storage",
+      "name": "Samsung 990 EVO Plus 2TB",
+      "summary": "Comfortable space for games and video files.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 128,
+        "previous": 139,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 159
+          },
+          {
+            "date": "2026-11-20",
+            "price": 149
+          },
+          {
+            "date": "2026-11-27",
+            "price": 139
+          },
+          {
+            "date": "2026-12-04",
+            "price": 139
+          },
+          {
+            "date": "2026-12-11",
+            "price": 128
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Samsung%20990%20EVO%20Plus%202TB"
+      },
+      "capacityGb": 2000
+    },
+    {
+      "id": "ssd-4tb",
+      "category": "storage",
+      "name": "WD Black SN850X 4TB",
+      "summary": "Lots of room for big project files.",
+      "tier": "high",
+      "uses": [
+        "workstation",
+        "streaming",
+        "gaming"
+      ],
+      "price": {
+        "current": 249,
+        "previous": 279,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 299
+          },
+          {
+            "date": "2026-11-20",
+            "price": 289
+          },
+          {
+            "date": "2026-11-27",
+            "price": 279
+          },
+          {
+            "date": "2026-12-04",
+            "price": 279
+          },
+          {
+            "date": "2026-12-11",
+            "price": 249
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=WD%20Black%20SN850X%204TB"
+      },
+      "capacityGb": 4000
+    },
+    {
+      "id": "cooler-included",
+      "category": "cooling",
+      "name": "Cooler included in the box",
+      "summary": "Use the cooler that comes with the processor.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 0,
+        "previous": 0,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 0
+          },
+          {
+            "date": "2026-11-20",
+            "price": 0
+          },
+          {
+            "date": "2026-11-27",
+            "price": 0
+          },
+          {
+            "date": "2026-12-04",
+            "price": 0
+          },
+          {
+            "date": "2026-12-11",
+            "price": 0
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Cooler%20included%20in%20the%20box"
+      },
+      "sockets": [
+        "AM5",
+        "LGA1700"
+      ],
+      "requiresIncludedCooler": true
+    },
+    {
+      "id": "cooler-tower",
+      "category": "cooling",
+      "name": "Thermalright Peerless Assassin 120",
+      "summary": "A quiet air cooler for most processors.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 36,
+        "previous": 42,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 45
+          },
+          {
+            "date": "2026-11-20",
+            "price": 42
+          },
+          {
+            "date": "2026-11-27",
+            "price": 42
+          },
+          {
+            "date": "2026-12-04",
+            "price": 42
+          },
+          {
+            "date": "2026-12-11",
+            "price": 36
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Thermalright%20Peerless%20Assassin%20120"
+      },
+      "sockets": [
+        "AM5",
+        "LGA1700"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cooler-240",
+      "category": "cooling",
+      "name": "ARCTIC Liquid Freezer III 240",
+      "summary": "Liquid cooling for hotter processors.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 89,
+        "previous": 99,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 109
+          },
+          {
+            "date": "2026-11-20",
+            "price": 99
+          },
+          {
+            "date": "2026-11-27",
+            "price": 99
+          },
+          {
+            "date": "2026-12-04",
+            "price": 99
+          },
+          {
+            "date": "2026-12-11",
+            "price": 89
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=ARCTIC%20Liquid%20Freezer%20III%20240"
+      },
+      "sockets": [
+        "AM5",
+        "LGA1700"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "cooler-360",
+      "category": "cooling",
+      "name": "ARCTIC Liquid Freezer III 360",
+      "summary": "More cooling headroom for hot, high-core processors.",
+      "tier": "top",
+      "uses": [
+        "workstation",
+        "streaming",
+        "gaming"
+      ],
+      "price": {
+        "current": 119,
+        "previous": 129,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 139
+          },
+          {
+            "date": "2026-11-20",
+            "price": 129
+          },
+          {
+            "date": "2026-11-27",
+            "price": 129
+          },
+          {
+            "date": "2026-12-04",
+            "price": 129
+          },
+          {
+            "date": "2026-12-11",
+            "price": 119
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=ARCTIC%20Liquid%20Freezer%20III%20360"
+      },
+      "sockets": [
+        "AM5",
+        "LGA1700"
+      ],
+      "requiresIncludedCooler": false
+    },
+    {
+      "id": "psu-550",
+      "category": "psu",
+      "name": "Corsair CX550",
+      "summary": "Enough for an entry graphics card.",
+      "tier": "entry",
+      "uses": [
+        "everyday",
+        "gaming"
+      ],
+      "price": {
+        "current": 59,
+        "previous": 59,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 64
+          },
+          {
+            "date": "2026-11-20",
+            "price": 59
+          },
+          {
+            "date": "2026-11-27",
+            "price": 59
+          },
+          {
+            "date": "2026-12-04",
+            "price": 59
+          },
+          {
+            "date": "2026-12-11",
+            "price": 59
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Corsair%20CX550"
+      },
+      "wattage": 550
+    },
+    {
+      "id": "psu-650",
+      "category": "psu",
+      "name": "MSI MAG A650BN",
+      "summary": "A modest step up from the smallest supply.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 69,
+        "previous": 74,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 79
+          },
+          {
+            "date": "2026-11-20",
+            "price": 74
+          },
+          {
+            "date": "2026-11-27",
+            "price": 74
+          },
+          {
+            "date": "2026-12-04",
+            "price": 74
+          },
+          {
+            "date": "2026-12-11",
+            "price": 69
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=MSI%20MAG%20A650BN"
+      },
+      "wattage": 650
+    },
+    {
+      "id": "psu-750",
+      "category": "psu",
+      "name": "Corsair RM750x",
+      "summary": "A common choice beside a mid-range graphics card.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "streaming",
+        "everyday",
+        "workstation"
+      ],
+      "price": {
+        "current": 109,
+        "previous": 109,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 119
+          },
+          {
+            "date": "2026-11-20",
+            "price": 114
+          },
+          {
+            "date": "2026-11-27",
+            "price": 109
+          },
+          {
+            "date": "2026-12-04",
+            "price": 109
+          },
+          {
+            "date": "2026-12-11",
+            "price": 109
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Corsair%20RM750x"
+      },
+      "wattage": 750
+    },
+    {
+      "id": "psu-850",
+      "category": "psu",
+      "name": "Seasonic Focus GX-850",
+      "summary": "Spare room for a high-end graphics card.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 129,
+        "previous": 139,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 149
+          },
+          {
+            "date": "2026-11-20",
+            "price": 139
+          },
+          {
+            "date": "2026-11-27",
+            "price": 139
+          },
+          {
+            "date": "2026-12-04",
+            "price": 139
+          },
+          {
+            "date": "2026-12-11",
+            "price": 129
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Seasonic%20Focus%20GX-850"
+      },
+      "wattage": 850
+    },
+    {
+      "id": "psu-1000",
+      "category": "psu",
+      "name": "Corsair RM1000x",
+      "summary": "Extra room if you want to upgrade the graphics card later.",
+      "tier": "top",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 169,
+        "previous": 189,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 199
+          },
+          {
+            "date": "2026-11-20",
+            "price": 189
+          },
+          {
+            "date": "2026-11-27",
+            "price": 179
+          },
+          {
+            "date": "2026-12-04",
+            "price": 189
+          },
+          {
+            "date": "2026-12-11",
+            "price": 169
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Corsair%20RM1000x"
+      },
+      "wattage": 1000
+    },
+    {
+      "id": "case-matx",
+      "category": "case",
+      "name": "Lian Li Lancool 205M",
+      "summary": "A smaller tower for compact motherboards.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 79,
+        "previous": 79,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 89
+          },
+          {
+            "date": "2026-11-20",
+            "price": 84
+          },
+          {
+            "date": "2026-11-27",
+            "price": 79
+          },
+          {
+            "date": "2026-12-04",
+            "price": 79
+          },
+          {
+            "date": "2026-12-11",
+            "price": 79
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Lian%20Li%20Lancool%20205M"
+      },
+      "supportedFormFactors": [
+        "ITX",
+        "mATX"
+      ],
+      "maxGpuLengthMm": 330
+    },
+    {
+      "id": "case-atx",
+      "category": "case",
+      "name": "Fractal Design Pop Air",
+      "summary": "A standard tower that fits most parts.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 99,
+        "previous": 89,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 79
+          },
+          {
+            "date": "2026-11-20",
+            "price": 84
+          },
+          {
+            "date": "2026-11-27",
+            "price": 89
+          },
+          {
+            "date": "2026-12-04",
+            "price": 89
+          },
+          {
+            "date": "2026-12-11",
+            "price": 99
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Fractal%20Design%20Pop%20Air"
+      },
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 380
+    },
+    {
+      "id": "case-air",
+      "category": "case",
+      "name": "Fractal Design North",
+      "summary": "A roomy tower with a wood front and space for a long graphics card.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 139,
+        "previous": 149,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 159
+          },
+          {
+            "date": "2026-11-20",
+            "price": 149
+          },
+          {
+            "date": "2026-11-27",
+            "price": 149
+          },
+          {
+            "date": "2026-12-04",
+            "price": 149
+          },
+          {
+            "date": "2026-12-11",
+            "price": 139
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Fractal%20Design%20North"
+      },
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 355
+    },
+    {
+      "id": "case-itx",
+      "category": "case",
+      "name": "Cooler Master NR200P",
+      "summary": "A very small case. Only Mini-ITX motherboards fit.",
+      "tier": "mid",
+      "uses": [
+        "everyday",
+        "gaming"
+      ],
+      "price": {
+        "current": 109,
+        "previous": 119,
+        "lastUpdated": "2026-12-11",
+        "history": [
+          {
+            "date": "2026-11-13",
+            "price": 129
+          },
+          {
+            "date": "2026-11-20",
+            "price": 119
+          },
+          {
+            "date": "2026-11-27",
+            "price": 119
+          },
+          {
+            "date": "2026-12-04",
+            "price": 119
+          },
+          {
+            "date": "2026-12-11",
+            "price": 109
+          }
+        ],
+        "retailerUrl": "https://www.amazon.com/s?k=Cooler%20Master%20NR200P"
+      },
+      "supportedFormFactors": [
+        "ITX"
+      ],
+      "maxGpuLengthMm": 300
+    }
+  ]
+}

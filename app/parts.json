@@ -1095,7 +1095,8 @@
         "ITX"
       ],
       "maxGpuLengthMm": 325,
-      "image": "images/case-itx.webp"
+      "image": "images/case-itx.webp",
+      "psuFormFactor": "SFX"
     },
     {
       "id": "cpu-r7-9800x3d",

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "sample": true,
+    "generatedAt": "2026-12-11T14:00:00.000Z"
+  },
+  "items": [
+    {
+      "id": "2026-12-11-appointments",
+      "date": "2026-12-11",
+      "kind": "shop",
+      "title": "Holiday builds are still by appointment",
+      "summary": "December does not change how a build gets scheduled.",
+      "body": "If you want a PC before the new year, send your list from the Configure tab or use Contact to call or email. The shop will talk the list through with you and set a time."
+    },
+    {
+      "id": "2026-12-10-gpu-dip",
+      "date": "2026-12-10",
+      "kind": "deal",
+      "title": "Graphics card estimates dipped",
+      "summary": "Several gaming cards in today's file are lower than the previous figures.",
+      "body": "The mid-range and high-end cards moved down in this morning's sample file. Watch a card or a ready-made build if you want a note the next time an estimate falls."
+    },
+    {
+      "id": "2026-12-09-wattage",
+      "date": "2026-12-09",
+      "kind": "tip",
+      "title": "What the wattage number is for",
+      "summary": "The number on a power supply is its maximum, not what the PC always uses.",
+      "body": "A 750W supply can deliver up to 750 watts. The PC draws less most of the time. Leaving spare room keeps the machine quieter when a game spikes. The configurator checks that spare room for the parts you pick."
+    },
+    {
+      "id": "2026-12-08-memory",
+      "date": "2026-12-08",
+      "kind": "news",
+      "title": "Memory estimates are still moving",
+      "summary": "DDR5 prices in the sample file have not sat still this fall.",
+      "body": "32GB and 64GB kits jumped around between November and this week. If memory is a big part of your budget, watch the kit you have in mind and decide after you talk the list through with the shop."
+    },
+    {
+      "id": "2026-12-07-resolution",
+      "date": "2026-12-07",
+      "kind": "tip",
+      "title": "1080p and 1440p, briefly",
+      "summary": "1080p is easier on the graphics card. 1440p looks sharper and asks more of it.",
+      "body": "A 1080p monitor has fewer pixels to draw, so an entry graphics card can keep up. 1440p is why the mid-range and high-end lists spend more on the card. Match the card to the monitor you have, or the one you want."
+    },
+    {
+      "id": "2026-12-06-how-a-list-works",
+      "date": "2026-12-06",
+      "kind": "shop",
+      "title": "How a list becomes a build",
+      "summary": "You start with a budget. The shop writes a parts list and talks it through with you.",
+      "body": "Sending a configuration from this app starts that conversation. Nothing is ordered until you and the shop agree. If you would rather bring your own parts, say so in the configurator."
+    }
+  ]
+}

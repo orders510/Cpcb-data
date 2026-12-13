@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-11T19:30:50.000Z"
+    "generatedAt": "2026-12-13T18:30:00.000Z"
   },
   "categories": [
     {
@@ -4094,6 +4094,521 @@
       "socket": "LGA1851",
       "drawWatts": 125,
       "includesCooler": false
+    },
+    {
+      "id": "case-nzxt-h9flow",
+      "category": "case",
+      "name": "NZXT H9 Flow (Black)",
+      "summary": "A showcase tower with glass on two sides and room for a very long graphics card.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 169.99,
+        "previous": 169.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 169.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1935177-REG/nzxt_cm_h92fb_01_h9_flow_dual_chamber_mid_tower.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/case-nzxt-h9flow.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 459
+    },
+    {
+      "id": "case-fractal-define7",
+      "category": "case",
+      "name": "Fractal Design Define 7 (Black)",
+      "summary": "A quiet tower with sound-dampening panels and lots of room for storage.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 194.99,
+        "previous": 194.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 194.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1561262-REG/fractal_design_fd_c_def7a_01_define_7_mid_tower.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/case-fractal-define7.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 491
+    },
+    {
+      "id": "case-corsair-7000d",
+      "category": "case",
+      "name": "Corsair 7000D Airflow",
+      "summary": "A very large tower with space for big graphics cards and lots of cooling.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 269.99,
+        "previous": 269.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 269.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1723207-REG/corsair_cc_9011218_ww_7000d_airflow_full_tower_atx.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/case-corsair-7000d.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 450
+    },
+    {
+      "id": "case-fractal-torrent-compact",
+      "category": "case",
+      "name": "Fractal Design Torrent Compact RGB",
+      "summary": "A smaller tower built to keep parts cool with strong airflow.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 184.99,
+        "previous": 184.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 184.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1733311-REG/fractal_design_fd_c_tor1c_02_torrent_compact_rgb_high_airflow.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/case-fractal-torrent-compact.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 330
+    },
+    {
+      "id": "case-thermaltake-versa-h18",
+      "category": "case",
+      "name": "Thermaltake Versa H18",
+      "summary": "A low-cost smaller tower for compact motherboards.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 54.99,
+        "previous": 54.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 54.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1573451-REG/thermaltake_ca_1j4_00s1wn_01_versa_h18_tempered_glass.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/case-thermaltake-versa-h18.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX"
+      ],
+      "maxGpuLengthMm": 350
+    },
+    {
+      "id": "case-lianli-lancool216",
+      "category": "case",
+      "name": "Lian Li LANCOOL 216 RGB (White)",
+      "summary": "A white tower with great airflow and room for a long graphics card.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 66.55,
+        "previous": 66.55,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 66.55
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/660144/lian-li-lancool-216-rgb-tempered-glass-atx-mid-tower-computer-case-white",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-lianli-lancool216.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 392
+    },
+    {
+      "id": "case-nzxt-h5flow-2024",
+      "category": "case",
+      "name": "NZXT H5 Flow RGB (2024) (White)",
+      "summary": "A white tower with good airflow and a simple look.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 76.79,
+        "previous": 76.79,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 76.79
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/683255/nzxt-h5-flow-rgb-%282024%29-tempered-glass-atx-mid-tower-computer-case-white",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-nzxt-h5flow-2024.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 365
+    },
+    {
+      "id": "case-montech-air903max",
+      "category": "case",
+      "name": "Montech AIR 903 MAX (White)",
+      "summary": "A white tower with a mesh front for strong airflow at a low price.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 71.99,
+        "previous": 71.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 71.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/665551/montech-air-903-max-atx-mid-tower-computer-case-white",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-montech-air903max.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 400
+    },
+    {
+      "id": "case-phanteks-nv5mk2",
+      "category": "case",
+      "name": "Phanteks NV5 MK2 RGB",
+      "summary": "A glass showcase tower with a roomy fit for a long graphics card.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 99.99,
+        "previous": 99.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 99.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/684015/phanteks-nv5-mk2-rgb-tempered-glass-atx-mid-tower-computer-case-black",
+        "retailer": "Micro Center"
+      },
+      "image": "images/case-phanteks-nv5mk2.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 440
+    },
+    {
+      "id": "case-fractal-terra",
+      "category": "case",
+      "name": "Fractal Design Terra (Graphite)",
+      "summary": "A very small case with a wood-style look. Only Mini-ITX motherboards and small SFX power supplies fit.",
+      "tier": "high",
+      "uses": [
+        "everyday",
+        "gaming"
+      ],
+      "price": {
+        "current": 199.99,
+        "previous": 199.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 199.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/668213/fractal-design-terra-mini-itx-mini-tower-computer-case-graphite",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-fractal-terra.webp",
+      "supportedFormFactors": [
+        "ITX"
+      ],
+      "maxGpuLengthMm": 322,
+      "psuFormFactor": "SFX"
+    },
+    {
+      "id": "case-lianli-lancool3",
+      "category": "case",
+      "name": "Lian Li LANCOOL III RGB",
+      "summary": "A roomy tower with excellent airflow and space for large parts.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 143.99,
+        "previous": 143.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 143.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/649250/lian-li-lancool-iii-rgb-tempered-glass-atx-mid-tower-computer-case-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-lianli-lancool3.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 420
+    },
+    {
+      "id": "case-coolermaster-q300l",
+      "category": "case",
+      "name": "Cooler Master MasterBox Q300L",
+      "summary": "A low-cost small tower for compact motherboards.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday"
+      ],
+      "price": {
+        "current": 31.99,
+        "previous": 31.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 31.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/503389/cooler-master-masterbox-q300l-microatx-mini-tower-computer-case-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-coolermaster-q300l.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX"
+      ],
+      "maxGpuLengthMm": 360
+    },
+    {
+      "id": "case-lianli-lancool217",
+      "category": "case",
+      "name": "Lian Li LANCOOL 217 (White)",
+      "summary": "A white tower with a wide-open front for strong airflow.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 149.99,
+        "previous": 149.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 149.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/691918/lian-li-lancool-217-tempered-glass-atx-mid-tower-computer-case-white",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-lianli-lancool217.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 380
+    },
+    {
+      "id": "case-nzxt-h2flow",
+      "category": "case",
+      "name": "NZXT H2 Flow",
+      "summary": "A small, tidy case for Mini-ITX builds. Only SFX power supplies fit.",
+      "tier": "mid",
+      "uses": [
+        "everyday",
+        "gaming"
+      ],
+      "price": {
+        "current": 149.99,
+        "previous": 149.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 149.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/705122/nzxt-h2-flow-mini-itx-mini-tower-computer-case-black",
+        "retailer": "Micro Center"
+      },
+      "image": "images/case-nzxt-h2flow.webp",
+      "supportedFormFactors": [
+        "ITX"
+      ],
+      "maxGpuLengthMm": 331,
+      "psuFormFactor": "SFX"
+    },
+    {
+      "id": "case-phanteks-evolvx2",
+      "category": "case",
+      "name": "Phanteks Evolv X2",
+      "summary": "A full-size tower with a glass front and room for lots of parts.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 129.99,
+        "previous": 129.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 129.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/691948/phanteks-evolv-x2-tempered-glass-atx-mid-tower-computer-case-black",
+        "retailer": "Micro Center"
+      },
+      "image": "images/case-phanteks-evolvx2.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "maxGpuLengthMm": 380
+    },
+    {
+      "id": "case-fractal-northxl",
+      "category": "case",
+      "name": "Fractal Design North XL (White/Oak)",
+      "summary": "A large white tower with a wood front and glass side.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 199.99,
+        "previous": 199.99,
+        "lastUpdated": "2026-12-13",
+        "history": [
+          {
+            "date": "2026-12-13",
+            "price": 199.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/677280/fractal-design-north-xl-tempered-tinted-glass-eatx-mid-tower-computer-case-white-oak",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-fractal-northxl.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ]
     }
   ]
 }

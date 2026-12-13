@@ -73,7 +73,8 @@
       "socket": "AM5",
       "drawWatts": 65,
       "includesCooler": true,
-      "image": "images/cpu-r5-7600.webp"
+      "image": "images/cpu-r5-7600.webp",
+      "brand": "AMD"
     },
     {
       "id": "cpu-r5-9600x",
@@ -102,7 +103,8 @@
       "socket": "AM5",
       "drawWatts": 65,
       "includesCooler": false,
-      "image": "images/cpu-r5-9600x.webp"
+      "image": "images/cpu-r5-9600x.webp",
+      "brand": "AMD"
     },
     {
       "id": "cpu-r7-7800x3d",
@@ -129,7 +131,8 @@
       "socket": "AM5",
       "drawWatts": 120,
       "includesCooler": false,
-      "image": "images/cpu-r7-7800x3d.webp"
+      "image": "images/cpu-r7-7800x3d.webp",
+      "brand": "AMD"
     },
     {
       "id": "cpu-r7-9700x",
@@ -157,7 +160,8 @@
       "socket": "AM5",
       "drawWatts": 65,
       "includesCooler": false,
-      "image": "images/cpu-r7-9700x.webp"
+      "image": "images/cpu-r7-9700x.webp",
+      "brand": "AMD"
     },
     {
       "id": "cpu-r9-9900x",
@@ -185,7 +189,8 @@
       "socket": "AM5",
       "drawWatts": 120,
       "includesCooler": false,
-      "image": "images/cpu-r9-9900x.webp"
+      "image": "images/cpu-r9-9900x.webp",
+      "brand": "AMD"
     },
     {
       "id": "cpu-i5-14600k",
@@ -214,7 +219,8 @@
       "socket": "LGA1700",
       "drawWatts": 150,
       "includesCooler": false,
-      "image": "images/cpu-i5-14600k.webp"
+      "image": "images/cpu-i5-14600k.webp",
+      "brand": "Intel"
     },
     {
       "id": "mb-b650m",
@@ -242,7 +248,9 @@
       "socket": "AM5",
       "ramType": "DDR5",
       "formFactor": "mATX",
-      "image": "images/mb-b650m.webp"
+      "image": "images/mb-b650m.webp",
+      "chipset": "B650",
+      "pcieGen": 4
     },
     {
       "id": "mb-b650",
@@ -271,7 +279,9 @@
       "socket": "AM5",
       "ramType": "DDR5",
       "formFactor": "ATX",
-      "image": "images/mb-b650.webp"
+      "image": "images/mb-b650.webp",
+      "chipset": "B650",
+      "pcieGen": 4
     },
     {
       "id": "mb-b850",
@@ -300,7 +310,9 @@
       "socket": "AM5",
       "ramType": "DDR5",
       "formFactor": "ATX",
-      "image": "images/mb-b850.webp"
+      "image": "images/mb-b850.webp",
+      "chipset": "B850",
+      "pcieGen": 5
     },
     {
       "id": "mb-x870",
@@ -328,7 +340,9 @@
       "socket": "AM5",
       "ramType": "DDR5",
       "formFactor": "ATX",
-      "image": "images/mb-x870.webp"
+      "image": "images/mb-x870.webp",
+      "chipset": "X870",
+      "pcieGen": 5
     },
     {
       "id": "mb-b760",
@@ -356,7 +370,9 @@
       },
       "socket": "LGA1700",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "B760",
+      "pcieGen": 5
     },
     {
       "id": "mb-b760-ddr4",
@@ -384,7 +400,9 @@
       "socket": "LGA1700",
       "ramType": "DDR4",
       "formFactor": "mATX",
-      "image": "images/mb-b760-ddr4.webp"
+      "image": "images/mb-b760-ddr4.webp",
+      "chipset": "B760",
+      "pcieGen": 4
     },
     {
       "id": "gpu-rtx-4060",
@@ -411,7 +429,9 @@
       },
       "drawWatts": 130,
       "lengthMm": 240,
-      "image": "images/gpu-rtx-4060.webp"
+      "image": "images/gpu-rtx-4060.webp",
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "gpu-rtx-5060",
@@ -439,7 +459,9 @@
       },
       "drawWatts": 145,
       "lengthMm": 250,
-      "image": "images/gpu-rtx-5060.webp"
+      "image": "images/gpu-rtx-5060.webp",
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "gpu-rtx-5070",
@@ -466,7 +488,9 @@
       },
       "drawWatts": 250,
       "lengthMm": 304,
-      "image": "images/gpu-rtx-5070.webp"
+      "image": "images/gpu-rtx-5070.webp",
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "gpu-rtx-5070ti",
@@ -494,7 +518,9 @@
       },
       "drawWatts": 300,
       "lengthMm": 304,
-      "image": "images/gpu-rtx-5070ti.webp"
+      "image": "images/gpu-rtx-5070ti.webp",
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "gpu-rx-7800xt",
@@ -520,7 +546,9 @@
       },
       "drawWatts": 304,
       "lengthMm": 330,
-      "image": "images/gpu-rx-7800xt.webp"
+      "image": "images/gpu-rx-7800xt.webp",
+      "brand": "AMD",
+      "pcieGen": 5
     },
     {
       "id": "ram-16-ddr5",
@@ -546,7 +574,8 @@
         "retailer": "B&H Photo"
       },
       "ramType": "DDR5",
-      "capacityGb": 16
+      "capacityGb": 16,
+      "heightMm": 44
     },
     {
       "id": "ram-32-ddr5",
@@ -575,7 +604,8 @@
       },
       "ramType": "DDR5",
       "capacityGb": 32,
-      "image": "images/ram-32-ddr5.webp"
+      "image": "images/ram-32-ddr5.webp",
+      "heightMm": 35
     },
     {
       "id": "ram-64-ddr5",
@@ -602,7 +632,8 @@
       },
       "ramType": "DDR5",
       "capacityGb": 64,
-      "image": "images/ram-64-ddr5.webp"
+      "image": "images/ram-64-ddr5.webp",
+      "heightMm": 35
     },
     {
       "id": "ram-32-ddr4",
@@ -629,7 +660,8 @@
       },
       "ramType": "DDR4",
       "capacityGb": 32,
-      "image": "images/ram-32-ddr4.webp"
+      "image": "images/ram-32-ddr4.webp",
+      "heightMm": 33.53
     },
     {
       "id": "ssd-1tb",
@@ -740,7 +772,8 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": true
+      "requiresIncludedCooler": true,
+      "coolerType": "air"
     },
     {
       "id": "cooler-tower",
@@ -774,7 +807,9 @@
         "LGA1851"
       ],
       "requiresIncludedCooler": false,
-      "image": "images/cooler-tower.webp"
+      "image": "images/cooler-tower.webp",
+      "coolerType": "air",
+      "heightMm": 155
     },
     {
       "id": "cooler-240",
@@ -807,7 +842,9 @@
         "LGA1851"
       ],
       "requiresIncludedCooler": false,
-      "image": "images/cooler-240.webp"
+      "image": "images/cooler-240.webp",
+      "coolerType": "liquid",
+      "radiatorMm": 240
     },
     {
       "id": "cooler-360",
@@ -840,7 +877,9 @@
         "LGA1851"
       ],
       "requiresIncludedCooler": false,
-      "image": "images/cooler-360.webp"
+      "image": "images/cooler-360.webp",
+      "coolerType": "liquid",
+      "radiatorMm": 360
     },
     {
       "id": "psu-550",
@@ -866,7 +905,8 @@
         "retailer": "Micro Center (in-store pickup)"
       },
       "wattage": 550,
-      "image": "images/psu-550.webp"
+      "image": "images/psu-550.webp",
+      "formFactor": "ATX"
     },
     {
       "id": "psu-650",
@@ -892,7 +932,8 @@
         "retailer": "Amazon"
       },
       "wattage": 650,
-      "image": "images/psu-650.webp"
+      "image": "images/psu-650.webp",
+      "formFactor": "ATX"
     },
     {
       "id": "psu-750",
@@ -920,7 +961,8 @@
         "retailer": "B&H Photo"
       },
       "wattage": 750,
-      "image": "images/psu-750.webp"
+      "image": "images/psu-750.webp",
+      "formFactor": "ATX"
     },
     {
       "id": "psu-850",
@@ -946,7 +988,8 @@
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1860766-REG/seasonic_electronics_focus_gx_850_atx3_850w_focus_v4_gx.html",
         "retailer": "B&H Photo"
       },
-      "wattage": 850
+      "wattage": 850,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-1000",
@@ -973,7 +1016,8 @@
         "retailer": "B&H Photo"
       },
       "wattage": 1000,
-      "image": "images/psu-1000.webp"
+      "image": "images/psu-1000.webp",
+      "formFactor": "ATX"
     },
     {
       "id": "case-matx",
@@ -1002,7 +1046,10 @@
         "ITX",
         "mATX"
       ],
-      "maxGpuLengthMm": 365
+      "maxGpuLengthMm": 365,
+      "maxCoolerHeightMm": 170,
+      "maxRadiatorMm": 240,
+      "color": "Black"
     },
     {
       "id": "case-atx",
@@ -1035,7 +1082,10 @@
         "ATX"
       ],
       "maxGpuLengthMm": 380,
-      "image": "images/case-atx.webp"
+      "image": "images/case-atx.webp",
+      "maxCoolerHeightMm": 170,
+      "maxRadiatorMm": 280,
+      "color": "Black"
     },
     {
       "id": "case-air",
@@ -1066,7 +1116,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 355
+      "maxGpuLengthMm": 355,
+      "maxCoolerHeightMm": 170,
+      "maxRadiatorMm": 360,
+      "color": "Black"
     },
     {
       "id": "case-itx",
@@ -1096,7 +1149,10 @@
       ],
       "maxGpuLengthMm": 325,
       "image": "images/case-itx.webp",
-      "psuFormFactor": "SFX"
+      "psuFormFactor": "SFX",
+      "maxCoolerHeightMm": 70,
+      "maxRadiatorMm": 120,
+      "color": "Black"
     },
     {
       "id": "cpu-r7-9800x3d",
@@ -1124,7 +1180,8 @@
       "image": "images/cpu-r7-9800x3d.webp",
       "socket": "AM5",
       "drawWatts": 120,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "AMD"
     },
     {
       "id": "cpu-r9-9950x3d",
@@ -1152,7 +1209,8 @@
       "image": "images/cpu-r9-9950x3d.webp",
       "socket": "AM5",
       "drawWatts": 170,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "AMD"
     },
     {
       "id": "cpu-r5-7600x",
@@ -1180,7 +1238,8 @@
       "image": "images/cpu-r5-7600x.webp",
       "socket": "AM5",
       "drawWatts": 105,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "AMD"
     },
     {
       "id": "cpu-cu5-245k",
@@ -1209,7 +1268,8 @@
       "image": "images/cpu-cu5-245k.webp",
       "socket": "LGA1851",
       "drawWatts": 125,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "Intel"
     },
     {
       "id": "cpu-cu9-285k",
@@ -1238,7 +1298,8 @@
       "image": "images/cpu-cu9-285k.webp",
       "socket": "LGA1851",
       "drawWatts": 125,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "Intel"
     },
     {
       "id": "cool-ps120se",
@@ -1272,7 +1333,9 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "coolerType": "air",
+      "heightMm": 154
     },
     {
       "id": "cool-nhd15g2",
@@ -1306,7 +1369,9 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "coolerType": "air",
+      "heightMm": 168
     },
     {
       "id": "cool-lf3pro360",
@@ -1340,7 +1405,9 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "coolerType": "liquid",
+      "radiatorMm": 360
     },
     {
       "id": "cool-hydroshift2-oled360",
@@ -1374,7 +1441,9 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "coolerType": "liquid",
+      "radiatorMm": 360
     },
     {
       "id": "mb-msi-b850-gaming-plus",
@@ -1403,7 +1472,9 @@
       "image": "images/mb-msi-b850-gaming-plus.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "B850",
+      "pcieGen": 5
     },
     {
       "id": "mb-gb-b850-aorus-elite",
@@ -1432,7 +1503,9 @@
       "image": "images/mb-gb-b850-aorus-elite.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "B850",
+      "pcieGen": 5
     },
     {
       "id": "mb-asus-strix-x870e-h",
@@ -1460,7 +1533,9 @@
       },
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "X870E",
+      "pcieGen": 5
     },
     {
       "id": "mb-asus-tuf-z890-plus",
@@ -1489,7 +1564,9 @@
       "image": "images/mb-asus-tuf-z890-plus.webp",
       "socket": "LGA1851",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "Z890",
+      "pcieGen": 5
     },
     {
       "id": "ram-gskill-z5neo-32-6000c30",
@@ -1547,7 +1624,8 @@
       },
       "image": "images/ram-corsair-veng-rgb-32-6000c36.webp",
       "ramType": "DDR5",
-      "capacityGb": 32
+      "capacityGb": 32,
+      "heightMm": 44
     },
     {
       "id": "ssd-crucial-p310-1tb",
@@ -1686,7 +1764,9 @@
       },
       "image": "images/gpu-asus-dual-5060-oc.webp",
       "drawWatts": 145,
-      "lengthMm": 228
+      "lengthMm": 228,
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "gpu-xfx-9060xt-16-swift",
@@ -1714,7 +1794,9 @@
       },
       "image": "images/gpu-xfx-9060xt-16-swift.webp",
       "drawWatts": 182,
-      "lengthMm": 270
+      "lengthMm": 270,
+      "brand": "AMD",
+      "pcieGen": 5
     },
     {
       "id": "gpu-sapphire-9070xt-pulse",
@@ -1742,7 +1824,9 @@
       },
       "image": "images/gpu-sapphire-9070xt-pulse.webp",
       "drawWatts": 304,
-      "lengthMm": 320
+      "lengthMm": 320,
+      "brand": "AMD",
+      "pcieGen": 5
     },
     {
       "id": "gpu-msi-5070ti-gaming-trio",
@@ -1770,7 +1854,9 @@
       },
       "image": "images/gpu-msi-5070ti-gaming-trio.webp",
       "drawWatts": 300,
-      "lengthMm": 338
+      "lengthMm": 338,
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "gpu-msi-5080-gaming-trio",
@@ -1797,7 +1883,9 @@
         "retailer": "B&H Photo"
       },
       "drawWatts": 360,
-      "lengthMm": 338
+      "lengthMm": 338,
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "gpu-msi-5090-gaming-trio",
@@ -1825,7 +1913,9 @@
       },
       "image": "images/gpu-msi-5090-gaming-trio.webp",
       "drawWatts": 575,
-      "lengthMm": 359
+      "lengthMm": 359,
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "case-lianli-a3-matx",
@@ -1855,7 +1945,10 @@
         "mATX",
         "ITX"
       ],
-      "maxGpuLengthMm": 415
+      "maxGpuLengthMm": 415,
+      "maxCoolerHeightMm": 165,
+      "maxRadiatorMm": 360,
+      "color": "White"
     },
     {
       "id": "psu-msi-a750gl",
@@ -1883,7 +1976,8 @@
         "retailer": "Micro Center (in-store pickup)"
       },
       "image": "images/psu-msi-a750gl.webp",
-      "wattage": 750
+      "wattage": 750,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-corsair-rm850e",
@@ -1910,7 +2004,8 @@
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1887435-REG/corsair_cp_9020293_na_rme_series_rm850e_850w.html",
         "retailer": "B&H Photo"
       },
-      "wattage": 850
+      "wattage": 850,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-msi-a850gl",
@@ -1938,7 +2033,8 @@
         "retailer": "Amazon"
       },
       "image": "images/psu-msi-a850gl.webp",
-      "wattage": 850
+      "wattage": 850,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-bequiet-pp13m-1000",
@@ -1966,7 +2062,8 @@
         "retailer": "Micro Center"
       },
       "image": "images/psu-bequiet-pp13m-1000.webp",
-      "wattage": 1000
+      "wattage": 1000,
+      "formFactor": "ATX"
     },
     {
       "id": "ram-tcreate-expert-32-6000c30",
@@ -1995,7 +2092,8 @@
       },
       "image": "images/ram-tcreate-expert-32-6000c30.webp",
       "ramType": "DDR5",
-      "capacityGb": 32
+      "capacityGb": 32,
+      "heightMm": 32
     },
     {
       "id": "mb-asus-tuf-b860plus",
@@ -2024,7 +2122,9 @@
       "image": "images/mb-asus-tuf-b860plus.webp",
       "socket": "LGA1851",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "B860",
+      "pcieGen": 5
     },
     {
       "id": "mb-asus-prime-b860m-a",
@@ -2052,7 +2152,9 @@
       "image": "images/mb-asus-prime-b860m-a.webp",
       "socket": "LGA1851",
       "ramType": "DDR5",
-      "formFactor": "mATX"
+      "formFactor": "mATX",
+      "chipset": "B860",
+      "pcieGen": 5
     },
     {
       "id": "mb-msi-z890-gamingplus",
@@ -2081,7 +2183,9 @@
       "image": "images/mb-msi-z890-gamingplus.webp",
       "socket": "LGA1851",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "Z890",
+      "pcieGen": 5
     },
     {
       "id": "mb-msi-z890s",
@@ -2110,7 +2214,9 @@
       "image": "images/mb-msi-z890s.webp",
       "socket": "LGA1851",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "Z890",
+      "pcieGen": 5
     },
     {
       "id": "mb-gb-z890m-aorus",
@@ -2139,7 +2245,9 @@
       "image": "images/mb-gb-z890m-aorus.webp",
       "socket": "LGA1851",
       "ramType": "DDR5",
-      "formFactor": "mATX"
+      "formFactor": "mATX",
+      "chipset": "Z890",
+      "pcieGen": 5
     },
     {
       "id": "mb-asrock-z890-pro-rs",
@@ -2168,7 +2276,9 @@
       "image": "images/mb-asrock-z890-pro-rs.webp",
       "socket": "LGA1851",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "Z890",
+      "pcieGen": 5
     },
     {
       "id": "mb-asrock-z890-steel",
@@ -2197,7 +2307,9 @@
       "image": "images/mb-asrock-z890-steel.webp",
       "socket": "LGA1851",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "Z890",
+      "pcieGen": 5
     },
     {
       "id": "mb-msi-b650s",
@@ -2224,7 +2336,9 @@
       },
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "B650",
+      "pcieGen": 4
     },
     {
       "id": "mb-asus-strix-b650a",
@@ -2252,7 +2366,9 @@
       "image": "images/mb-asus-strix-b650a.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "B650",
+      "pcieGen": 4
     },
     {
       "id": "mb-gb-b650m-aorus",
@@ -2280,7 +2396,9 @@
       "image": "images/mb-gb-b650m-aorus.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "mATX"
+      "formFactor": "mATX",
+      "chipset": "B650",
+      "pcieGen": 4
     },
     {
       "id": "mb-gb-b650i-aorus",
@@ -2309,7 +2427,9 @@
       "image": "images/mb-gb-b650i-aorus.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ITX"
+      "formFactor": "ITX",
+      "chipset": "B650",
+      "pcieGen": 4
     },
     {
       "id": "mb-msi-b850-tomahawk",
@@ -2337,7 +2457,9 @@
       },
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "B850",
+      "pcieGen": 5
     },
     {
       "id": "mb-msi-b850p",
@@ -2366,7 +2488,9 @@
       "image": "images/mb-msi-b850p.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "B850",
+      "pcieGen": 5
     },
     {
       "id": "mb-asus-tuf-b850m",
@@ -2395,7 +2519,9 @@
       "image": "images/mb-asus-tuf-b850m.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "mATX"
+      "formFactor": "mATX",
+      "chipset": "B850",
+      "pcieGen": 5
     },
     {
       "id": "mb-asrock-b850-pro-rs",
@@ -2424,7 +2550,9 @@
       "image": "images/mb-asrock-b850-pro-rs.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "B850",
+      "pcieGen": 5
     },
     {
       "id": "mb-gb-b850i-aorus",
@@ -2453,7 +2581,9 @@
       "image": "images/mb-gb-b850i-aorus.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ITX"
+      "formFactor": "ITX",
+      "chipset": "B850",
+      "pcieGen": 5
     },
     {
       "id": "mb-asus-strix-b850i",
@@ -2482,7 +2612,9 @@
       "image": "images/mb-asus-strix-b850i.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ITX"
+      "formFactor": "ITX",
+      "chipset": "B850",
+      "pcieGen": 5
     },
     {
       "id": "mb-msi-x870p",
@@ -2511,7 +2643,9 @@
       "image": "images/mb-msi-x870p.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "X870",
+      "pcieGen": 5
     },
     {
       "id": "mb-gb-x870e-aorus",
@@ -2540,7 +2674,9 @@
       "image": "images/mb-gb-x870e-aorus.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "X870E",
+      "pcieGen": 5
     },
     {
       "id": "mb-asrock-x870-pro-rs",
@@ -2569,7 +2705,9 @@
       "image": "images/mb-asrock-x870-pro-rs.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "X870",
+      "pcieGen": 5
     },
     {
       "id": "mb-asus-tuf-x870plus",
@@ -2598,7 +2736,9 @@
       "image": "images/mb-asus-tuf-x870plus.webp",
       "socket": "AM5",
       "ramType": "DDR5",
-      "formFactor": "ATX"
+      "formFactor": "ATX",
+      "chipset": "X870",
+      "pcieGen": 5
     },
     {
       "id": "gpu-asus-dual-5060ti-16-oc",
@@ -2626,7 +2766,9 @@
       },
       "image": "images/gpu-asus-dual-5060ti-16-oc.webp",
       "drawWatts": 180,
-      "lengthMm": 229
+      "lengthMm": 229,
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "gpu-asus-tuf-5070-oc",
@@ -2654,7 +2796,9 @@
       },
       "image": "images/gpu-asus-tuf-5070-oc.webp",
       "drawWatts": 250,
-      "lengthMm": 329
+      "lengthMm": 329,
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "gpu-gb-5080-windforce-sff",
@@ -2682,7 +2826,9 @@
       },
       "image": "images/gpu-gb-5080-windforce-sff.webp",
       "drawWatts": 360,
-      "lengthMm": 304
+      "lengthMm": 304,
+      "brand": "NVIDIA",
+      "pcieGen": 5
     },
     {
       "id": "gpu-gb-9060xt-gaming",
@@ -2710,7 +2856,9 @@
       },
       "image": "images/gpu-gb-9060xt-gaming.webp",
       "drawWatts": 160,
-      "lengthMm": 281
+      "lengthMm": 281,
+      "brand": "AMD",
+      "pcieGen": 5
     },
     {
       "id": "gpu-asus-prime-9060xt-16",
@@ -2738,7 +2886,9 @@
       },
       "image": "images/gpu-asus-prime-9060xt-16.webp",
       "drawWatts": 160,
-      "lengthMm": 304
+      "lengthMm": 304,
+      "brand": "AMD",
+      "pcieGen": 5
     },
     {
       "id": "gpu-sapphire-9070xt-nitro",
@@ -2766,7 +2916,9 @@
       },
       "image": "images/gpu-sapphire-9070xt-nitro.webp",
       "drawWatts": 330,
-      "lengthMm": 331
+      "lengthMm": 331,
+      "brand": "AMD",
+      "pcieGen": 5
     },
     {
       "id": "gpu-gb-9070xt-gaming",
@@ -2794,7 +2946,9 @@
       },
       "image": "images/gpu-gb-9070xt-gaming.webp",
       "drawWatts": 304,
-      "lengthMm": 288
+      "lengthMm": 288,
+      "brand": "AMD",
+      "pcieGen": 5
     },
     {
       "id": "gpu-asus-prime-9070xt-oc",
@@ -2822,7 +2976,9 @@
       },
       "image": "images/gpu-asus-prime-9070xt-oc.webp",
       "drawWatts": 304,
-      "lengthMm": 312
+      "lengthMm": 312,
+      "brand": "AMD",
+      "pcieGen": 5
     },
     {
       "id": "ssd-wd-sn7100-2tb",
@@ -3043,7 +3199,8 @@
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1876191-REG/corsair_cp_9020302_na_rme_series_rm650e_650w.html",
         "retailer": "B&H Photo"
       },
-      "wattage": 650
+      "wattage": 650,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-corsair-rm750e",
@@ -3071,7 +3228,8 @@
         "retailer": "Micro Center"
       },
       "image": "images/psu-corsair-rm750e.webp",
-      "wattage": 750
+      "wattage": 750,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-corsair-rm850x",
@@ -3099,7 +3257,8 @@
         "retailer": "Micro Center"
       },
       "image": "images/psu-corsair-rm850x.webp",
-      "wattage": 850
+      "wattage": 850,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-corsair-rm1200e",
@@ -3127,7 +3286,8 @@
         "retailer": "Micro Center (in-store pickup)"
       },
       "image": "images/psu-corsair-rm1200e.webp",
-      "wattage": 1200
+      "wattage": 1200,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-msi-a650gls",
@@ -3153,7 +3313,8 @@
         "retailer": "Micro Center (in-store pickup)"
       },
       "image": "images/psu-msi-a650gls.webp",
-      "wattage": 650
+      "wattage": 650,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-msi-a1000gl",
@@ -3180,7 +3341,8 @@
         "retailerUrl": "https://www.amazon.com/dp/B0FXNV6Y7H",
         "retailer": "Amazon"
       },
-      "wattage": 1000
+      "wattage": 1000,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-seasonic-focusgx-1000",
@@ -3208,7 +3370,8 @@
         "retailer": "B&H Photo"
       },
       "image": "images/psu-seasonic-focusgx-1000.webp",
-      "wattage": 1000
+      "wattage": 1000,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-cm-mwegold-v3-850",
@@ -3235,7 +3398,8 @@
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1913572-REG/cooler_master_mpx8503afag2buv_mwe_gold_v3_850w.html",
         "retailer": "B&H Photo"
       },
-      "wattage": 850
+      "wattage": 850,
+      "formFactor": "ATX"
     },
     {
       "id": "psu-tt-toughpowergt-850",
@@ -3263,7 +3427,8 @@
         "retailer": "Micro Center (in-store pickup)"
       },
       "image": "images/psu-tt-toughpowergt-850.webp",
-      "wattage": 850
+      "wattage": 850,
+      "formFactor": "ATX"
     },
     {
       "id": "case-lianli-lancool207",
@@ -3296,7 +3461,10 @@
         "mATX",
         "ITX"
       ],
-      "maxGpuLengthMm": 375
+      "maxGpuLengthMm": 375,
+      "maxCoolerHeightMm": 167,
+      "maxRadiatorMm": 360,
+      "color": "Black"
     },
     {
       "id": "case-nzxt-h6flow",
@@ -3328,7 +3496,10 @@
         "mATX",
         "ITX"
       ],
-      "maxGpuLengthMm": 365
+      "maxGpuLengthMm": 365,
+      "maxCoolerHeightMm": 163,
+      "maxRadiatorMm": 360,
+      "color": "White"
     },
     {
       "id": "case-nzxt-h7flow-2024",
@@ -3361,7 +3532,10 @@
         "mATX",
         "ITX"
       ],
-      "maxGpuLengthMm": 410
+      "maxGpuLengthMm": 410,
+      "maxCoolerHeightMm": 185,
+      "maxRadiatorMm": 420,
+      "color": "White"
     },
     {
       "id": "case-nzxt-h3flow",
@@ -3391,7 +3565,10 @@
         "mATX",
         "ITX"
       ],
-      "maxGpuLengthMm": 352
+      "maxGpuLengthMm": 352,
+      "maxCoolerHeightMm": 170,
+      "maxRadiatorMm": 280,
+      "color": "White"
     },
     {
       "id": "case-corsair-3500x",
@@ -3423,7 +3600,10 @@
         "mATX",
         "ITX"
       ],
-      "maxGpuLengthMm": 425
+      "maxGpuLengthMm": 425,
+      "maxCoolerHeightMm": 170,
+      "maxRadiatorMm": 360,
+      "color": "White"
     },
     {
       "id": "case-corsair-frame4000d",
@@ -3456,7 +3636,10 @@
         "mATX",
         "ITX"
       ],
-      "maxGpuLengthMm": 430
+      "maxGpuLengthMm": 430,
+      "maxCoolerHeightMm": 170,
+      "maxRadiatorMm": 360,
+      "color": "Black"
     },
     {
       "id": "case-fractal-meshify3",
@@ -3489,7 +3672,10 @@
         "mATX",
         "ITX"
       ],
-      "maxGpuLengthMm": 349
+      "maxGpuLengthMm": 349,
+      "maxCoolerHeightMm": 173,
+      "maxRadiatorMm": 360,
+      "color": "Black"
     },
     {
       "id": "case-asus-ap201",
@@ -3519,7 +3705,10 @@
         "mATX",
         "ITX"
       ],
-      "maxGpuLengthMm": 338
+      "maxGpuLengthMm": 338,
+      "maxCoolerHeightMm": 170,
+      "maxRadiatorMm": 360,
+      "color": "Black"
     },
     {
       "id": "cool-hyper212-3dhp",
@@ -3553,7 +3742,9 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "coolerType": "air",
+      "heightMm": 158
     },
     {
       "id": "cool-nzxt-krakencore-240",
@@ -3587,7 +3778,9 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "coolerType": "liquid",
+      "radiatorMm": 240
     },
     {
       "id": "cool-nzxt-krakenelite-360",
@@ -3621,7 +3814,9 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "coolerType": "liquid",
+      "radiatorMm": 360
     },
     {
       "id": "cool-cm-360l-core",
@@ -3654,7 +3849,9 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "coolerType": "liquid",
+      "radiatorMm": 360
     },
     {
       "id": "cool-msi-a15-360",
@@ -3688,7 +3885,9 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "coolerType": "liquid",
+      "radiatorMm": 360
     },
     {
       "id": "cool-lianli-galahad2lcd-360",
@@ -3722,7 +3921,9 @@
         "LGA1700",
         "LGA1851"
       ],
-      "requiresIncludedCooler": false
+      "requiresIncludedCooler": false,
+      "coolerType": "liquid",
+      "radiatorMm": 360
     },
     {
       "id": "cpu-r7-7700",
@@ -3751,7 +3952,8 @@
       "image": "images/cpu-r7-7700.webp",
       "socket": "AM5",
       "drawWatts": 65,
-      "includesCooler": true
+      "includesCooler": true,
+      "brand": "AMD"
     },
     {
       "id": "cpu-r7-7700x",
@@ -3780,7 +3982,8 @@
       "image": "images/cpu-r7-7700x.webp",
       "socket": "AM5",
       "drawWatts": 105,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "AMD"
     },
     {
       "id": "cpu-r9-7900x",
@@ -3809,7 +4012,8 @@
       "image": "images/cpu-r9-7900x.webp",
       "socket": "AM5",
       "drawWatts": 170,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "AMD"
     },
     {
       "id": "cpu-r5-8400f",
@@ -3837,7 +4041,8 @@
       "image": "images/cpu-r5-8400f.webp",
       "socket": "AM5",
       "drawWatts": 65,
-      "includesCooler": true
+      "includesCooler": true,
+      "brand": "AMD"
     },
     {
       "id": "cpu-r7-8700f",
@@ -3866,7 +4071,8 @@
       "image": "images/cpu-r7-8700f.webp",
       "socket": "AM5",
       "drawWatts": 65,
-      "includesCooler": true
+      "includesCooler": true,
+      "brand": "AMD"
     },
     {
       "id": "cpu-r7-9850x3d",
@@ -3894,7 +4100,8 @@
       "image": "images/cpu-r7-9850x3d.webp",
       "socket": "AM5",
       "drawWatts": 120,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "AMD"
     },
     {
       "id": "cpu-r9-9900x3d",
@@ -3922,7 +4129,8 @@
       "image": "images/cpu-r9-9900x3d.webp",
       "socket": "AM5",
       "drawWatts": 120,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "AMD"
     },
     {
       "id": "cpu-r9-9950x",
@@ -3951,7 +4159,8 @@
       "image": "images/cpu-r9-9950x.webp",
       "socket": "AM5",
       "drawWatts": 170,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "AMD"
     },
     {
       "id": "cpu-cu5-225",
@@ -3978,7 +4187,8 @@
       },
       "socket": "LGA1851",
       "drawWatts": 65,
-      "includesCooler": true
+      "includesCooler": true,
+      "brand": "Intel"
     },
     {
       "id": "cpu-cu5-225f",
@@ -4006,7 +4216,8 @@
       "image": "images/cpu-cu5-225f.webp",
       "socket": "LGA1851",
       "drawWatts": 65,
-      "includesCooler": true
+      "includesCooler": true,
+      "brand": "Intel"
     },
     {
       "id": "cpu-cu7-265",
@@ -4035,7 +4246,8 @@
       "image": "images/cpu-cu7-265.webp",
       "socket": "LGA1851",
       "drawWatts": 65,
-      "includesCooler": true
+      "includesCooler": true,
+      "brand": "Intel"
     },
     {
       "id": "cpu-cu7-270kplus",
@@ -4064,7 +4276,8 @@
       "image": "images/cpu-cu7-270kplus.webp",
       "socket": "LGA1851",
       "drawWatts": 125,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "Intel"
     },
     {
       "id": "cpu-cu5-250kplus",
@@ -4093,7 +4306,8 @@
       "image": "images/cpu-cu5-250kplus.webp",
       "socket": "LGA1851",
       "drawWatts": 125,
-      "includesCooler": false
+      "includesCooler": false,
+      "brand": "Intel"
     },
     {
       "id": "case-nzxt-h9flow",
@@ -4126,7 +4340,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 459
+      "maxGpuLengthMm": 459,
+      "maxCoolerHeightMm": 165,
+      "maxRadiatorMm": 420,
+      "color": "Black"
     },
     {
       "id": "case-fractal-define7",
@@ -4159,7 +4376,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 491
+      "maxGpuLengthMm": 491,
+      "maxCoolerHeightMm": 185,
+      "maxRadiatorMm": 420,
+      "color": "Black"
     },
     {
       "id": "case-corsair-7000d",
@@ -4192,7 +4412,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 450
+      "maxGpuLengthMm": 450,
+      "maxCoolerHeightMm": 190,
+      "maxRadiatorMm": 480,
+      "color": "Black"
     },
     {
       "id": "case-fractal-torrent-compact",
@@ -4225,7 +4448,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 330
+      "maxGpuLengthMm": 330,
+      "maxCoolerHeightMm": 174,
+      "maxRadiatorMm": 360,
+      "color": "Black"
     },
     {
       "id": "case-thermaltake-versa-h18",
@@ -4255,7 +4481,10 @@
         "ITX",
         "mATX"
       ],
-      "maxGpuLengthMm": 350
+      "maxGpuLengthMm": 350,
+      "maxCoolerHeightMm": 155,
+      "maxRadiatorMm": 280,
+      "color": "Black"
     },
     {
       "id": "case-lianli-lancool216",
@@ -4288,7 +4517,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 392
+      "maxGpuLengthMm": 392,
+      "maxCoolerHeightMm": 180.5,
+      "maxRadiatorMm": 360,
+      "color": "White"
     },
     {
       "id": "case-nzxt-h5flow-2024",
@@ -4321,7 +4553,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 365
+      "maxGpuLengthMm": 365,
+      "maxCoolerHeightMm": 170,
+      "maxRadiatorMm": 360,
+      "color": "White"
     },
     {
       "id": "case-montech-air903max",
@@ -4354,7 +4589,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 400
+      "maxGpuLengthMm": 400,
+      "maxCoolerHeightMm": 180,
+      "maxRadiatorMm": 360,
+      "color": "White"
     },
     {
       "id": "case-phanteks-nv5mk2",
@@ -4387,7 +4625,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 440
+      "maxGpuLengthMm": 440,
+      "maxCoolerHeightMm": 180,
+      "maxRadiatorMm": 360,
+      "color": "Black"
     },
     {
       "id": "case-fractal-terra",
@@ -4417,7 +4658,10 @@
         "ITX"
       ],
       "maxGpuLengthMm": 322,
-      "psuFormFactor": "SFX"
+      "psuFormFactor": "SFX",
+      "maxCoolerHeightMm": 48,
+      "maxRadiatorMm": 120,
+      "color": "Black"
     },
     {
       "id": "case-lianli-lancool3",
@@ -4450,7 +4694,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 420
+      "maxGpuLengthMm": 420,
+      "maxCoolerHeightMm": 185,
+      "maxRadiatorMm": 420,
+      "color": "Black"
     },
     {
       "id": "case-coolermaster-q300l",
@@ -4480,7 +4727,10 @@
         "ITX",
         "mATX"
       ],
-      "maxGpuLengthMm": 360
+      "maxGpuLengthMm": 360,
+      "maxCoolerHeightMm": 159,
+      "maxRadiatorMm": 240,
+      "color": "Black"
     },
     {
       "id": "case-lianli-lancool217",
@@ -4513,7 +4763,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 380
+      "maxGpuLengthMm": 380,
+      "maxCoolerHeightMm": 180,
+      "maxRadiatorMm": 360,
+      "color": "White"
     },
     {
       "id": "case-nzxt-h2flow",
@@ -4543,7 +4796,10 @@
         "ITX"
       ],
       "maxGpuLengthMm": 331,
-      "psuFormFactor": "SFX"
+      "psuFormFactor": "SFX",
+      "maxCoolerHeightMm": 75,
+      "maxRadiatorMm": 280,
+      "color": "Black"
     },
     {
       "id": "case-phanteks-evolvx2",
@@ -4576,7 +4832,10 @@
         "mATX",
         "ATX"
       ],
-      "maxGpuLengthMm": 380
+      "maxGpuLengthMm": 380,
+      "maxCoolerHeightMm": 170,
+      "maxRadiatorMm": 360,
+      "color": "Black"
     },
     {
       "id": "case-fractal-northxl",
@@ -4608,7 +4867,10 @@
         "ITX",
         "mATX",
         "ATX"
-      ]
+      ],
+      "maxCoolerHeightMm": 185,
+      "maxRadiatorMm": 420,
+      "color": "White"
     }
   ]
 }

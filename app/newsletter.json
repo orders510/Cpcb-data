@@ -2,9 +2,77 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-11T19:07:24.000Z"
+    "generatedAt": "2026-12-14T12:35:33.000Z"
   },
   "items": [
+    {
+      "id": "2026-12-14-intel-big-cache-chip",
+      "date": "2026-12-14",
+      "kind": "news",
+      "title": "Intel's answer to AMD's X3D gaming chips shows up in early tests",
+      "summary": "An unreleased Core Ultra 9 with a very large cache matched AMD's fastest chip in a leaked benchmark.",
+      "body": "Tom's Hardware spotted Geekbench results for the Core Ultra 9 4970K BFC, an upcoming Intel Nova Lake processor with 144MB of cache. Extra cache is the same trick that makes AMD's X3D chips so good for games. In the leaked numbers it was up to 6.5% faster than AMD's Ryzen 9 9950X3D2 on a single core but a little slower with every core working. These are early, unofficial results and Intel has not given a launch date, though CES is a few weeks away. If you are buying now, today's chips are still a solid choice.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+      "image": "https://cdn.mos.cms.futurecdn.net/qM75a6REUxCmkS35rmzitF-1200-80.jpg",
+      "imageAlt": "Intel Core Ultra desktop processor"
+    },
+    {
+      "id": "2026-12-14-seagate-hdd-sold-out",
+      "date": "2026-12-14",
+      "kind": "news",
+      "title": "Hard drives are not getting cheaper soon",
+      "summary": "Seagate says next year's hard drive output is already spoken for, and it keeps raising prices.",
+      "body": "Seagate's finance chief told an investor conference that the company has committed all the drives it expects to make over the next year, according to Tom's Hardware. Extra drives are offered at higher prices, and Seagate says it has not found the point where buyers stop paying. Supply has trailed demand for 14 quarters in a row, mostly because of data centers. For a home PC, this is one more reason to make a solid-state drive the main drive and only add a big hard drive if you really need bulk storage.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "image": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-1200-80.jpg",
+      "imageAlt": "Seagate hard drive"
+    },
+    {
+      "id": "2026-12-14-deal-wd-sn850x-4tb",
+      "date": "2026-12-14",
+      "kind": "deal",
+      "title": "WD Black SN850X 4TB is $499.99 at Micro Center",
+      "summary": "Marked down $400 from $899.99, for in-store pickup.",
+      "body": "Micro Center's product page lists the 4TB WD Black SN850X at $499.99 today, down from $899.99. It is a fast PCIe 4.0 drive with lots of room for a big game library or video projects. The page says in-store pickup only. Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/682896/wd-black-sn850x-4tb-112l-bics5-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd",
+      "image": "https://productimages.microcenter.com/0682896_753095.jpg",
+      "imageAlt": "WD Black SN850X 4TB NVMe SSD"
+    },
+    {
+      "id": "2026-12-14-deal-crucial-p310-1tb",
+      "date": "2026-12-14",
+      "kind": "deal",
+      "title": "Crucial P310 1TB is $149.99 at Micro Center",
+      "summary": "Down $100 from $249.99, for in-store pickup.",
+      "body": "Micro Center shows the Crucial P310 1TB at $149.99, marked down from $249.99. It is a budget-friendly PCIe 4.0 drive that works well as a starter boot drive. The page lists it as in-store pickup only. Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/707193/crucial-p310-1tb-ssd-232l-micron-qlc-nandand-pcie-gen-4-x4-nvme-m2-2280-internal-solid-state-drive",
+      "image": "https://productimages.microcenter.com/0707193_988725.jpg",
+      "imageAlt": "Crucial P310 1TB NVMe SSD"
+    },
+    {
+      "id": "2026-12-14-deal-b650m-gaming-plus",
+      "date": "2026-12-14",
+      "kind": "deal",
+      "title": "Gigabyte B650M Gaming Plus WiFi is $127.99 at Micro Center",
+      "summary": "A Ryzen-ready board with Wi-Fi, $32 off its $159.99 price.",
+      "body": "Micro Center lists the Gigabyte B650M Gaming Plus WiFi at $127.99 today. It fits current AMD Ryzen chips, uses DDR5 memory, and has built-in Wi-Fi, which makes it a sensible base for a smaller gaming PC. The page says in-store pickup only. Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/681099/gigabyte-b650m-gaming-plus-wifi-amd-am5-microatx-motherboard",
+      "image": "https://productimages.microcenter.com/0681099_723205.jpg",
+      "imageAlt": "Gigabyte B650M Gaming Plus WiFi motherboard"
+    },
+    {
+      "id": "2026-12-14-tip-ssd-endurance",
+      "date": "2026-12-14",
+      "kind": "tip",
+      "title": "Not every 1TB SSD is built the same",
+      "summary": "Two drives with the same size and similar speed can have very different lifespans.",
+      "body": "Look for the endurance rating, listed as TBW (terabytes written). Micro Center's pages show the Crucial P310 1TB rated for 220 TBW and the Samsung 990 EVO Plus 1TB rated for 600 TBW. For browsing, school work, and games, either will last for years. If you record video or move large files every day, the higher rating is worth paying a little more for. When we go over your parts list, just ask and we will point out the difference."
+    },
     {
       "id": "2026-12-11-appointments",
       "date": "2026-12-11",
@@ -21,7 +89,9 @@
       "summary": "Micro Center lists it at $159.99, down from $279.99, for in-store pickup.",
       "body": "Micro Center's product page shows the AMD Ryzen 5 9600X at $159.99 today, marked down $120 from $279.99. It is in-store pickup only and quantities can run out, so check the page before you drive over. Where to look: https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included Prices are estimates and change often. Custom PC Building does not sell individual parts. This is here to help you plan a parts list.",
       "sourceUrl": "https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included",
-      "sourceName": "Micro Center"
+      "sourceName": "Micro Center",
+      "image": "https://productimages.microcenter.com/0682205_721274.jpg",
+      "imageAlt": "AMD Ryzen 5 9600X processor box"
     },
     {
       "id": "2026-12-10-deal-ryzen-7-9700x",
@@ -31,7 +101,9 @@
       "summary": "Listed at $239.99, down from $359.99, for in-store pickup.",
       "body": "Micro Center's product page shows the AMD Ryzen 7 9700X at $239.99, marked down $120 from $359.99. Like the 9600X deal, it is in-store pickup only. Where to look: https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included Prices are estimates and can change at any time. Custom PC Building does not sell individual parts.",
       "sourceUrl": "https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included",
-      "sourceName": "Micro Center"
+      "sourceName": "Micro Center",
+      "image": "https://productimages.microcenter.com/0682199_721217.jpg",
+      "imageAlt": "AMD Ryzen 7 9700X processor box"
     },
     {
       "id": "2026-12-09-ssd-prices",

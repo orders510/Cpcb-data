@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-13T18:30:00.000Z"
+    "generatedAt": "2026-12-14T12:35:33.000Z"
   },
   "categories": [
     {
@@ -60,10 +60,14 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 159.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 159.99
           }
         ],
@@ -90,10 +94,14 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 159.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 159.99
           }
         ],
@@ -118,10 +126,14 @@
       "price": {
         "current": 348,
         "previous": 348,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 348
+          },
+          {
+            "date": "2026-12-14",
             "price": 348
           }
         ],
@@ -147,10 +159,14 @@
       "price": {
         "current": 239.99,
         "previous": 239.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 239.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 239.99
           }
         ],
@@ -176,10 +192,14 @@
       "price": {
         "current": 309.99,
         "previous": 309.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 309.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 309.99
           }
         ],
@@ -204,13 +224,17 @@
         "workstation"
       ],
       "price": {
-        "current": 244.97,
+        "current": 244.99,
         "previous": 244.97,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
             "price": 244.97
+          },
+          {
+            "date": "2026-12-14",
+            "price": 244.99
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0CGJ9STNF",
@@ -233,13 +257,17 @@
         "everyday"
       ],
       "price": {
-        "current": 159.99,
+        "current": 127.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
             "price": 159.99
+          },
+          {
+            "date": "2026-12-14",
+            "price": 127.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/681099/gigabyte-b650m-gaming-plus-wifi-amd-am5-microatx-motherboard",
@@ -266,10 +294,14 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 159.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 159.99
           }
         ],
@@ -297,10 +329,14 @@
       "price": {
         "current": 221.54,
         "previous": 221.54,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 221.54
+          },
+          {
+            "date": "2026-12-14",
             "price": 221.54
           }
         ],
@@ -327,10 +363,14 @@
       "price": {
         "current": 248.99,
         "previous": 248.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 248.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 248.99
           }
         ],
@@ -417,10 +457,14 @@
       "price": {
         "current": 399,
         "previous": 399,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 399
+          },
+          {
+            "date": "2026-12-14",
             "price": 399
           }
         ],
@@ -447,10 +491,14 @@
       "price": {
         "current": 449,
         "previous": 449,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 449
+          },
+          {
+            "date": "2026-12-14",
             "price": 449
           }
         ],
@@ -476,10 +524,14 @@
       "price": {
         "current": 969,
         "previous": 969,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 969
+          },
+          {
+            "date": "2026-12-14",
             "price": 969
           }
         ],
@@ -506,10 +558,14 @@
       "price": {
         "current": 1599,
         "previous": 1599,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 1599
+          },
+          {
+            "date": "2026-12-14",
             "price": 1599
           }
         ],
@@ -563,10 +619,14 @@
       "price": {
         "current": 294.99,
         "previous": 294.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 294.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 294.99
           }
         ],
@@ -592,10 +652,14 @@
       "price": {
         "current": 586.99,
         "previous": 586.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 586.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 586.99
           }
         ],
@@ -620,10 +684,14 @@
       "price": {
         "current": 999.99,
         "previous": 999.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 999.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 999.99
           }
         ],
@@ -678,10 +746,14 @@
       "price": {
         "current": 229.99,
         "previous": 229.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 229.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 229.99
           }
         ],
@@ -706,10 +778,14 @@
       "price": {
         "current": 379.99,
         "previous": 379.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 379.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 379.99
           }
         ],
@@ -731,13 +807,17 @@
         "gaming"
       ],
       "price": {
-        "current": 899.99,
+        "current": 499.99,
         "previous": 899.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
             "price": 899.99
+          },
+          {
+            "date": "2026-12-14",
+            "price": 499.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/682896/wd-black-sn850x-4tb-112l-bics5-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd",
@@ -790,10 +870,14 @@
       "price": {
         "current": 49.99,
         "previous": 49.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 49.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 49.99
           }
         ],
@@ -825,10 +909,14 @@
       "price": {
         "current": 111.99,
         "previous": 111.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 111.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 111.99
           }
         ],
@@ -894,10 +982,14 @@
       "price": {
         "current": 49.99,
         "previous": 49.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 49.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 49.99
           }
         ],
@@ -919,13 +1011,17 @@
         "everyday"
       ],
       "price": {
-        "current": 69.99,
+        "current": 67.72,
         "previous": 69.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
             "price": 69.99
+          },
+          {
+            "date": "2026-12-14",
+            "price": 67.72
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0G3CNY2VW",
@@ -950,10 +1046,14 @@
       "price": {
         "current": 123.99,
         "previous": 123.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 123.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 123.99
           }
         ],
@@ -978,10 +1078,14 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 159.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 159.99
           }
         ],
@@ -1032,10 +1136,14 @@
       "price": {
         "current": 99.99,
         "previous": 99.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 99.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 99.99
           }
         ],
@@ -1066,10 +1174,14 @@
       "price": {
         "current": 104.99,
         "previous": 104.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 104.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 104.99
           }
         ],
@@ -1101,10 +1213,14 @@
       "price": {
         "current": 154.99,
         "previous": 154.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 154.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 154.99
           }
         ],
@@ -1223,13 +1339,17 @@
         "everyday"
       ],
       "price": {
-        "current": 152.88,
+        "current": 152.69,
         "previous": 152.88,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
             "price": 152.88
+          },
+          {
+            "date": "2026-12-14",
+            "price": 152.69
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0BBJDS62N",
@@ -1316,10 +1436,14 @@
       "price": {
         "current": 54.99,
         "previous": 54.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 54.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 54.99
           }
         ],
@@ -1388,10 +1512,14 @@
       "price": {
         "current": 139.99,
         "previous": 139.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 139.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 139.99
           }
         ],
@@ -1521,10 +1649,14 @@
       "price": {
         "current": 399.99,
         "previous": 399.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 399.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 399.99
           }
         ],
@@ -1640,13 +1772,17 @@
         "workstation"
       ],
       "price": {
-        "current": 249.99,
+        "current": 149.99,
         "previous": 249.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
             "price": 249.99
+          },
+          {
+            "date": "2026-12-14",
+            "price": 149.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/707193/crucial-p310-1tb-ssd-232l-micron-qlc-nandand-pcie-gen-4-x4-nvme-m2-2280-internal-solid-state-drive",
@@ -1698,10 +1834,14 @@
       "price": {
         "current": 599.77,
         "previous": 599.77,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 599.77
+          },
+          {
+            "date": "2026-12-14",
             "price": 599.77
           }
         ],
@@ -1782,10 +1922,14 @@
       "price": {
         "current": 849.99,
         "previous": 849.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 849.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 849.99
           }
         ],
@@ -1812,10 +1956,14 @@
       "price": {
         "current": 1249.99,
         "previous": 1249.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 1249.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 1249.99
           }
         ],
@@ -1842,10 +1990,14 @@
       "price": {
         "current": 1649.99,
         "previous": 1649.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 1649.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 1649.99
           }
         ],
@@ -1965,10 +2117,14 @@
       "price": {
         "current": 109.99,
         "previous": 109.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 109.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 109.99
           }
         ],
@@ -2022,10 +2178,14 @@
       "price": {
         "current": 105.25,
         "previous": 105.25,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 105.25
+          },
+          {
+            "date": "2026-12-14",
             "price": 105.25
           }
         ],
@@ -2324,10 +2484,14 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 159.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 159.99
           }
         ],
@@ -2412,13 +2576,17 @@
         "everyday"
       ],
       "price": {
-        "current": 229.99,
+        "current": 225.0,
         "previous": 229.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
             "price": 229.99
+          },
+          {
+            "date": "2026-12-14",
+            "price": 225.0
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B083R826VW",
@@ -2537,10 +2705,14 @@
       "price": {
         "current": 189.99,
         "previous": 189.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 189.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 189.99
           }
         ],
@@ -2630,10 +2802,14 @@
       "price": {
         "current": 195.49,
         "previous": 195.49,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 195.49
+          },
+          {
+            "date": "2026-12-14",
             "price": 195.49
           }
         ],
@@ -2692,10 +2868,14 @@
       "price": {
         "current": 209.99,
         "previous": 209.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 209.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 209.99
           }
         ],
@@ -3275,10 +3455,14 @@
       "price": {
         "current": 234.99,
         "previous": 234.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 234.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 234.99
           }
         ],
@@ -3331,10 +3515,14 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 159.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 159.99
           }
         ],
@@ -3445,10 +3633,14 @@
       "price": {
         "current": 99.99,
         "previous": 99.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 99.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 99.99
           }
         ],
@@ -3481,10 +3673,14 @@
       "price": {
         "current": 69.99,
         "previous": 69.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 69.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 69.99
           }
         ],
@@ -3585,10 +3781,14 @@
       "price": {
         "current": 99.99,
         "previous": 99.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 99.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 99.99
           }
         ],
@@ -3618,13 +3818,17 @@
         "workstation"
       ],
       "price": {
-        "current": 84.99,
+        "current": 110.99,
         "previous": 84.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
             "price": 84.99
+          },
+          {
+            "date": "2026-12-14",
+            "price": 110.99
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0DPJ9K8WK",
@@ -3833,10 +4037,14 @@
       "price": {
         "current": 99.99,
         "previous": 99.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 99.99
+          },
+          {
+            "date": "2026-12-14",
             "price": 99.99
           }
         ],
@@ -3902,13 +4110,17 @@
         "workstation"
       ],
       "price": {
-        "current": 190.42,
+        "current": 190.98,
         "previous": 190.42,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
             "price": 190.42
+          },
+          {
+            "date": "2026-12-14",
+            "price": 190.98
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0CRTX63XS",
@@ -4144,13 +4356,17 @@
         "gaming"
       ],
       "price": {
-        "current": 499.99,
+        "current": 499.0,
         "previous": 499.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-14",
         "history": [
           {
             "date": "2026-12-11",
             "price": 499.99
+          },
+          {
+            "date": "2026-12-14",
+            "price": 499.0
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0D6NNRBGP",

@@ -2,9 +2,77 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-14T12:35:33.000Z"
+    "generatedAt": "2026-12-15T12:37:57.000Z"
   },
   "items": [
+    {
+      "id": "2026-12-15-radeon-price-warning",
+      "date": "2026-12-15",
+      "kind": "news",
+      "title": "Sapphire hints Radeon graphics cards will cost more soon",
+      "summary": "A major AMD card maker told shoppers not to wait too long, after prices already climbed this fall.",
+      "body": "Tom's Hardware reports that Sapphire's Japanese social media account warned that Radeon graphics card prices will rise again soon and advised buyers not to wait too long. The post showed cards from across its Radeon RX 9000 lineup. The warning is aimed at Japan for now, but Tom's Hardware expects increases like this to reach other markets too. Radeon prices have already gone up steeply since early November. If a graphics card is on your list and you find a fair price, it may not be worth holding out for a drop.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
+      "image": "https://cdn.mos.cms.futurecdn.net/UWr7BgJL7qhyQU52YK8th3-1200-80.jpg",
+      "imageAlt": "Sapphire Radeon RX 9000 series graphics cards"
+    },
+    {
+      "id": "2026-12-15-task-manager-cpu-speed",
+      "date": "2026-12-15",
+      "kind": "news",
+      "title": "Task Manager may be showing the wrong CPU speed",
+      "summary": "Microsoft says a recent Windows 11 update shows the wrong number, but your processor is working normally.",
+      "body": "Microsoft has confirmed a known issue where Task Manager in Windows 11 shows the processor stuck at its base speed or a fixed low number, according to TechPowerUp. It can show up after the November 2026 preview update (KB5132057) or any later update, on both Intel and AMD systems. Only the number on screen is wrong; the processor still speeds up as it should. Microsoft plans a fix in a future update. If you want to see real clock speeds before then, free tools like CPU-Z or HWiNFO show them correctly.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/355761/windows-11-update-freezes-task-manager-cpu-clocks",
+      "image": "https://www.techpowerup.com/img/wOcMShLGktu4f1Xv.jpg",
+      "imageAlt": "Windows 11 Task Manager CPU performance graph"
+    },
+    {
+      "id": "2026-12-15-nova-lake-ddr5-8000",
+      "date": "2026-12-15",
+      "kind": "news",
+      "title": "Intel's next chips support faster memory, at a steep price",
+      "summary": "Nova Lake processors officially run DDR5-8000 memory, but a 32GB kit at that speed starts around $710.",
+      "body": "Tom's Hardware reports that Intel's upcoming Nova Lake processors will officially support DDR5-8000 memory, about 25% more memory bandwidth than current Arrow Lake chips. The catch is that the top speed needs a special kind of memory called CUDIMM, and with regular memory sticks the official speed is DDR5-5600. The cheapest 32GB DDR5-8000 kit they found costs $709.99. Tom's Hardware says the extra speed matters most for things like local AI work and gaming on built-in graphics, and much less for a gaming PC with a separate graphics card. For most builds, standard DDR5-6000 memory is still the sensible pick.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
+      "image": "https://cdn.mos.cms.futurecdn.net/3U8RCGCgwv4PQ2QjGwZZeD-1200-80.jpg",
+      "imageAlt": "DDR5 desktop memory modules"
+    },
+    {
+      "id": "2026-12-15-deal-meshify-3",
+      "date": "2026-12-15",
+      "kind": "deal",
+      "title": "Fractal Design Meshify 3 case is $105.59 at Micro Center",
+      "summary": "Down from $164.99, with three 140mm fans included. In-store pickup only.",
+      "body": "Micro Center's product page lists the black Fractal Design Meshify 3 ATX mid-tower case at $105.59 today, marked down from $164.99. It has a mesh front for good airflow, a glass side panel, and comes with three 140mm fans, so many builds won't need extra fans. It fits graphics cards up to 349mm long. The page says in-store pickup only, and prices change often, so check before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/697570/fractal-design-meshify-3-tempered-glass-atx-mid-tower-computer-case-black",
+      "image": "https://productimages.microcenter.com/0697570_892323.jpg",
+      "imageAlt": "Fractal Design Meshify 3 black ATX mid-tower case"
+    },
+    {
+      "id": "2026-12-15-deal-ryzen-7-7700x",
+      "date": "2026-12-15",
+      "kind": "deal",
+      "title": "Ryzen 7 7700X is $219.99 at Micro Center",
+      "summary": "An 8-core AM5 processor marked down from $399.99. In-store pickup only.",
+      "body": "Micro Center lists the AMD Ryzen 7 7700X at $219.99, down from $399.99. It has 8 cores and 16 threads, which is plenty for gaming plus streaming or photo editing, and it fits the same AM5 motherboards as newer Ryzen 9000 chips. It does not come with a cooler, so plan on adding one. The page says in-store pickup only, and prices can change at any time. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/674502/amd-ryzen-7-7700x-raphael-am5-45ghz-8-core-boxed-processor-heatsink-not-included",
+      "image": "https://productimages.microcenter.com/0674502_643700.jpg",
+      "imageAlt": "AMD Ryzen 7 7700X processor box"
+    },
+    {
+      "id": "2026-12-15-tip-two-memory-sticks",
+      "date": "2026-12-15",
+      "kind": "tip",
+      "title": "Two memory sticks usually beat one",
+      "summary": "A 2 x 16GB kit is often faster than a single 32GB stick.",
+      "body": "Most desktop processors talk to memory over two channels at once, but only when there is a stick in each channel. A single stick leaves half of that path unused, which can lower performance in games and on computers that use the processor's built-in graphics. When you compare memory, a kit of two matching sticks (for example 2 x 16GB for 32GB total) is usually the better choice. Put them in the slots your motherboard manual recommends, which is often the second and fourth slots."
+    },
     {
       "id": "2026-12-14-intel-big-cache-chip",
       "date": "2026-12-14",

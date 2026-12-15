@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-14T12:35:33.000Z"
+    "generatedAt": "2026-12-15T12:37:57.000Z"
   },
   "categories": [
     {
@@ -60,7 +60,7 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -68,6 +68,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 159.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 159.99
           }
         ],
@@ -94,7 +98,7 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -102,6 +106,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 159.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 159.99
           }
         ],
@@ -126,7 +134,7 @@
       "price": {
         "current": 348,
         "previous": 348,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -134,6 +142,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 348
+          },
+          {
+            "date": "2026-12-15",
             "price": 348
           }
         ],
@@ -159,7 +171,7 @@
       "price": {
         "current": 239.99,
         "previous": 239.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -167,6 +179,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 239.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 239.99
           }
         ],
@@ -192,7 +208,7 @@
       "price": {
         "current": 309.99,
         "previous": 309.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -200,6 +216,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 309.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 309.99
           }
         ],
@@ -258,8 +278,8 @@
       ],
       "price": {
         "current": 127.99,
-        "previous": 159.99,
-        "lastUpdated": "2026-12-14",
+        "previous": 127.99,
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -267,6 +287,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 127.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 127.99
           }
         ],
@@ -361,9 +385,9 @@
         "streaming"
       ],
       "price": {
-        "current": 248.99,
+        "current": 249.99,
         "previous": 248.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -372,6 +396,10 @@
           {
             "date": "2026-12-14",
             "price": 248.99
+          },
+          {
+            "date": "2026-12-15",
+            "price": 249.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/685520/gigabyte-x870-aorus-elite-wifi7-amd-am5-atx-motherboard",
@@ -457,7 +485,7 @@
       "price": {
         "current": 399,
         "previous": 399,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -465,6 +493,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 399
+          },
+          {
+            "date": "2026-12-15",
             "price": 399
           }
         ],
@@ -524,7 +556,7 @@
       "price": {
         "current": 969,
         "previous": 969,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -532,6 +564,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 969
+          },
+          {
+            "date": "2026-12-15",
             "price": 969
           }
         ],
@@ -558,7 +594,7 @@
       "price": {
         "current": 1599,
         "previous": 1599,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -566,6 +602,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 1599
+          },
+          {
+            "date": "2026-12-15",
             "price": 1599
           }
         ],
@@ -619,7 +659,7 @@
       "price": {
         "current": 294.99,
         "previous": 294.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -627,6 +667,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 294.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 294.99
           }
         ],
@@ -746,7 +790,7 @@
       "price": {
         "current": 229.99,
         "previous": 229.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -754,6 +798,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 229.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 229.99
           }
         ],
@@ -778,7 +826,7 @@
       "price": {
         "current": 379.99,
         "previous": 379.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -786,6 +834,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 379.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 379.99
           }
         ],
@@ -808,8 +860,8 @@
       ],
       "price": {
         "current": 499.99,
-        "previous": 899.99,
-        "lastUpdated": "2026-12-14",
+        "previous": 499.99,
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -817,6 +869,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 499.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 499.99
           }
         ],
@@ -909,7 +965,7 @@
       "price": {
         "current": 111.99,
         "previous": 111.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -917,6 +973,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 111.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 111.99
           }
         ],
@@ -982,7 +1042,7 @@
       "price": {
         "current": 49.99,
         "previous": 49.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -990,6 +1050,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 49.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 49.99
           }
         ],
@@ -1046,7 +1110,7 @@
       "price": {
         "current": 123.99,
         "previous": 123.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -1054,6 +1118,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 123.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 123.99
           }
         ],
@@ -1078,7 +1146,7 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -1086,6 +1154,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 159.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 159.99
           }
         ],
@@ -1136,7 +1208,7 @@
       "price": {
         "current": 99.99,
         "previous": 99.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -1144,6 +1216,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 99.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 99.99
           }
         ],
@@ -1174,7 +1250,7 @@
       "price": {
         "current": 104.99,
         "previous": 104.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -1182,6 +1258,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 104.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 104.99
           }
         ],
@@ -1213,7 +1293,7 @@
       "price": {
         "current": 154.99,
         "previous": 154.99,
-        "lastUpdated": "2026-12-14",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
@@ -1221,6 +1301,10 @@
           },
           {
             "date": "2026-12-14",
+            "price": 154.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 154.99
           }
         ],
@@ -1403,13 +1487,17 @@
         "gaming"
       ],
       "price": {
-        "current": 469.99,
+        "current": 479.99,
         "previous": 469.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
             "price": 469.99
+          },
+          {
+            "date": "2026-12-15",
+            "price": 479.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/685300/intel-core-ultra-9-285k-arrow-lake-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
@@ -1715,10 +1803,14 @@
       "price": {
         "current": 599.99,
         "previous": 599.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 599.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 599.99
           }
         ],
@@ -2361,10 +2453,14 @@
       "price": {
         "current": 229.99,
         "previous": 229.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 229.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 229.99
           }
         ],
@@ -2674,10 +2770,14 @@
       "price": {
         "current": 229.99,
         "previous": 229.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 229.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 229.99
           }
         ],
@@ -3114,10 +3214,14 @@
       "price": {
         "current": 1199.99,
         "previous": 1199.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 1199.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 1199.99
           }
         ],
@@ -3175,10 +3279,14 @@
       "price": {
         "current": 349.99,
         "previous": 349.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 349.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 349.99
           }
         ],
@@ -3343,10 +3451,14 @@
       "price": {
         "current": 499.99,
         "previous": 499.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 499.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 499.99
           }
         ],
@@ -3858,13 +3970,17 @@
         "workstation"
       ],
       "price": {
-        "current": 131.99,
+        "current": 105.59,
         "previous": 131.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
             "price": 131.99
+          },
+          {
+            "date": "2026-12-15",
+            "price": 105.59
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/697570/fractal-design-meshify-3-tempered-glass-atx-mid-tower-computer-case-black",
@@ -3894,10 +4010,14 @@
       "price": {
         "current": 69.99,
         "previous": 69.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 69.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 69.99
           }
         ],
@@ -4151,10 +4271,14 @@
       "price": {
         "current": 263.99,
         "previous": 263.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 263.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 263.99
           }
         ],
@@ -4181,10 +4305,14 @@
       "price": {
         "current": 219.99,
         "previous": 219.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 219.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 219.99
           }
         ],
@@ -4211,10 +4339,14 @@
       "price": {
         "current": 279.99,
         "previous": 279.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 279.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 279.99
           }
         ],
@@ -4240,10 +4372,14 @@
       "price": {
         "current": 129.99,
         "previous": 129.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 129.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 129.99
           }
         ],
@@ -4270,10 +4406,14 @@
       "price": {
         "current": 199.99,
         "previous": 199.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
+            "price": 199.99
+          },
+          {
+            "date": "2026-12-15",
             "price": 199.99
           }
         ],
@@ -4477,13 +4617,17 @@
         "gaming"
       ],
       "price": {
-        "current": 279.99,
+        "current": 269.99,
         "previous": 279.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
             "price": 279.99
+          },
+          {
+            "date": "2026-12-15",
+            "price": 269.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-37ghz-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
@@ -4507,13 +4651,17 @@
         "gaming"
       ],
       "price": {
-        "current": 149.99,
+        "current": 179.99,
         "previous": 149.99,
-        "lastUpdated": "2026-12-11",
+        "lastUpdated": "2026-12-15",
         "history": [
           {
             "date": "2026-12-11",
             "price": 149.99
+          },
+          {
+            "date": "2026-12-15",
+            "price": 179.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/707438/intel-core-ultra-5-250k-plus-arrow-lake-42ghz-eighteen-core-lga-1851-boxed-processor-heatsink-not-included",

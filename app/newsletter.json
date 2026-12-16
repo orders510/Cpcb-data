@@ -2,9 +2,77 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-15T12:37:57.000Z"
+    "generatedAt": "2026-12-16T12:32:27.000Z"
   },
   "items": [
+    {
+      "id": "2026-12-16-radeon-vbios-fixes",
+      "date": "2026-12-16",
+      "kind": "news",
+      "title": "AMD explains the security fix for Radeon RX 7000 cards",
+      "summary": "Newer Radeon cards can get a firmware update, but RX 5000 and RX 6000 cards will not be patched.",
+      "body": "TechPowerUp reports that AMD has now explained the firmware (vBIOS) updates it quietly sent out for Radeon RX 7000 graphics cards in October. They close several security holes in the card's startup code. AMD says it has no fixes planned for the older RX 5000 and RX 6000 cards because of hardware limits. The good news is that these flaws need someone with local or physical access to the PC, often with admin rights, so the everyday risk is low. If you have an RX 7000 card, install any firmware update offered by AMD or by the card's maker, and keep your graphics drivers current.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates",
+      "image": "https://www.techpowerup.com/img/oYlh1OPQbTmEVrmy.jpg",
+      "imageAlt": "AMD Radeon RX 7000 series graphics card"
+    },
+    {
+      "id": "2026-12-16-windows-legacy-bios",
+      "date": "2026-12-16",
+      "kind": "news",
+      "title": "Windows 11 is dropping support for older BIOS boot mode",
+      "summary": "Microsoft says the next Windows 11 release will only start on PCs set to UEFI.",
+      "body": "According to TechPowerUp, a Microsoft support notice dated December 12 says the legacy boot parts are being removed from the next Windows 11 release, so 26H2 could be the last version that starts in old BIOS (CSM) mode. Microsoft's reason is security, since legacy mode cannot use Secure Boot. Current installs keep working and still get updates while their version is supported, and there is no final release date yet. To check your own PC, type System Information into the Start menu and look at the BIOS Mode line. If it says UEFI, you are all set.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/355843/windows-11-26h2-could-be-the-last-version-to-run-in-legacy-bios-mode",
+      "image": "https://www.techpowerup.com/img/l4yWLFmq1RvwHDUH.jpg",
+      "imageAlt": "Windows 11 26H2 logo"
+    },
+    {
+      "id": "2026-12-16-reused-phone-memory",
+      "date": "2026-12-16",
+      "kind": "news",
+      "title": "The memory shortage has phone makers reusing old chips",
+      "summary": "A research firm expects over 50 million new phones next year to ship with memory taken from old devices.",
+      "body": "Tom's Hardware reports that Counterpoint Research expects more than 50 million smartphones shipped in 2027 to use recycled memory chips removed from discarded devices. That is about 4.9% of all phones. Most will be low-cost models from lesser-known brands, while major brands are staying cautious about quality. It shows how tight memory supply still is, which is also why PC memory costs much more than it did a year ago. The article notes that some memory and SSD spot prices have started to slip, so prices may settle over the next year.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
+      "image": "https://cdn.mos.cms.futurecdn.net/ce5RgnMaYwbBMisjZwL8LR-1200-80.png",
+      "imageAlt": "Gloved hand holding a smartphone circuit board with memory chips"
+    },
+    {
+      "id": "2026-12-16-deal-msi-a750gl",
+      "date": "2026-12-16",
+      "kind": "deal",
+      "title": "MSI MAG A750GL 750W power supply is $89.99 at Micro Center",
+      "summary": "$20 off its $109.99 price, for in-store pickup.",
+      "body": "Micro Center lists the MSI MAG A750GL PCIE5 at $89.99 today, down from $109.99. It is a 750-watt, 80 Plus Gold power supply with fully detachable cables and the newer 16-pin connector used by many current graphics cards, plus a 10-year warranty. That is plenty for most mid-range gaming PCs. The page says in-store pickup only. Prices can change quickly, so check the store page before you go. Custom PC Building does not sell individual parts; we share deals like this to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/668906/msi-mag-a750gl-pcie5-750-watt-80-plus-gold-atx-fully-modular-power-supply-atx-30-compatible",
+      "image": "https://productimages.microcenter.com/0668906_596676.jpg",
+      "imageAlt": "MSI MAG A750GL 750W power supply"
+    },
+    {
+      "id": "2026-12-16-deal-corsair-rm1200e",
+      "date": "2026-12-16",
+      "kind": "deal",
+      "title": "Corsair RM1200e 1200W power supply is $179.99 at Micro Center",
+      "summary": "Marked down $55 from $234.99, for in-store pickup.",
+      "body": "Micro Center shows the Corsair RM1200e at $179.99, down from $234.99. It is a 1200-watt, 80 Plus Gold power supply with fully detachable cables and a 10-year warranty. That much power is only needed for high-end builds with the biggest graphics cards, so most PCs do not need it. The page lists it as in-store pickup only. Prices can change quickly, so check the store page before you go. Custom PC Building does not sell individual parts; we share deals like this to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/691915/corsair-rme-series-rm1200e-1200-watt-80-plus-gold-atx-fully-modular-power-supply-atx-30-compatible",
+      "image": "https://productimages.microcenter.com/0691915_829069.jpg",
+      "imageAlt": "Corsair RM1200e 1200W power supply"
+    },
+    {
+      "id": "2026-12-16-tip-monitor-cable",
+      "date": "2026-12-16",
+      "kind": "tip",
+      "title": "Plug your monitor into the graphics card",
+      "summary": "A common first-day mistake can make a brand-new gaming PC look slow.",
+      "body": "The back of a PC with a graphics card has two sets of video ports. The ones near the top belong to the motherboard, and the ones lower down, on a horizontal strip, belong to the graphics card. Your monitor cable should go into the graphics card. If it is plugged into the motherboard, you may get a blank screen or games that run far slower than they should. If you are not sure which port is which, just ask us."
+    },
     {
       "id": "2026-12-15-radeon-price-warning",
       "date": "2026-12-15",
@@ -160,66 +228,6 @@
       "sourceName": "Micro Center",
       "image": "https://productimages.microcenter.com/0682205_721274.jpg",
       "imageAlt": "AMD Ryzen 5 9600X processor box"
-    },
-    {
-      "id": "2026-12-10-deal-ryzen-7-9700x",
-      "date": "2026-12-10",
-      "kind": "deal",
-      "title": "Ryzen 7 9700X is $239.99 at Micro Center",
-      "summary": "Listed at $239.99, down from $359.99, for in-store pickup.",
-      "body": "Micro Center's product page shows the AMD Ryzen 7 9700X at $239.99, marked down $120 from $359.99. Like the 9600X deal, it is in-store pickup only. Where to look: https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included Prices are estimates and can change at any time. Custom PC Building does not sell individual parts.",
-      "sourceUrl": "https://www.microcenter.com/product/682199/amd-ryzen-7-9700x-granite-ridge-am5-380ghz-8-core-boxed-processor-heatsink-not-included",
-      "sourceName": "Micro Center",
-      "image": "https://productimages.microcenter.com/0682199_721217.jpg",
-      "imageAlt": "AMD Ryzen 7 9700X processor box"
-    },
-    {
-      "id": "2026-12-09-ssd-prices",
-      "date": "2026-12-09",
-      "kind": "news",
-      "title": "SSD prices may finally start to fall",
-      "summary": "Flash memory spot prices dropped more than 20% in a week, though store prices have not caught up yet.",
-      "body": "Tom's Hardware reports that spot prices for the flash chips inside SSDs fell about 20% in the past week, citing TrendForce. DDR5 memory spot prices slipped a bit over 4%. Store prices for drives have not dropped yet, but a lasting fall in spot prices should bring them down in time. If you are planning a build, it may be worth waiting a few weeks on storage. Source: https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
-      "sourceName": "Tom's Hardware"
-    },
-    {
-      "id": "2026-12-09-wattage",
-      "date": "2026-12-09",
-      "kind": "tip",
-      "title": "What the wattage number is for",
-      "summary": "The number on a power supply is its maximum, not what the PC always uses.",
-      "body": "A 750W supply can deliver up to 750 watts. The PC draws less most of the time. Leaving spare room keeps the machine quieter when a game spikes. The configurator checks that spare room for the parts you pick."
-    },
-    {
-      "id": "2026-12-07-intel-ht-bug",
-      "date": "2026-12-07",
-      "kind": "news",
-      "title": "Intel will not fix a Hyper-Threading bug in 12th to 14th Gen chips",
-      "summary": "A rare thread delay bug is marked \"No Fix\", but a BIOS update may help.",
-      "body": "Tom's Hardware reports that Intel now lists a Hyper-Threading bug as \"No Fix\" for 12th, 13th, and 14th Gen Core processors. In certain cases one thread can delay the other on the same core. Intel has not said how often it happens, and a motherboard BIOS update may reduce it. If you already own one of these chips, like a Core i5-14600K, keep your BIOS up to date. Source: https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
-      "sourceName": "Tom's Hardware"
-    },
-    {
-      "id": "2026-12-05-crucial-micron",
-      "date": "2026-12-05",
-      "kind": "news",
-      "title": "Micron has moved away from consumer storage",
-      "summary": "The maker of Crucial drives is now putting nearly all its flash into data center SSDs.",
-      "body": "Tom's Hardware reports that Micron's CEO said the company is now almost entirely focused on data center SSDs. Micron had already announced in December 2025 that it was dropping its Crucial-branded consumer memory and SSD business. For shoppers that means fewer Crucial products over time, so other brands will fill more of the shelf. Source: https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
-      "sourceName": "Tom's Hardware"
-    },
-    {
-      "id": "2026-12-04-nova-lake-coolers",
-      "date": "2026-12-04",
-      "kind": "news",
-      "title": "Intel's next chips will reuse your CPU cooler",
-      "summary": "Core Ultra Series 4 arrives in January with a new socket, but many existing coolers still fit.",
-      "body": "Tom's Hardware reports that Intel's Core Ultra Series 4 (Nova Lake) launches at CES in January 2027 and uses a new LGA 1954 socket, so it needs a new 900-series motherboard. Noctua and MSI have both said their existing LGA 1851 coolers will fit the new socket without new mounting kits. Source: https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-      "sourceName": "Tom's Hardware"
     }
   ]
 }

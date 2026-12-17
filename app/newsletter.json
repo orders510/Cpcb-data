@@ -2,9 +2,87 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-16T12:32:27.000Z"
+    "generatedAt": "2026-12-17T12:44:01.000Z"
   },
   "items": [
+    {
+      "id": "2026-12-17-server-ram-prices-drop",
+      "date": "2026-12-17",
+      "kind": "news",
+      "title": "A small sign that memory prices could ease",
+      "summary": "Prices for one kind of server memory have dropped about 38% on the open market.",
+      "body": "Tom's Hardware reports that spot prices for finished 32GB DDR5 server memory sticks have fallen roughly 38%. Analysts at TrendForce think the big data center buyers are using up the memory they already stockpiled instead of ordering more. The bulk of memory is sold on long-term contracts, and those prices are still high, and the same report says spot prices for regular 16GB desktop sticks barely moved. So this is not a price cut you will see in stores this week. If the trend holds, desktop memory could get cheaper down the road. We will keep an eye on it for your parts list.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+      "image": "https://cdn.mos.cms.futurecdn.net/f86Sa3Pvav4Mwqi8kRfG5n-1200-80.jpg",
+      "imageAlt": "DDR5 memory modules"
+    },
+    {
+      "id": "2026-12-17-amd-radeon-january-increase",
+      "date": "2026-12-17",
+      "kind": "news",
+      "title": "Radeon graphics card prices may rise again in January",
+      "summary": "A new report says AMD has told its card makers to expect another price increase.",
+      "body": "TechPowerUp, citing the Board Channels report, says AMD plans another round of Radeon price increases, likely starting in January. The main reason is memory: the graphics memory AMD bundles with its chips is reportedly going from about $50 to $60. It is not yet clear how much each card will go up. This lines up with the hint from Sapphire we shared earlier this week. If a Radeon card is already in your plans, waiting probably will not save you money.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/355883/amd-reportedly-plans-another-radeon-gpu-price-increase-for-early-2027",
+      "image": "https://www.techpowerup.com/img/ndx7yYXax5V9YRmX.jpg",
+      "imageAlt": "AMD Radeon graphics card"
+    },
+    {
+      "id": "2026-12-17-tsmc-texas-fab",
+      "date": "2026-12-17",
+      "kind": "news",
+      "title": "The company that makes AMD and Nvidia chips is building in Texas",
+      "summary": "TSMC announced a $22.6 billion chip factory in Brazos County, Texas.",
+      "body": "TSMC, which manufactures the processors and graphics chips for companies like AMD, Apple, and Nvidia, announced a $22.6 billion plant in Texas, according to Tom's Hardware. It will be TSMC's third production site in the U.S., after Washington and Arizona, and is expected to employ about 2,000 people. TSMC has not said when it will be finished, and new chip plants take years to build, so this will not change prices any time soon. It is still good news for a steadier U.S. chip supply in the years ahead.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
+      "image": "https://cdn.mos.cms.futurecdn.net/4eZrCtk8yyPbygdoere4cc-1200-80.jpg",
+      "imageAlt": "TSMC chip manufacturing facility"
+    },
+    {
+      "id": "2026-12-17-deal-990-evo-plus-2tb",
+      "date": "2026-12-17",
+      "kind": "deal",
+      "title": "Samsung 990 EVO Plus 2TB is $379.99 at B&H",
+      "summary": "Down from $549.00, and it ships.",
+      "body": "B&H Photo lists the 2TB Samsung 990 EVO Plus at $379.99 today, down from $549.00, and says it is in stock with free delivery. B&H also notes the price is for a limited supply. It is a fast drive with plenty of room for Windows, apps, and a good-sized game library. Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "B&H Photo",
+      "sourceUrl": "https://www.bhphotovideo.com/c/product/1855150-REG/samsung_mz_v9s2t0b_am_2tb_990_evo_plus.html"
+    },
+    {
+      "id": "2026-12-17-deal-ryzen-9-9900x",
+      "date": "2026-12-17",
+      "kind": "deal",
+      "title": "Ryzen 9 9900X is $309.99 at Micro Center",
+      "summary": "A 12-core processor marked down $190 from $499.99, for in-store pickup.",
+      "body": "Micro Center's page shows the AMD Ryzen 9 9900X at $309.99, down from $499.99. With 12 cores, it is a good fit for people who edit video, stream, or do other heavy work alongside gaming. It does not come with a cooler, so plan for one. The page lists it as in-store pickup only, and the sale price is for one per customer (two or more are $499.99 each). Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/682198/amd-ryzen-9-9900x-granite-ridge-am5-440ghz-12-core-boxed-processor-heatsink-not-included",
+      "image": "https://productimages.microcenter.com/0682198_721209.jpg",
+      "imageAlt": "AMD Ryzen 9 9900X processor box"
+    },
+    {
+      "id": "2026-12-17-deal-x870-aorus-elite",
+      "date": "2026-12-17",
+      "kind": "deal",
+      "title": "Gigabyte X870 AORUS ELITE WIFI7 is $248.99 at Micro Center",
+      "summary": "$71 off its $319.99 price, for in-store pickup.",
+      "body": "Micro Center lists the Gigabyte X870 AORUS ELITE WIFI7 motherboard at $248.99 today. It works with current AMD Ryzen processors, has Wi-Fi 7 built in, and has four slots for fast storage drives, which leaves lots of room to grow. The page says in-store pickup only. Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/685520/gigabyte-x870-aorus-elite-wifi7-amd-am5-atx-motherboard",
+      "image": "https://productimages.microcenter.com/0685520_755421.jpg",
+      "imageAlt": "Gigabyte X870 AORUS ELITE WIFI7 motherboard"
+    },
+    {
+      "id": "2026-12-17-tip-room-to-breathe",
+      "date": "2026-12-17",
+      "kind": "tip",
+      "title": "Give your PC a little room to breathe",
+      "summary": "Where you set your computer affects how cool and quiet it runs.",
+      "body": "A PC pulls in cool air and pushes warm air out, usually through the front and back. Leave a few inches of space behind and beside it, and avoid tucking it into a closed cabinet. If it sits on carpet, a small board or stand underneath keeps the bottom vents clear. Every few months, check the dust filters and wipe or rinse them (let them dry fully before putting them back). A cooler PC is quieter, and the parts last longer."
+    },
     {
       "id": "2026-12-16-radeon-vbios-fixes",
       "date": "2026-12-16",
@@ -152,82 +230,6 @@
       "sourceUrl": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
       "image": "https://cdn.mos.cms.futurecdn.net/qM75a6REUxCmkS35rmzitF-1200-80.jpg",
       "imageAlt": "Intel Core Ultra desktop processor"
-    },
-    {
-      "id": "2026-12-14-seagate-hdd-sold-out",
-      "date": "2026-12-14",
-      "kind": "news",
-      "title": "Hard drives are not getting cheaper soon",
-      "summary": "Seagate says next year's hard drive output is already spoken for, and it keeps raising prices.",
-      "body": "Seagate's finance chief told an investor conference that the company has committed all the drives it expects to make over the next year, according to Tom's Hardware. Extra drives are offered at higher prices, and Seagate says it has not found the point where buyers stop paying. Supply has trailed demand for 14 quarters in a row, mostly because of data centers. For a home PC, this is one more reason to make a solid-state drive the main drive and only add a big hard drive if you really need bulk storage.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-      "image": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-1200-80.jpg",
-      "imageAlt": "Seagate hard drive"
-    },
-    {
-      "id": "2026-12-14-deal-wd-sn850x-4tb",
-      "date": "2026-12-14",
-      "kind": "deal",
-      "title": "WD Black SN850X 4TB is $499.99 at Micro Center",
-      "summary": "Marked down $400 from $899.99, for in-store pickup.",
-      "body": "Micro Center's product page lists the 4TB WD Black SN850X at $499.99 today, down from $899.99. It is a fast PCIe 4.0 drive with lots of room for a big game library or video projects. The page says in-store pickup only. Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/682896/wd-black-sn850x-4tb-112l-bics5-tlc-nand-flash-pcie-gen-4-x4-nvme-m2-internal-ssd",
-      "image": "https://productimages.microcenter.com/0682896_753095.jpg",
-      "imageAlt": "WD Black SN850X 4TB NVMe SSD"
-    },
-    {
-      "id": "2026-12-14-deal-crucial-p310-1tb",
-      "date": "2026-12-14",
-      "kind": "deal",
-      "title": "Crucial P310 1TB is $149.99 at Micro Center",
-      "summary": "Down $100 from $249.99, for in-store pickup.",
-      "body": "Micro Center shows the Crucial P310 1TB at $149.99, marked down from $249.99. It is a budget-friendly PCIe 4.0 drive that works well as a starter boot drive. The page lists it as in-store pickup only. Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/707193/crucial-p310-1tb-ssd-232l-micron-qlc-nandand-pcie-gen-4-x4-nvme-m2-2280-internal-solid-state-drive",
-      "image": "https://productimages.microcenter.com/0707193_988725.jpg",
-      "imageAlt": "Crucial P310 1TB NVMe SSD"
-    },
-    {
-      "id": "2026-12-14-deal-b650m-gaming-plus",
-      "date": "2026-12-14",
-      "kind": "deal",
-      "title": "Gigabyte B650M Gaming Plus WiFi is $127.99 at Micro Center",
-      "summary": "A Ryzen-ready board with Wi-Fi, $32 off its $159.99 price.",
-      "body": "Micro Center lists the Gigabyte B650M Gaming Plus WiFi at $127.99 today. It fits current AMD Ryzen chips, uses DDR5 memory, and has built-in Wi-Fi, which makes it a sensible base for a smaller gaming PC. The page says in-store pickup only. Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/681099/gigabyte-b650m-gaming-plus-wifi-amd-am5-microatx-motherboard",
-      "image": "https://productimages.microcenter.com/0681099_723205.jpg",
-      "imageAlt": "Gigabyte B650M Gaming Plus WiFi motherboard"
-    },
-    {
-      "id": "2026-12-14-tip-ssd-endurance",
-      "date": "2026-12-14",
-      "kind": "tip",
-      "title": "Not every 1TB SSD is built the same",
-      "summary": "Two drives with the same size and similar speed can have very different lifespans.",
-      "body": "Look for the endurance rating, listed as TBW (terabytes written). Micro Center's pages show the Crucial P310 1TB rated for 220 TBW and the Samsung 990 EVO Plus 1TB rated for 600 TBW. For browsing, school work, and games, either will last for years. If you record video or move large files every day, the higher rating is worth paying a little more for. When we go over your parts list, just ask and we will point out the difference."
-    },
-    {
-      "id": "2026-12-11-appointments",
-      "date": "2026-12-11",
-      "kind": "shop",
-      "title": "Holiday builds are still by appointment",
-      "summary": "December does not change how a build gets scheduled.",
-      "body": "If you want a PC before the new year, send your list from the Configure tab or use Contact to call or email. The shop will talk the list through with you and set a time."
-    },
-    {
-      "id": "2026-12-11-deal-ryzen-5-9600x",
-      "date": "2026-12-11",
-      "kind": "deal",
-      "title": "Ryzen 5 9600X is $159.99 at Micro Center",
-      "summary": "Micro Center lists it at $159.99, down from $279.99, for in-store pickup.",
-      "body": "Micro Center's product page shows the AMD Ryzen 5 9600X at $159.99 today, marked down $120 from $279.99. It is in-store pickup only and quantities can run out, so check the page before you drive over. Where to look: https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included Prices are estimates and change often. Custom PC Building does not sell individual parts. This is here to help you plan a parts list.",
-      "sourceUrl": "https://www.microcenter.com/product/682205/amd-ryzen-5-9600x-granite-ridge-am5-390ghz-6-core-boxed-processor-heatsink-not-included",
-      "sourceName": "Micro Center",
-      "image": "https://productimages.microcenter.com/0682205_721274.jpg",
-      "imageAlt": "AMD Ryzen 5 9600X processor box"
     }
   ]
 }

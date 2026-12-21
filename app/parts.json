@@ -6587,6 +6587,1008 @@
       "maxCoolerHeightMm": 185,
       "maxRadiatorMm": 420,
       "color": "White"
+    },
+    {
+      "id": "cpu-tr-9960x",
+      "category": "cpu",
+      "name": "AMD Ryzen Threadripper 9960X",
+      "summary": "A 24-core workstation processor for heavy rendering, simulation, and AI work.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 1399.99,
+        "previous": 1399.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 1399.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/698409/amd-ryzen-threadripper-9960x-shimada-peak-42ghz-24-core-str5-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-tr-9960x.webp",
+      "socket": "sTR5",
+      "drawWatts": 350,
+      "includesCooler": false,
+      "brand": "AMD"
+    },
+    {
+      "id": "cpu-tr-9970x",
+      "category": "cpu",
+      "name": "AMD Ryzen Threadripper 9970X",
+      "summary": "A 32-core workstation processor for demanding creative and engineering work.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 2299.99,
+        "previous": 2299.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 2299.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/698408/amd-ryzen-threadripper-9970x-shimada-peak-4ghz-32-core-str5-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-tr-9970x.webp",
+      "socket": "sTR5",
+      "drawWatts": 350,
+      "includesCooler": false,
+      "brand": "AMD"
+    },
+    {
+      "id": "cpu-trpro-9955wx",
+      "category": "cpu",
+      "name": "AMD Ryzen Threadripper PRO 9955WX",
+      "summary": "A 16-core workstation and server processor with 8-channel memory on WRX90 boards.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 1499.99,
+        "previous": 1499.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 1499.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/698659/amd-ryzen-threadripper-pro-9955wx-shimada-peak-45ghz-16-core-str5-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-trpro-9955wx.webp",
+      "socket": "sTR5",
+      "drawWatts": 350,
+      "includesCooler": false,
+      "brand": "AMD"
+    },
+    {
+      "id": "cpu-trpro-9965wx",
+      "category": "cpu",
+      "name": "AMD Ryzen Threadripper PRO 9965WX",
+      "summary": "A 24-core workstation and server processor with 8-channel memory on WRX90 boards.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 2699.99,
+        "previous": 2699.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 2699.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/698658/amd-ryzen-threadripper-pro-9965wx-shimada-peak-42ghz-24-core-str5-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cpu-trpro-9965wx.webp",
+      "socket": "sTR5",
+      "drawWatts": 350,
+      "includesCooler": false,
+      "brand": "AMD"
+    },
+    {
+      "id": "cpu-epyc-9175f",
+      "category": "cpu",
+      "name": "AMD EPYC 9175F",
+      "summary": "A 16-core server processor with high clock speeds, for servers and heavy compute.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 1799.99,
+        "previous": 1799.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 1799.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/713759/amd-epyc-9175f-turin-42ghz-16-core-sp5-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center"
+      },
+      "image": "images/cpu-epyc-9175f.webp",
+      "socket": "SP5",
+      "drawWatts": 320,
+      "includesCooler": false,
+      "brand": "AMD"
+    },
+    {
+      "id": "cpu-epyc-9275f",
+      "category": "cpu",
+      "name": "AMD EPYC 9275F",
+      "summary": "A 24-core server processor with high clock speeds, for servers and heavy compute.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 1799.99,
+        "previous": 1799.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 1799.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/713978/amd-epyc-9275f-turin-41ghz-24-core-sp5-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center"
+      },
+      "image": "images/cpu-epyc-9275f.webp",
+      "socket": "SP5",
+      "drawWatts": 320,
+      "includesCooler": false,
+      "brand": "AMD"
+    },
+    {
+      "id": "cpu-xeon-654",
+      "category": "cpu",
+      "name": "Intel Xeon 654",
+      "summary": "An 18-core Intel Xeon workstation and server processor.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 1099.99,
+        "previous": 1099.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 1099.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/708985/intel-xeon-654-granite-rapids-lga-4710-2-18-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center"
+      },
+      "image": "images/cpu-xeon-654.webp",
+      "socket": "LGA4710",
+      "drawWatts": 200,
+      "includesCooler": false,
+      "brand": "Intel"
+    },
+    {
+      "id": "cpu-xeon-658x",
+      "category": "cpu",
+      "name": "Intel Xeon 658X",
+      "summary": "A 24-core unlocked Intel Xeon workstation and server processor.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 1799.99,
+        "previous": 1799.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 1799.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/708986/intel-xeon-658x-granite-rapids-lga-4710-2-30ghz-24-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center"
+      },
+      "image": "images/cpu-xeon-658x.webp",
+      "socket": "LGA4710",
+      "drawWatts": 250,
+      "includesCooler": false,
+      "brand": "Intel"
+    },
+    {
+      "id": "mb-asrock-trx50-ws",
+      "category": "motherboard",
+      "name": "ASRock TRX50 WS (E-ATX)",
+      "summary": "A Threadripper workstation board with quad-channel DDR5 ECC registered memory.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 599.99,
+        "previous": 599.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 599.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/675815/asrock-trx50-ws-amd-str5-eatx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asrock-trx50-ws.webp",
+      "socket": "sTR5",
+      "ramType": "DDR5",
+      "formFactor": "ATX",
+      "chipset": "TRX50",
+      "pcieGen": 5
+    },
+    {
+      "id": "mb-gb-trx50-aero-d",
+      "category": "motherboard",
+      "name": "Gigabyte TRX50 AERO D (E-ATX)",
+      "summary": "A Threadripper workstation board with DDR5 ECC registered memory, 10GbE, and USB4.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 619.99,
+        "previous": 619.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 619.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/675036/gigabyte-trx50-aero-d-amd-str5-eatx-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-gb-trx50-aero-d.webp",
+      "socket": "sTR5",
+      "ramType": "DDR5",
+      "formFactor": "ATX",
+      "chipset": "TRX50",
+      "pcieGen": 5
+    },
+    {
+      "id": "mb-asrock-wrx90-ws-evo",
+      "category": "motherboard",
+      "name": "ASRock WRX90 WS EVO (EEB)",
+      "summary": "A Threadripper PRO workstation and server board with 8-channel DDR5 ECC registered memory.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 999.99,
+        "previous": 999.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 999.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/677643/asrock-wrx90-ws-evo-amd-str5-eeb-motherboard",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/mb-asrock-wrx90-ws-evo.webp",
+      "socket": "sTR5",
+      "ramType": "DDR5",
+      "formFactor": "ATX",
+      "chipset": "WRX90",
+      "pcieGen": 5
+    },
+    {
+      "id": "mb-asrock-turind8",
+      "category": "motherboard",
+      "name": "ASRock Rack TURIND8-2L2T (CEB)",
+      "summary": "An AMD EPYC server board with 8-channel DDR5 ECC registered memory and dual 10GbE.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 899.99,
+        "previous": 899.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 899.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/712689/asrock-rack-turind8-2l2t-amd-epyc-sp5-ceb-motherboard",
+        "retailer": "Micro Center"
+      },
+      "image": "images/mb-asrock-turind8.webp",
+      "socket": "SP5",
+      "ramType": "DDR5",
+      "formFactor": "ATX",
+      "chipset": "SP5",
+      "pcieGen": 5
+    },
+    {
+      "id": "mb-asus-w890e-sage",
+      "category": "motherboard",
+      "name": "ASUS Pro WS W890E-SAGE SE (EEB)",
+      "summary": "An Intel Xeon workstation and server board with DDR5 ECC registered memory.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 1199.99,
+        "previous": 1199.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 1199.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/709094/asus-w890e-sage-pro-ws-se-intel-lga-4710-2-eeb-motherboard",
+        "retailer": "Micro Center"
+      },
+      "image": "images/mb-asus-w890e-sage.webp",
+      "socket": "LGA4710",
+      "ramType": "DDR5",
+      "formFactor": "ATX",
+      "chipset": "W890",
+      "pcieGen": 5
+    },
+    {
+      "id": "ram-gskill-g5-64-ecc",
+      "category": "ram",
+      "name": "G.Skill G5 64GB DDR5-5600 ECC Registered",
+      "summary": "A single 64GB DDR5 ECC registered server memory module.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 2399.99,
+        "previous": 2399.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 2399.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/711022/gskill-g5-64gb-ddr5-5600-pc5-44800-cl46-single-channel-ecc-registered-memory-kit-f5-5600r4645a64gx1-g5-black",
+        "retailer": "Micro Center"
+      },
+      "image": "images/ram-gskill-g5-64-ecc.webp",
+      "ramType": "DDR5",
+      "capacityGb": 64
+    },
+    {
+      "id": "ram-tcreate-64-ecc",
+      "category": "ram",
+      "name": "TeamGroup T-Create Master 64GB (4x16GB) DDR5-6000 ECC Registered",
+      "summary": "A 64GB quad-channel DDR5 ECC registered memory kit for workstations and servers.",
+      "tier": "high",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 2846.99,
+        "previous": 2846.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 2846.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1845659-REG/team_group_ctcmd564g6000hc32aqc01_t_create_master_64gb_ddr5.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/ram-tcreate-64-ecc.webp",
+      "ramType": "DDR5",
+      "capacityGb": 64
+    },
+    {
+      "id": "ram-tcreate-128-ecc",
+      "category": "ram",
+      "name": "TeamGroup T-Create Master 128GB (4x32GB) DDR5-6000 ECC Registered",
+      "summary": "A 128GB quad-channel DDR5 ECC registered memory kit for workstations and servers.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 5199.99,
+        "previous": 5199.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 5199.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/710298/teamgroup-t-create-master-128gb-(4-x-32gb",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ram-tcreate-128-ecc.webp",
+      "ramType": "DDR5",
+      "capacityGb": 128
+    },
+    {
+      "id": "hdd-wd-gold-10tb",
+      "category": "storage",
+      "name": "WD Gold 10TB Enterprise Hard Drive",
+      "summary": "A 10TB 3.5-inch enterprise hard drive built for servers and always-on storage.",
+      "tier": "high",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 509.99,
+        "previous": 509.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 509.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/688548/wd-gold-10tb-7200-rpm-sata-iii-6gb-s-35-internal-enterprise-cmr-hard-drive",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/hdd-wd-gold-10tb.webp",
+      "capacityGb": 10000
+    },
+    {
+      "id": "hdd-wd-gold-20tb",
+      "category": "storage",
+      "name": "WD Gold 20TB Enterprise Hard Drive",
+      "summary": "A 20TB 3.5-inch enterprise hard drive for servers, data centers, and big backups.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 1010.93,
+        "previous": 1010.93,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 1010.93
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1875008-REG/wd_wd203kryz_spcmfb0_wd_gold_20tb_enterprise.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/hdd-wd-gold-20tb.webp",
+      "capacityGb": 20000
+    },
+    {
+      "id": "hdd-seagate-ironwolfpro-16tb",
+      "category": "storage",
+      "name": "Seagate IronWolf Pro 16TB NAS Hard Drive",
+      "summary": "A 16TB 3.5-inch NAS and server hard drive built for always-on storage.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 629.99,
+        "previous": 629.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 629.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/712836/seagate-ironwolf-pro-16tb-7200-rpm-sata-iii-6gb-s-35-internal-nas-cmr-hard-drive",
+        "retailer": "Micro Center"
+      },
+      "image": "images/hdd-seagate-ironwolfpro-16tb.webp",
+      "capacityGb": 16000
+    },
+    {
+      "id": "cool-silverstone-xe360-tr5",
+      "category": "cooling",
+      "name": "SilverStone XE360-TR5 360mm AIO",
+      "summary": "A 360mm liquid cooler for Threadripper sTR5 processors.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 275.19,
+        "previous": 275.19,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 275.19
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/697871/silverstone-threadripper-xe360-tr5-360mm-all-in-one-liquid-cpu-cooling-kit-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cool-silverstone-xe360-tr5.webp",
+      "sockets": [
+        "sTR5"
+      ],
+      "requiresIncludedCooler": false,
+      "coolerType": "liquid",
+      "radiatorMm": 360
+    },
+    {
+      "id": "cool-silverstone-xe360-tr5-v2",
+      "category": "cooling",
+      "name": "SilverStone XE360-TR5-V2 360mm AIO",
+      "summary": "A 360mm liquid cooler made for Threadripper 9000 sTR5 processors.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 429.99,
+        "previous": 429.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 429.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/715179/silverstone-xe360-tr5-v2-360mm-all-in-one-liquid-cpu-cooling-kit-black",
+        "retailer": "Micro Center"
+      },
+      "image": "images/cool-silverstone-xe360-tr5-v2.webp",
+      "sockets": [
+        "sTR5"
+      ],
+      "requiresIncludedCooler": false,
+      "coolerType": "liquid",
+      "radiatorMm": 360
+    },
+    {
+      "id": "cool-noctua-nhu14s-tr5",
+      "category": "cooling",
+      "name": "Noctua NH-U14S TR5-SP6",
+      "summary": "A quiet air cooler for Threadripper sTR5 processors.",
+      "tier": "high",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 139.99,
+        "previous": 139.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 139.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/704456/noctua-nh-u14s-tr5-sp6-cpu-cooler",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cool-noctua-nhu14s-tr5.webp",
+      "sockets": [
+        "sTR5"
+      ],
+      "requiresIncludedCooler": false,
+      "coolerType": "air",
+      "heightMm": 165
+    },
+    {
+      "id": "cool-silverstone-xe360-sp5",
+      "category": "cooling",
+      "name": "SilverStone XE360-SP5 360mm AIO",
+      "summary": "A 360mm liquid cooler for AMD EPYC SP5 server processors.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 434.99,
+        "previous": 434.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 434.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/713880/silverstone-xe360-sp5-epyc-360mm-all-in-one-liquid-cpu-cooling-kit-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/cool-silverstone-xe360-sp5.webp",
+      "sockets": [
+        "SP5"
+      ],
+      "requiresIncludedCooler": false,
+      "coolerType": "liquid",
+      "radiatorMm": 360
+    },
+    {
+      "id": "cool-arctic-freezer-4u-sp5",
+      "category": "cooling",
+      "name": "ARCTIC Freezer 4U-SP5",
+      "summary": "A server air cooler for AMD EPYC SP5 processors.",
+      "tier": "high",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 64.99,
+        "previous": 64.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 64.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/715690/arctic-freezer-4u-sp5-server-cpu-cooler",
+        "retailer": "Micro Center"
+      },
+      "image": "images/cool-arctic-freezer-4u-sp5.webp",
+      "sockets": [
+        "SP5"
+      ],
+      "requiresIncludedCooler": false,
+      "coolerType": "air",
+      "heightMm": 145
+    },
+    {
+      "id": "psu-seasonic-tx1600",
+      "category": "psu",
+      "name": "Seasonic PRIME TX-1600 ATX 3.1 1600W",
+      "summary": "A 1600W titanium power supply for big workstation and server builds.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 559.99,
+        "previous": 559.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 559.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1926088-REG/seasonic_electronics_prime_tx_1600_atx3_1_prime_tx_atx_3_1.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/psu-seasonic-tx1600.webp",
+      "wattage": 1600,
+      "formFactor": "ATX"
+    },
+    {
+      "id": "case-silverstone-rm23-502",
+      "category": "case",
+      "name": "SilverStone RM23-502 2U Rackmount Server Chassis",
+      "summary": "A 2U rackmount server chassis that fits ATX boards.",
+      "tier": "mid",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 159.99,
+        "previous": 159.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 159.99
+          }
+        ],
+        "retailerUrl": "https://www.newegg.com/p/2AM-006F-00151",
+        "retailer": "Newegg"
+      },
+      "image": "images/case-silverstone-rm23-502.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "color": "Black"
+    },
+    {
+      "id": "case-silverstone-rm4a",
+      "category": "case",
+      "name": "SilverStone RM4A 4U Rackmount Server Chassis",
+      "summary": "A 4U rackmount server chassis that fits boards up to EEB and 360mm radiators.",
+      "tier": "mid",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 229.99,
+        "previous": 229.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 229.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/714190/silverstone-rm4a-4u-eatx-rackmount-server-chassis-black",
+        "retailer": "Micro Center"
+      },
+      "image": "images/case-silverstone-rm4a.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "color": "Black",
+      "maxRadiatorMm": 360
+    },
+    {
+      "id": "case-silverstone-rm44",
+      "category": "case",
+      "name": "SilverStone RM44 4U Rackmount Server Chassis",
+      "summary": "A 4U rackmount server chassis that fits boards up to EEB and 360mm radiators.",
+      "tier": "high",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 339.99,
+        "previous": 339.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 339.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/706306/silverstone-rm44-eatx-4u-server-chassis-black",
+        "retailer": "Micro Center"
+      },
+      "image": "images/case-silverstone-rm44.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "color": "Black",
+      "maxRadiatorMm": 360
+    },
+    {
+      "id": "case-powerspec-ll04401",
+      "category": "case",
+      "name": "PowerSpec LL04401 4U Rackmount Server Chassis",
+      "summary": "A 4U rackmount server chassis for ATX boards with a 360mm radiator mount.",
+      "tier": "mid",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 249.99,
+        "previous": 249.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 249.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/665958/powerspec-ll04401-360mm-radiator-atx-4u-server-chassis-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-powerspec-ll04401.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "color": "Black",
+      "maxRadiatorMm": 360
+    },
+    {
+      "id": "case-silverstone-rm52",
+      "category": "case",
+      "name": "SilverStone RM52 5U Rackmount Server Chassis",
+      "summary": "A 5U rackmount server chassis that fits boards up to EEB.",
+      "tier": "high",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 489.99,
+        "previous": 489.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 489.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/697834/silverstone-technology-rm52-atx-5u-server-chassis-black",
+        "retailer": "Micro Center"
+      },
+      "image": "images/case-silverstone-rm52.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "color": "Black"
+    },
+    {
+      "id": "case-rosewill-rsv-ai01",
+      "category": "case",
+      "name": "Rosewill RSV-AI01 4U Rackmount Server Chassis",
+      "summary": "A 4U rackmount server chassis with 8 hot-swap drive bays and room for up to 4 graphics cards.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 499.99,
+        "previous": 499.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 499.99
+          }
+        ],
+        "retailerUrl": "https://www.newegg.com/rosewill-rsv-ai01-black-silver/p/N82E16811147370",
+        "retailer": "Newegg"
+      },
+      "image": "images/case-rosewill-rsv-ai01.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "color": "Black"
+    },
+    {
+      "id": "case-phanteks-enthoo-pro2-server",
+      "category": "case",
+      "name": "Phanteks Enthoo Pro II Server Edition",
+      "summary": "A full tower server case with a glass side that fits boards up to EEB.",
+      "tier": "high",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 179.99,
+        "previous": 179.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 179.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/710912/phanteks-enthoo-pro-ii-server-edition-tempered-glass-eatx-full-tower-computer-case-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-phanteks-enthoo-pro2-server.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "color": "Black"
+    },
+    {
+      "id": "case-phanteks-enthoo-pro2-server-v2",
+      "category": "case",
+      "name": "Phanteks Enthoo Pro 2 Server V2",
+      "summary": "A mesh full tower server case that fits boards up to EEB.",
+      "tier": "high",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 199.99,
+        "previous": 199.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 199.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/717188/phanteks-enthoo-pro-2-server-v2-ssi-eeb-full-tower-computer-case-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-phanteks-enthoo-pro2-server-v2.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "color": "Black"
+    },
+    {
+      "id": "case-phanteks-enthoo-elite-server",
+      "category": "case",
+      "name": "Phanteks Enthoo Elite Server",
+      "summary": "A large full tower server case that fits boards up to EEB.",
+      "tier": "top",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 399.99,
+        "previous": 399.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 399.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/717187/phanteks-enthoo-elite-server-ssi-eeb-full-tower-computer-case-black",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/case-phanteks-enthoo-elite-server.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "color": "Black"
+    },
+    {
+      "id": "case-fractal-define7xl",
+      "category": "case",
+      "name": "Fractal Design Define 7 XL",
+      "summary": "A quiet full tower that fits boards up to EEB and many drives.",
+      "tier": "high",
+      "uses": [
+        "workstation"
+      ],
+      "price": {
+        "current": 239.99,
+        "previous": 239.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 239.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1561271-REG/fractal_design_fd_c_def7x_01_define_7_xl_full.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/case-fractal-define7xl.webp",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "color": "Black",
+      "maxRadiatorMm": 480
     }
   ]
 }

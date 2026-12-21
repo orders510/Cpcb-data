@@ -2,9 +2,85 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-17T12:44:01.000Z"
+    "generatedAt": "2026-12-21T12:40:32.000Z"
   },
   "items": [
+    {
+      "id": "2026-12-21-radeon-price-hike-delayed",
+      "date": "2026-12-21",
+      "kind": "news",
+      "title": "Radeon price increases reportedly pushed to January",
+      "summary": "AMD's card makers are said to be holding Radeon RX 9000 prices steady through December.",
+      "body": "TechPowerUp reports, citing the supply chain outlet ChannelGate, that the companies that build AMD Radeon graphics cards decided not to raise RX 9000 series prices in December and moved the increase to January instead. They are said to be focused on selling the cards they already have. The report expects the January increase to be even larger, but it does not say which models would be affected or by how much. If a Radeon card is on your list, December may be a calmer time to buy than January, though nothing is confirmed.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/355994/amd-board-partners-reportedly-delay-radeon-rx-9000-price-increase-to-january",
+      "image": "https://www.techpowerup.com/img/do9uEWUKELI2dj6j.jpg",
+      "imageAlt": "AMD Radeon graphics card"
+    },
+    {
+      "id": "2026-12-21-psu-built-in-battery",
+      "date": "2026-12-21",
+      "kind": "news",
+      "title": "Power supplies with a built-in backup battery",
+      "summary": "FSP announced PC power supplies that can keep a computer running for a few minutes after the power goes out.",
+      "body": "Tom's Hardware reports that FSP has released two PC power supplies, the EnerXCube 450-M and 550-M, with a small built-in battery. FSP says the battery could keep a PC drawing 550 watts running for about 10 more minutes, or longer if the PC is doing lighter work, which is enough time to save your work and shut down safely. It also has a 65-watt USB-C port meant to keep a monitor on during an outage. FSP has not announced a release date or price yet. For now, a separate battery backup unit is still the usual way to protect a PC from outages.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
+      "image": "https://cdn.mos.cms.futurecdn.net/zzDLSp2c7yBWL9FuKocWEA-1920-80.jpg",
+      "imageAlt": "FSP EnerXCube power supply with built-in battery backup"
+    },
+    {
+      "id": "2026-12-21-new-pcs-used-ram",
+      "date": "2026-12-21",
+      "kind": "news",
+      "title": "A PC builder in Japan is putting used memory in new gaming PCs",
+      "summary": "High memory prices have led one Japanese PC maker to offer new computers with refurbished RAM.",
+      "body": "Tom's Hardware reports that Unitcom, a Japanese PC builder, introduced a line of gaming PCs that ship with a single refurbished 16GB DDR4 memory stick alongside an AMD Ryzen 7 5700X processor. Unitcom says the used memory is checked before it goes into a PC. Used memory is usually reliable, but it is a sign of how expensive memory has become. Tom's Hardware also notes some hopeful signs, such as analysts who expect RAM prices to stabilize by 2027. When we plan a build with you, we go over the memory choice and price together.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+      "image": "https://cdn.mos.cms.futurecdn.net/gFRiUEY6TqpGUqf35kYEM3-1920-80.png",
+      "imageAlt": "Computer memory modules"
+    },
+    {
+      "id": "2026-12-21-deal-fractal-north",
+      "date": "2026-12-21",
+      "kind": "deal",
+      "title": "Fractal Design North case is $115.99 at B&H",
+      "summary": "The wood-front case is $39 off its $154.99 price, and B&H shows it in stock.",
+      "body": "B&H Photo lists the Fractal Design North mid-tower, in charcoal black with a dark tinted glass side, at $115.99 today, marked down from $154.99 as a limited-time offer. Its front panel uses real wood slats, which gives a PC a warmer look than most cases, and it is built for good airflow. B&H lists it as in stock. Prices change often, so check the page before you order. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "B&H Photo",
+      "sourceUrl": "https://www.bhphotovideo.com/c/product/1752177-REG/fractal_design_fd_c_nor1c_02_north_mid_tower_atx_case.html",
+      "image": "https://www.bhphotovideo.com/images/fb/fractal_design_fd_c_nor1c_02_north_mid_tower_atx_case_1752177.jpg",
+      "imageAlt": "Fractal Design North mid-tower case with wood-slat front"
+    },
+    {
+      "id": "2026-12-21-deal-core-ultra-9-285k",
+      "date": "2026-12-21",
+      "kind": "deal",
+      "title": "Intel Core Ultra 9 285K is $379.99 at Micro Center",
+      "summary": "Intel's 24-core desktop processor is marked down from $649.99, for in-store pickup.",
+      "body": "Micro Center's page shows the Intel Core Ultra 9 285K at $379.99, down from $649.99. With 24 cores, it is aimed at people who do heavy work like video editing, 3D work, or streaming, as well as gaming. It uses Intel's LGA 1851 motherboards and does not include a cooler, so plan for one. The page says in-store pickup only, and the sale price applies to one processor (two or more are $649.99 each). Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/685300/intel-core-ultra-9-285k-arrow-lake-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
+      "image": "https://productimages.microcenter.com/0685300_761098.jpg",
+      "imageAlt": "Intel Core Ultra 9 processor retail box"
+    },
+    {
+      "id": "2026-12-21-tip-restart-updates",
+      "date": "2026-12-21",
+      "kind": "tip",
+      "title": "Restart your PC now and then, not just shut it down",
+      "summary": "On Windows, shutting down does not always fully restart the system.",
+      "body": "Windows has a feature called Fast Startup that saves part of the system when you shut down, so the next start is quicker. That means a shutdown and power-on is not always a full fresh start. If your PC is acting oddly, running slowly, or an update is waiting to finish, choose Restart instead of Shut down. Restart fully reloads Windows and often clears up small problems. It is also a good habit once a week or so."
+    },
+    {
+      "id": "2026-12-21-shop-questions",
+      "date": "2026-12-21",
+      "kind": "shop",
+      "title": "Not sure which parts fit your budget? Just ask",
+      "summary": "We talk through every parts list with you before anything is ordered.",
+      "body": "If a news item or price here raises a question, we are happy to help. Tell us what you want the PC to do and roughly what you want to spend, and we will put together a parts list and go over it with you directly. We are available by appointment, and you can reach us at (913) 730-5532 or orders@custompcbuilding.com."
+    },
     {
       "id": "2026-12-17-server-ram-prices-drop",
       "date": "2026-12-17",
@@ -150,86 +226,6 @@
       "title": "Plug your monitor into the graphics card",
       "summary": "A common first-day mistake can make a brand-new gaming PC look slow.",
       "body": "The back of a PC with a graphics card has two sets of video ports. The ones near the top belong to the motherboard, and the ones lower down, on a horizontal strip, belong to the graphics card. Your monitor cable should go into the graphics card. If it is plugged into the motherboard, you may get a blank screen or games that run far slower than they should. If you are not sure which port is which, just ask us."
-    },
-    {
-      "id": "2026-12-15-radeon-price-warning",
-      "date": "2026-12-15",
-      "kind": "news",
-      "title": "Sapphire hints Radeon graphics cards will cost more soon",
-      "summary": "A major AMD card maker told shoppers not to wait too long, after prices already climbed this fall.",
-      "body": "Tom's Hardware reports that Sapphire's Japanese social media account warned that Radeon graphics card prices will rise again soon and advised buyers not to wait too long. The post showed cards from across its Radeon RX 9000 lineup. The warning is aimed at Japan for now, but Tom's Hardware expects increases like this to reach other markets too. Radeon prices have already gone up steeply since early November. If a graphics card is on your list and you find a fair price, it may not be worth holding out for a drop.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
-      "image": "https://cdn.mos.cms.futurecdn.net/UWr7BgJL7qhyQU52YK8th3-1200-80.jpg",
-      "imageAlt": "Sapphire Radeon RX 9000 series graphics cards"
-    },
-    {
-      "id": "2026-12-15-task-manager-cpu-speed",
-      "date": "2026-12-15",
-      "kind": "news",
-      "title": "Task Manager may be showing the wrong CPU speed",
-      "summary": "Microsoft says a recent Windows 11 update shows the wrong number, but your processor is working normally.",
-      "body": "Microsoft has confirmed a known issue where Task Manager in Windows 11 shows the processor stuck at its base speed or a fixed low number, according to TechPowerUp. It can show up after the November 2026 preview update (KB5132057) or any later update, on both Intel and AMD systems. Only the number on screen is wrong; the processor still speeds up as it should. Microsoft plans a fix in a future update. If you want to see real clock speeds before then, free tools like CPU-Z or HWiNFO show them correctly.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/355761/windows-11-update-freezes-task-manager-cpu-clocks",
-      "image": "https://www.techpowerup.com/img/wOcMShLGktu4f1Xv.jpg",
-      "imageAlt": "Windows 11 Task Manager CPU performance graph"
-    },
-    {
-      "id": "2026-12-15-nova-lake-ddr5-8000",
-      "date": "2026-12-15",
-      "kind": "news",
-      "title": "Intel's next chips support faster memory, at a steep price",
-      "summary": "Nova Lake processors officially run DDR5-8000 memory, but a 32GB kit at that speed starts around $710.",
-      "body": "Tom's Hardware reports that Intel's upcoming Nova Lake processors will officially support DDR5-8000 memory, about 25% more memory bandwidth than current Arrow Lake chips. The catch is that the top speed needs a special kind of memory called CUDIMM, and with regular memory sticks the official speed is DDR5-5600. The cheapest 32GB DDR5-8000 kit they found costs $709.99. Tom's Hardware says the extra speed matters most for things like local AI work and gaming on built-in graphics, and much less for a gaming PC with a separate graphics card. For most builds, standard DDR5-6000 memory is still the sensible pick.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
-      "image": "https://cdn.mos.cms.futurecdn.net/3U8RCGCgwv4PQ2QjGwZZeD-1200-80.jpg",
-      "imageAlt": "DDR5 desktop memory modules"
-    },
-    {
-      "id": "2026-12-15-deal-meshify-3",
-      "date": "2026-12-15",
-      "kind": "deal",
-      "title": "Fractal Design Meshify 3 case is $105.59 at Micro Center",
-      "summary": "Down from $164.99, with three 140mm fans included. In-store pickup only.",
-      "body": "Micro Center's product page lists the black Fractal Design Meshify 3 ATX mid-tower case at $105.59 today, marked down from $164.99. It has a mesh front for good airflow, a glass side panel, and comes with three 140mm fans, so many builds won't need extra fans. It fits graphics cards up to 349mm long. The page says in-store pickup only, and prices change often, so check before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/697570/fractal-design-meshify-3-tempered-glass-atx-mid-tower-computer-case-black",
-      "image": "https://productimages.microcenter.com/0697570_892323.jpg",
-      "imageAlt": "Fractal Design Meshify 3 black ATX mid-tower case"
-    },
-    {
-      "id": "2026-12-15-deal-ryzen-7-7700x",
-      "date": "2026-12-15",
-      "kind": "deal",
-      "title": "Ryzen 7 7700X is $219.99 at Micro Center",
-      "summary": "An 8-core AM5 processor marked down from $399.99. In-store pickup only.",
-      "body": "Micro Center lists the AMD Ryzen 7 7700X at $219.99, down from $399.99. It has 8 cores and 16 threads, which is plenty for gaming plus streaming or photo editing, and it fits the same AM5 motherboards as newer Ryzen 9000 chips. It does not come with a cooler, so plan on adding one. The page says in-store pickup only, and prices can change at any time. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/674502/amd-ryzen-7-7700x-raphael-am5-45ghz-8-core-boxed-processor-heatsink-not-included",
-      "image": "https://productimages.microcenter.com/0674502_643700.jpg",
-      "imageAlt": "AMD Ryzen 7 7700X processor box"
-    },
-    {
-      "id": "2026-12-15-tip-two-memory-sticks",
-      "date": "2026-12-15",
-      "kind": "tip",
-      "title": "Two memory sticks usually beat one",
-      "summary": "A 2 x 16GB kit is often faster than a single 32GB stick.",
-      "body": "Most desktop processors talk to memory over two channels at once, but only when there is a stick in each channel. A single stick leaves half of that path unused, which can lower performance in games and on computers that use the processor's built-in graphics. When you compare memory, a kit of two matching sticks (for example 2 x 16GB for 32GB total) is usually the better choice. Put them in the slots your motherboard manual recommends, which is often the second and fourth slots."
-    },
-    {
-      "id": "2026-12-14-intel-big-cache-chip",
-      "date": "2026-12-14",
-      "kind": "news",
-      "title": "Intel's answer to AMD's X3D gaming chips shows up in early tests",
-      "summary": "An unreleased Core Ultra 9 with a very large cache matched AMD's fastest chip in a leaked benchmark.",
-      "body": "Tom's Hardware spotted Geekbench results for the Core Ultra 9 4970K BFC, an upcoming Intel Nova Lake processor with 144MB of cache. Extra cache is the same trick that makes AMD's X3D chips so good for games. In the leaked numbers it was up to 6.5% faster than AMD's Ryzen 9 9950X3D2 on a single core but a little slower with every core working. These are early, unofficial results and Intel has not given a launch date, though CES is a few weeks away. If you are buying now, today's chips are still a solid choice.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
-      "image": "https://cdn.mos.cms.futurecdn.net/qM75a6REUxCmkS35rmzitF-1200-80.jpg",
-      "imageAlt": "Intel Core Ultra desktop processor"
     }
   ]
 }

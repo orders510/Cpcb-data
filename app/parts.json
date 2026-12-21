@@ -4213,6 +4213,398 @@
       "capacityGb": 8000
     },
     {
+      "id": "ssd-kingston-nv3-500gb",
+      "category": "storage",
+      "name": "Kingston NV3 500GB",
+      "summary": "A budget-friendly 500GB NVMe M.2 drive for Windows, apps, and everyday files.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 137.99,
+        "previous": 137.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 137.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1850030-REG/kingston_snv3s_500g_500gb_nv3_m_2_2280.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/ssd-kingston-nv3-500gb.webp",
+      "capacityGb": 500
+    },
+    {
+      "id": "ssd-samsung-990-1tb",
+      "category": "storage",
+      "name": "Samsung 990 1TB",
+      "summary": "Room for Windows, apps, and a handful of games.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 189.99,
+        "previous": 189.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 189.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/711707/samsung-990-1tb-samsung-v-nand-pcie-gen-4-x4-nvme-m2-internal-ssd",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-samsung-990-1tb.webp",
+      "capacityGb": 1000
+    },
+    {
+      "id": "ssd-samsung-9100pro-1tb",
+      "category": "storage",
+      "name": "Samsung 9100 PRO 1TB",
+      "summary": "A very fast PCIe 5.0 NVMe drive with room for Windows, apps, and a handful of games.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 249.99,
+        "previous": 249.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 249.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/691299/samsung-9100-pro-1tb-samsung-v-nand-tlc-nand-(v8",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-samsung-9100pro-1tb.webp",
+      "capacityGb": 1000
+    },
+    {
+      "id": "ssd-crucial-t705-2tb",
+      "category": "storage",
+      "name": "Crucial T705 2TB",
+      "summary": "A very fast PCIe 5.0 NVMe drive with room for a big game library.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 349.99,
+        "previous": 349.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 349.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/677289/crucial-t705-2tb-micron-232l-tlc-nand-pcie-gen-5-x4-nvme-m2-internal-ssd",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-crucial-t705-2tb.webp",
+      "capacityGb": 2000
+    },
+    {
+      "id": "ssd-wd-sn5100-4tb",
+      "category": "storage",
+      "name": "WD Blue SN5100 4TB",
+      "summary": "Lots of room for games, video, and projects.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 499.99,
+        "previous": 499.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 499.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/705637/wd-blue-sn5100-4tb-3d-qlc-nand-pcie-gen-4-x4-nvme-m2-internal-ssd",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-wd-sn5100-4tb.webp",
+      "capacityGb": 4000
+    },
+    {
+      "id": "ssd-samsung-990evoplus-4tb",
+      "category": "storage",
+      "name": "Samsung 990 EVO Plus 4TB",
+      "summary": "Lots of room for games, video, and projects.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 699.99,
+        "previous": 699.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 699.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1855151-REG/samsung_mz_v9s4t0b_am_4tb_990_evo_plus.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/ssd-samsung-990evoplus-4tb.webp",
+      "capacityGb": 4000
+    },
+    {
+      "id": "ssd-samsung-870evo-1tb",
+      "category": "storage",
+      "name": "Samsung 870 EVO 1TB",
+      "summary": "A 1TB 2.5-inch SATA drive, handy as extra storage.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 349.99,
+        "previous": 349.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 349.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/632085/870-evo-1tb-ssd-3-bit-mlc-v-nand-sata-iii-6gb-s-25-internal-solid-state-drive",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-samsung-870evo-1tb.webp",
+      "capacityGb": 1000
+    },
+    {
+      "id": "ssd-samsung-870evo-4tb",
+      "category": "storage",
+      "name": "Samsung 870 EVO 4TB",
+      "summary": "A 4TB 2.5-inch SATA drive for lots of extra storage, games, and files.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 1399.99,
+        "previous": 1399.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 1399.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/632087/samsung-870-evo-4tb-ssd-3-bit-mlc-v-nand-sata-iii-6gb-s-25-internal-solid-state-drive",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/ssd-samsung-870evo-4tb.webp",
+      "capacityGb": 4000
+    },
+    {
+      "id": "ssd-transcend-830s-m2-4tb",
+      "category": "storage",
+      "name": "Transcend 830S 4TB M.2 SATA SSD",
+      "summary": "A 4TB M.2 SATA drive for extra storage in an M.2 slot that supports SATA.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 999.0,
+        "previous": 999.0,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 999.0
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1834725-REG/transcend_ts4tmts830s_4tb_830s_sata_iii.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/ssd-transcend-830s-m2-4tb.webp",
+      "capacityGb": 4000
+    },
+    {
+      "id": "hdd-wd-blue-6tb",
+      "category": "storage",
+      "name": "WD Blue 6TB Hard Drive",
+      "summary": "A 6TB 3.5-inch hard drive for big media libraries and backups.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 249.99,
+        "previous": 249.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 249.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/672231/wd-blue-mainstream-6tb-5400-rpm-sata-iii-6gb-s-35-internal-smr-hard-drive",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/hdd-wd-blue-6tb.webp",
+      "capacityGb": 6000
+    },
+    {
+      "id": "hdd-seagate-barracuda-8tb",
+      "category": "storage",
+      "name": "Seagate BarraCuda 8TB Hard Drive",
+      "summary": "An 8TB 3.5-inch hard drive for big media libraries and backups.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 223.99,
+        "previous": 223.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 223.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/690297/seagate-barracuda-8tb-5400-rpm-sata-iii-6gb-s-35-internal-nas-smr-hard-drive",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/hdd-seagate-barracuda-8tb.webp",
+      "capacityGb": 8000
+    },
+    {
+      "id": "hdd-toshiba-n300-6tb",
+      "category": "storage",
+      "name": "Toshiba N300 6TB NAS Hard Drive",
+      "summary": "A 6TB 3.5-inch NAS hard drive built for always-on storage and large backups.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 344.99,
+        "previous": 344.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 344.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/679596/toshiba-n300-6tb-7200-rpm-sata-iii-6gb-s-35-internal-cmr-nas-hard-drive",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/hdd-toshiba-n300-6tb.webp",
+      "capacityGb": 6000
+    },
+    {
+      "id": "hdd-wd-redplus-8tb",
+      "category": "storage",
+      "name": "WD Red Plus 8TB NAS Hard Drive",
+      "summary": "An 8TB 3.5-inch NAS hard drive built for always-on storage and large backups.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 374.99,
+        "previous": 374.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 374.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1841815-REG/wd_wd80efpx_spc4zn0_red_plus_8tb_3_5.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/hdd-wd-redplus-8tb.webp",
+      "capacityGb": 8000
+    },
+    {
+      "id": "hdd-seagate-ironwolf-12tb",
+      "category": "storage",
+      "name": "Seagate IronWolf 12TB NAS Hard Drive",
+      "summary": "A 12TB 3.5-inch NAS hard drive built for always-on storage and large backups.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 449.99,
+        "previous": 449.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 449.99
+          }
+        ],
+        "retailerUrl": "https://www.microcenter.com/product/712834/seagate-ironwolf-12tb-7200-rpm-sata-iii-6gb-s-35-internal-nas-cmr-hard-drive",
+        "retailer": "Micro Center (in-store pickup)"
+      },
+      "image": "images/hdd-seagate-ironwolf-12tb.webp",
+      "capacityGb": 12000
+    },
+    {
       "id": "psu-corsair-rm650e",
       "category": "psu",
       "name": "Corsair RM650e 650W",

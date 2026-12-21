@@ -4129,6 +4129,90 @@
       "capacityGb": 2000
     },
     {
+      "id": "hdd-seagate-barracuda-2tb",
+      "category": "storage",
+      "name": "Seagate BarraCuda 2TB Hard Drive",
+      "summary": "A 2TB 3.5-inch hard drive for lots of extra room for files, photos, and backups.",
+      "tier": "entry",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 124.99,
+        "previous": 124.99,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 124.99
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1673379-REG/seagate_st2000dm008_barracuda_2tb_3_5_7200.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/hdd-seagate-barracuda-2tb.webp",
+      "capacityGb": 2000
+    },
+    {
+      "id": "hdd-seagate-barracuda-4tb",
+      "category": "storage",
+      "name": "Seagate BarraCuda 4TB Hard Drive",
+      "summary": "A 4TB 3.5-inch hard drive for big media libraries and backups.",
+      "tier": "mid",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 169.0,
+        "previous": 169.0,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 169.0
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1673383-REG/seagate_st4000dm004_barracuda_4tb_3_5_5400.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/hdd-seagate-barracuda-4tb.webp",
+      "capacityGb": 4000
+    },
+    {
+      "id": "hdd-seagate-ironwolf-8tb",
+      "category": "storage",
+      "name": "Seagate IronWolf 8TB NAS Hard Drive",
+      "summary": "An 8TB 3.5-inch NAS hard drive built for always-on storage and large backups.",
+      "tier": "high",
+      "uses": [
+        "gaming",
+        "everyday",
+        "streaming",
+        "workstation"
+      ],
+      "price": {
+        "current": 389.0,
+        "previous": 389.0,
+        "lastUpdated": "2026-12-21",
+        "history": [
+          {
+            "date": "2026-12-21",
+            "price": 389.0
+          }
+        ],
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1666829-REG/seagate_st8000vn004_8tb_ironwolf_7200_rpm.html",
+        "retailer": "B&H Photo"
+      },
+      "image": "images/hdd-seagate-ironwolf-8tb.webp",
+      "capacityGb": 8000
+    },
+    {
       "id": "psu-corsair-rm650e",
       "category": "psu",
       "name": "Corsair RM650e 650W",

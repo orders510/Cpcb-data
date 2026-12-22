@@ -2,9 +2,85 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-21T12:40:32.000Z"
+    "generatedAt": "2026-12-22T12:51:39.831Z"
   },
   "items": [
+    {
+      "id": "2026-12-22-amd-driver-video-bug",
+      "date": "2026-12-22",
+      "kind": "news",
+      "title": "Latest AMD graphics driver may cause choppy video",
+      "summary": "Hold off on Adrenalin 26.12.1 if you use an RX 7000 or RX 6000 card and watch lots of video.",
+      "body": "Tom's Hardware reports that AMD's Adrenalin 26.12.1 graphics driver can make videos stutter or repeat in apps like Chrome, Firefox, Edge, VLC, and Discord. Most reports come from Radeon RX 7000 owners, along with some RX 6000 cards, and users say turning off hardware acceleration stops the looping for now. If your PC is working fine on an older driver, waiting for AMD's next update is an easy way to avoid the headache.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch",
+      "image": "https://cdn.mos.cms.futurecdn.net/StWiMSHeYQnEaMn2Ghaw5H-1200-80.jpg",
+      "imageAlt": "AMD Radeon graphics card"
+    },
+    {
+      "id": "2026-12-22-linux-amd-hdmi-21",
+      "date": "2026-12-22",
+      "kind": "news",
+      "title": "AMD HDMI 2.1 support finally reaches Linux",
+      "summary": "Linux 7.4 lets Radeon cards output 4K and 5K at 120 Hz over HDMI.",
+      "body": "TechPowerUp reports that Linux kernel 7.4 adds AMD's open-source HDMI 2.1 support to its Radeon graphics drivers. Until now, AMD cards on Linux were limited to HDMI 2.0 speeds, which held back high-refresh TVs and monitors connected by HDMI. With this update, Linux PCs using AMD graphics can run 4K or 5K at 120 Hz over HDMI—helpful news if you game on Linux or plug a PC into a modern TV.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356010/amds-open-source-hdmi-2-1-support-lands-in-linux-7-4",
+      "image": "https://www.techpowerup.com/img/f5gMt9DyicsIWC4v.jpg",
+      "imageAlt": "AMD logo and HDMI 2.1 display support announcement"
+    },
+    {
+      "id": "2026-12-22-thermaltake-xaser-ii",
+      "date": "2026-12-22",
+      "kind": "news",
+      "title": "Thermaltake brings back a classic early-2000s PC case",
+      "summary": "The Xaser II Heritage keeps the retro X-shaped front with modern cooling and glass.",
+      "body": "For anyone who remembers LAN-party PCs from 2002, Thermaltake has listed the new Xaser II Heritage mid-tower case. According to TechPowerUp, it keeps the original's signature X-shaped front door—even hiding two classic 5.25-inch drive bays and the power button behind it—while adding a tempered glass side panel, front USB-C, room for graphics cards up to 400 mm long, and support for liquid coolers up to 360 mm.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356019/thermaltake-launches-xaser-ii-heritage-mid-tower-chassis",
+      "image": "https://www.techpowerup.com/img/DNgfRKb6BfRneZ47.jpg",
+      "imageAlt": "Thermaltake Xaser II Heritage mid-tower PC case"
+    },
+    {
+      "id": "2026-12-22-deal-ryzen-5-7600x",
+      "date": "2026-12-22",
+      "kind": "deal",
+      "title": "AMD Ryzen 5 7600X is $150.31 at Amazon",
+      "summary": "A popular 6-core gaming CPU is 28% off its $210 list price, sold by Amazon.",
+      "body": "Amazon currently lists the AMD Ryzen 5 7600X (sold and shipped by Amazon.com) at $150.31, down from $157.29 yesterday and 28% below its $210.00 list price. It is a strong, efficient choice for 1080p and 1440p gaming builds on the AM5 platform, which leaves room for future upgrades. Note that it does not come with a cooler in the box, so you will want a separate air or liquid cooler. Prices change often, so check the page before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Amazon",
+      "sourceUrl": "https://www.amazon.com/dp/B0BBJDS62N",
+      "image": "https://m.media-amazon.com/images/I/41H0+klk4XL.jpg",
+      "imageAlt": "AMD Ryzen 5 7600X desktop processor box"
+    },
+    {
+      "id": "2026-12-22-deal-ryzen-7-7700x",
+      "date": "2026-12-22",
+      "kind": "deal",
+      "title": "AMD Ryzen 7 7700X is $199.99 at Micro Center",
+      "summary": "Down $20 from yesterday and $200 off its original price for in-store pickup.",
+      "body": "Micro Center lists the AMD Ryzen 7 7700X 8-core AM5 processor at $199.99 today, down from $219.99 yesterday and marked as $200 off its $399.99 original price. That is a strong value if you want extra cores for multitasking, streaming, or heavier games alongside an AM5 motherboard. Micro Center lists this one for in-store pickup only, so it works best if you can stop by a store. Prices and stock change often. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/674502/amd-ryzen-7-7700x-raphael-am5-45ghz-8-core-boxed-processor-heatsink-not-included",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/cpu-r7-7700x.webp",
+      "imageAlt": "AMD Ryzen 7 7700X desktop processor"
+    },
+    {
+      "id": "2026-12-22-tip-check-cooler-included",
+      "date": "2026-12-22",
+      "kind": "tip",
+      "title": "Check whether your CPU comes with a cooler",
+      "summary": "Many faster processors leave the cooler out of the box so you can pick your own.",
+      "body": "A common surprise for first-time builders is opening a brand-new processor box and not finding a fan inside. Budget chips like the Ryzen 5 7600 often include a basic cooler, while faster models like the Ryzen 5 7600X and Ryzen 7 7700X usually do not. Planning a separate cooler up front—whether a quiet air tower or a liquid cooler—keeps your budget accurate and saves a last-minute trip."
+    },
+    {
+      "id": "2026-12-22-shop-holiday-week",
+      "date": "2026-12-22",
+      "kind": "shop",
+      "title": "Planning a New Year PC build?",
+      "summary": "Share your budget and favorite games, and we will walk through a parts list with you.",
+      "body": "Holiday sales can be a great time to watch part prices, even if you plan to build after the rush. Custom PC Building does not sell individual parts or mark them up—we build around your budget, review the full parts list with you directly, and assemble and test the finished PC. Reach us anytime at orders@custompcbuilding.com or (913) 730-5532 (appointments available)."
+    },
     {
       "id": "2026-12-21-radeon-price-hike-delayed",
       "date": "2026-12-21",
@@ -150,82 +226,6 @@
       "sourceUrl": "https://www.microcenter.com/product/685520/gigabyte-x870-aorus-elite-wifi7-amd-am5-atx-motherboard",
       "image": "https://productimages.microcenter.com/0685520_755421.jpg",
       "imageAlt": "Gigabyte X870 AORUS ELITE WIFI7 motherboard"
-    },
-    {
-      "id": "2026-12-17-tip-room-to-breathe",
-      "date": "2026-12-17",
-      "kind": "tip",
-      "title": "Give your PC a little room to breathe",
-      "summary": "Where you set your computer affects how cool and quiet it runs.",
-      "body": "A PC pulls in cool air and pushes warm air out, usually through the front and back. Leave a few inches of space behind and beside it, and avoid tucking it into a closed cabinet. If it sits on carpet, a small board or stand underneath keeps the bottom vents clear. Every few months, check the dust filters and wipe or rinse them (let them dry fully before putting them back). A cooler PC is quieter, and the parts last longer."
-    },
-    {
-      "id": "2026-12-16-radeon-vbios-fixes",
-      "date": "2026-12-16",
-      "kind": "news",
-      "title": "AMD explains the security fix for Radeon RX 7000 cards",
-      "summary": "Newer Radeon cards can get a firmware update, but RX 5000 and RX 6000 cards will not be patched.",
-      "body": "TechPowerUp reports that AMD has now explained the firmware (vBIOS) updates it quietly sent out for Radeon RX 7000 graphics cards in October. They close several security holes in the card's startup code. AMD says it has no fixes planned for the older RX 5000 and RX 6000 cards because of hardware limits. The good news is that these flaws need someone with local or physical access to the PC, often with admin rights, so the everyday risk is low. If you have an RX 7000 card, install any firmware update offered by AMD or by the card's maker, and keep your graphics drivers current.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/355850/amd-details-security-flaws-behind-radeon-rx-7000-vbios-updates",
-      "image": "https://www.techpowerup.com/img/oYlh1OPQbTmEVrmy.jpg",
-      "imageAlt": "AMD Radeon RX 7000 series graphics card"
-    },
-    {
-      "id": "2026-12-16-windows-legacy-bios",
-      "date": "2026-12-16",
-      "kind": "news",
-      "title": "Windows 11 is dropping support for older BIOS boot mode",
-      "summary": "Microsoft says the next Windows 11 release will only start on PCs set to UEFI.",
-      "body": "According to TechPowerUp, a Microsoft support notice dated December 12 says the legacy boot parts are being removed from the next Windows 11 release, so 26H2 could be the last version that starts in old BIOS (CSM) mode. Microsoft's reason is security, since legacy mode cannot use Secure Boot. Current installs keep working and still get updates while their version is supported, and there is no final release date yet. To check your own PC, type System Information into the Start menu and look at the BIOS Mode line. If it says UEFI, you are all set.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/355843/windows-11-26h2-could-be-the-last-version-to-run-in-legacy-bios-mode",
-      "image": "https://www.techpowerup.com/img/l4yWLFmq1RvwHDUH.jpg",
-      "imageAlt": "Windows 11 26H2 logo"
-    },
-    {
-      "id": "2026-12-16-reused-phone-memory",
-      "date": "2026-12-16",
-      "kind": "news",
-      "title": "The memory shortage has phone makers reusing old chips",
-      "summary": "A research firm expects over 50 million new phones next year to ship with memory taken from old devices.",
-      "body": "Tom's Hardware reports that Counterpoint Research expects more than 50 million smartphones shipped in 2027 to use recycled memory chips removed from discarded devices. That is about 4.9% of all phones. Most will be low-cost models from lesser-known brands, while major brands are staying cautious about quality. It shows how tight memory supply still is, which is also why PC memory costs much more than it did a year ago. The article notes that some memory and SSD spot prices have started to slip, so prices may settle over the next year.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
-      "image": "https://cdn.mos.cms.futurecdn.net/ce5RgnMaYwbBMisjZwL8LR-1200-80.png",
-      "imageAlt": "Gloved hand holding a smartphone circuit board with memory chips"
-    },
-    {
-      "id": "2026-12-16-deal-msi-a750gl",
-      "date": "2026-12-16",
-      "kind": "deal",
-      "title": "MSI MAG A750GL 750W power supply is $89.99 at Micro Center",
-      "summary": "$20 off its $109.99 price, for in-store pickup.",
-      "body": "Micro Center lists the MSI MAG A750GL PCIE5 at $89.99 today, down from $109.99. It is a 750-watt, 80 Plus Gold power supply with fully detachable cables and the newer 16-pin connector used by many current graphics cards, plus a 10-year warranty. That is plenty for most mid-range gaming PCs. The page says in-store pickup only. Prices can change quickly, so check the store page before you go. Custom PC Building does not sell individual parts; we share deals like this to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/668906/msi-mag-a750gl-pcie5-750-watt-80-plus-gold-atx-fully-modular-power-supply-atx-30-compatible",
-      "image": "https://productimages.microcenter.com/0668906_596676.jpg",
-      "imageAlt": "MSI MAG A750GL 750W power supply"
-    },
-    {
-      "id": "2026-12-16-deal-corsair-rm1200e",
-      "date": "2026-12-16",
-      "kind": "deal",
-      "title": "Corsair RM1200e 1200W power supply is $179.99 at Micro Center",
-      "summary": "Marked down $55 from $234.99, for in-store pickup.",
-      "body": "Micro Center shows the Corsair RM1200e at $179.99, down from $234.99. It is a 1200-watt, 80 Plus Gold power supply with fully detachable cables and a 10-year warranty. That much power is only needed for high-end builds with the biggest graphics cards, so most PCs do not need it. The page lists it as in-store pickup only. Prices can change quickly, so check the store page before you go. Custom PC Building does not sell individual parts; we share deals like this to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/691915/corsair-rme-series-rm1200e-1200-watt-80-plus-gold-atx-fully-modular-power-supply-atx-30-compatible",
-      "image": "https://productimages.microcenter.com/0691915_829069.jpg",
-      "imageAlt": "Corsair RM1200e 1200W power supply"
-    },
-    {
-      "id": "2026-12-16-tip-monitor-cable",
-      "date": "2026-12-16",
-      "kind": "tip",
-      "title": "Plug your monitor into the graphics card",
-      "summary": "A common first-day mistake can make a brand-new gaming PC look slow.",
-      "body": "The back of a PC with a graphics card has two sets of video ports. The ones near the top belong to the motherboard, and the ones lower down, on a horizontal strip, belong to the graphics card. Your monitor cable should go into the graphics card. If it is plugged into the motherboard, you may get a blank screen or games that run far slower than they should. If you are not sure which port is which, just ask us."
     }
   ]
 }

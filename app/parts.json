@@ -2,50 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-22T12:51:39.831Z"
+    "generatedAt": "2026-12-23T12:43:09.416Z"
   },
-  "categories": [
-    {
-      "id": "cpu",
-      "label": "Processor",
-      "explanation": "The processor runs programs. A faster one helps games, creative apps, and having lots of things open."
-    },
-    {
-      "id": "motherboard",
-      "label": "Motherboard",
-      "explanation": "The motherboard is the board everything plugs into. It has to match the processor's socket."
-    },
-    {
-      "id": "gpu",
-      "label": "Graphics card",
-      "explanation": "The graphics card draws games and video. It is the main part that decides how smooth games look."
-    },
-    {
-      "id": "ram",
-      "label": "Memory",
-      "explanation": "Memory is short-term space for what you're doing right now. More of it helps many tabs, editing, and big games."
-    },
-    {
-      "id": "storage",
-      "label": "Storage",
-      "explanation": "Storage is where the PC keeps Windows, games, and files. Bigger means more room."
-    },
-    {
-      "id": "cooling",
-      "label": "Cooling",
-      "explanation": "Cooling keeps the processor from overheating. Some processors come with a cooler, and others need one."
-    },
-    {
-      "id": "psu",
-      "label": "Power supply",
-      "explanation": "The power supply feeds electricity to every part. It needs spare room above what the parts typically draw."
-    },
-    {
-      "id": "case",
-      "label": "Case",
-      "explanation": "The case is the box. It has to be big enough for the motherboard and the graphics card."
-    }
-  ],
   "parts": [
     {
       "id": "cpu-r5-7600",
@@ -158,7 +116,7 @@
       "price": {
         "current": 335.62,
         "previous": 359,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -310,7 +268,7 @@
       "price": {
         "current": 244.99,
         "previous": 244.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -396,9 +354,9 @@
         "everyday"
       ],
       "price": {
-        "current": 159.99,
+        "current": 149.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -419,6 +377,10 @@
           {
             "date": "2026-12-21",
             "price": 159.99
+          },
+          {
+            "date": "2026-12-23",
+            "price": 149.99
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0BHCCNSRH",
@@ -445,7 +407,7 @@
       "price": {
         "current": 209.99,
         "previous": 221.54,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -542,7 +504,7 @@
       "price": {
         "current": 169.99,
         "previous": 169.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -738,7 +700,7 @@
       "price": {
         "current": 1599,
         "previous": 1599,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -1014,7 +976,7 @@
       "price": {
         "current": 379.99,
         "previous": 379.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -1362,7 +1324,7 @@
       "price": {
         "current": 123.99,
         "previous": 123.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -1410,7 +1372,7 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -1457,7 +1419,7 @@
       "price": {
         "current": 159.99,
         "previous": 169.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -1492,7 +1454,7 @@
       "price": {
         "current": 74.99,
         "previous": 99.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -1601,7 +1563,7 @@
       "price": {
         "current": 115.99,
         "previous": 154.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -1691,7 +1653,7 @@
       "price": {
         "current": 399,
         "previous": 417,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -1728,7 +1690,7 @@
       "price": {
         "current": 579,
         "previous": 583.55,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -1765,7 +1727,7 @@
       "price": {
         "current": 150.31,
         "previous": 157.29,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -1807,7 +1769,7 @@
       "price": {
         "current": 309.99,
         "previous": 299,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -2346,7 +2308,7 @@
       "price": {
         "current": 599.77,
         "previous": 599.77,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -2654,7 +2616,7 @@
       "price": {
         "current": 72.99,
         "previous": 72.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -2734,7 +2696,7 @@
       "price": {
         "current": 99.99,
         "previous": 124.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -2766,7 +2728,7 @@
       "price": {
         "current": 105.25,
         "previous": 105.25,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -2903,7 +2865,7 @@
       "price": {
         "current": 169.99,
         "previous": 169.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -2938,7 +2900,7 @@
       "price": {
         "current": 209.99,
         "previous": 209.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -3226,7 +3188,7 @@
       "price": {
         "current": 225,
         "previous": 225,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -3299,7 +3261,7 @@
       "price": {
         "current": 228,
         "previous": 228,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -3490,7 +3452,7 @@
       "price": {
         "current": 195.49,
         "previous": 195.49,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -3642,7 +3604,7 @@
       "price": {
         "current": 889,
         "previous": 889,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -3782,7 +3744,7 @@
       "price": {
         "current": 819.99,
         "previous": 819.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -3892,7 +3854,7 @@
       "price": {
         "current": 1079.99,
         "previous": 1079.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -4019,7 +3981,7 @@
       "price": {
         "current": 187,
         "previous": 187,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -4051,7 +4013,7 @@
       "price": {
         "current": 272.5,
         "previous": 279,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -4085,9 +4047,9 @@
         "workstation"
       ],
       "price": {
-        "current": 216.69,
-        "previous": 249.99,
-        "lastUpdated": "2026-12-22",
+        "current": 249.99,
+        "previous": 216.69,
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -4100,6 +4062,10 @@
           {
             "date": "2026-12-22",
             "price": 216.69
+          },
+          {
+            "date": "2026-12-23",
+            "price": 249.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1606519-REG/samsung_mz_77e500b_am_500gb_870_evo_sata.html",
@@ -4159,7 +4125,7 @@
       "price": {
         "current": 124.99,
         "previous": 124.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -4187,7 +4153,7 @@
       "price": {
         "current": 169,
         "previous": 169,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -4215,7 +4181,7 @@
       "price": {
         "current": 389,
         "previous": 389,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -4243,7 +4209,7 @@
       "price": {
         "current": 137.99,
         "previous": 137.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -4383,7 +4349,7 @@
       "price": {
         "current": 699.99,
         "previous": 699.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -4467,7 +4433,7 @@
       "price": {
         "current": 999,
         "previous": 999,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -4579,7 +4545,7 @@
       "price": {
         "current": 374.99,
         "previous": 374.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -4633,7 +4599,7 @@
       "price": {
         "current": 104.99,
         "previous": 104.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -4803,7 +4769,7 @@
       "price": {
         "current": 159.99,
         "previous": 159.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -4843,7 +4809,7 @@
       "price": {
         "current": 199,
         "previous": 199,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -4876,7 +4842,7 @@
       "price": {
         "current": 104.99,
         "previous": 104.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -5028,7 +4994,7 @@
       "price": {
         "current": 69.99,
         "previous": 69.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -5066,7 +5032,7 @@
       "price": {
         "current": 59.99,
         "previous": 59.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -5273,7 +5239,7 @@
       "price": {
         "current": 29.99,
         "previous": 29.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -5313,7 +5279,7 @@
       "price": {
         "current": 95.99,
         "previous": 95.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -5393,7 +5359,7 @@
       "price": {
         "current": 99.99,
         "previous": 99.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -5715,7 +5681,7 @@
       "price": {
         "current": 450.02,
         "previous": 454,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -5752,7 +5718,7 @@
       "price": {
         "current": 499.99,
         "previous": 499.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -5786,7 +5752,7 @@
       "price": {
         "current": 499,
         "previous": 499,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -5823,7 +5789,7 @@
       "price": {
         "current": 165.99,
         "previous": 165.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -5855,7 +5821,7 @@
       "price": {
         "current": 163.31,
         "previous": 163.31,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-11",
@@ -6004,7 +5970,7 @@
       "price": {
         "current": 169.99,
         "previous": 169.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-13",
@@ -6044,7 +6010,7 @@
       "price": {
         "current": 194.99,
         "previous": 194.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-13",
@@ -6084,7 +6050,7 @@
       "price": {
         "current": 269.99,
         "previous": 269.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-13",
@@ -6124,7 +6090,7 @@
       "price": {
         "current": 184.99,
         "previous": 184.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-13",
@@ -6162,7 +6128,7 @@
       "price": {
         "current": 54.99,
         "previous": 54.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-13",
@@ -7019,7 +6985,7 @@
       "price": {
         "current": 2846.99,
         "previous": 2846.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -7096,7 +7062,7 @@
       "price": {
         "current": 1010.93,
         "previous": 1010.93,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -7296,7 +7262,7 @@
       "price": {
         "current": 559.99,
         "previous": 559.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -7475,7 +7441,7 @@
       "price": {
         "current": 499.99,
         "previous": 499.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",
@@ -7595,7 +7561,7 @@
       "price": {
         "current": 239.99,
         "previous": 239.99,
-        "lastUpdated": "2026-12-22",
+        "lastUpdated": "2026-12-23",
         "history": [
           {
             "date": "2026-12-21",

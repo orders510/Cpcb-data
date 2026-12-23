@@ -2,9 +2,85 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-22T12:51:39.831Z"
+    "generatedAt": "2026-12-23T12:43:09.416Z"
   },
   "items": [
+    {
+      "id": "2026-12-23-trendforce-nand-dram-2027",
+      "date": "2026-12-23",
+      "kind": "news",
+      "title": "Memory and SSD supply could finally improve in 2027",
+      "summary": "Analyst firm TrendForce expects a mild flash-storage oversupply and better RAM availability next year.",
+      "body": "Tom's Hardware reports that analyst firm TrendForce sees the ongoing memory and storage chip squeeze easing in 2027. Stricter U.S. rules on remote AI chip access from China are expected to slow spending by cloud providers, while chipmakers keep expanding capacity. TrendForce estimates SSD flash contract prices could dip in the first half of 2027, with consumer memory prices potentially easing later in the year. Still, AI demand can shift quickly, so lower prices aren't guaranteed overnight.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+      "image": "https://cdn.mos.cms.futurecdn.net/ofDR97Gr4RXxuMVVBxNAYi-1920-80.jpg",
+      "imageAlt": "Computer memory and storage chips"
+    },
+    {
+      "id": "2026-12-23-stuttometer-pc-stutter-tool",
+      "date": "2026-12-23",
+      "kind": "news",
+      "title": "Free tool helps track down why PC games stutter",
+      "summary": "Stuttometer watches what Windows is doing during a frame hitch so you can spot the culprit.",
+      "body": "Even when a game shows high average frame rates, brief stutters can ruin how smooth it feels. TechPowerUp highlights Stuttometer, a free open-source Windows utility that keeps a rolling record of system activity in memory. Whenever a stutter hits, it saves a short window around it and ranks likely causes such as misbehaving drivers, running out of video memory, slow storage, background apps, or shader compilation. It uses very little memory and CPU, though it requires administrator rights—so TechPowerUp recommends caution when running it alongside online games with strict anti-cheat.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356063/open-source-tool-stuttometer-finds-the-cause-behind-pc-game-stutters",
+      "image": "https://www.techpowerup.com/img/iFEZ9Q0BtwiTRgpW.jpg",
+      "imageAlt": "PC gaming stutter diagnostic tool Stuttometer"
+    },
+    {
+      "id": "2026-12-23-gpu-component-theft-ring",
+      "date": "2026-12-23",
+      "kind": "news",
+      "title": "Fifteen indicted in $8.2 million PC parts theft ring",
+      "summary": "Federal prosecutors say a six-year crew targeted warehouses and trucks for GPUs and computer gear.",
+      "body": "According to Tom's Hardware, the U.S. Department of Justice has indicted 15 suspects accused of stealing $8.2 million in computer components—including graphics cards—over roughly six years. Prosecutors allege the group targeted warehouses and freight trucks in California and Arizona, including a single December 2024 warehouse heist worth $7 million, and unsuccessfully attempted to steal $5.2 million in goods from Chicago warehouses. The charges include conspiracy, interstate and foreign cargo theft, and conspiracy to commit Hobbs Act robbery.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
+      "image": "https://cdn.mos.cms.futurecdn.net/v5x6nQVMgNVrxdV9ubtnPS-1920-80.jpg",
+      "imageAlt": "Illustration representing federal charges in a PC hardware theft case"
+    },
+    {
+      "id": "2026-12-23-deal-corsair-rm850e",
+      "date": "2026-12-23",
+      "kind": "deal",
+      "title": "Corsair RM850e 850W power supply is $99.99 at B&H",
+      "summary": "Save $55 off the $154.99 price on a fully modular ATX 3.1 power supply with free delivery.",
+      "body": "B&H Photo currently has the Corsair RM850e 850W power supply (model CP-9020293-NA, white) in stock for $99.99—$55.00 off its $154.99 regular price with Holiday Savings and free delivery. It is fully modular so you only plug in the cables you need, and it supports ATX 3.1 and PCIe 5.1 with a native 12V-2x6 cable for modern graphics cards. Prices change often, so double-check the page before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "B&H Photo",
+      "sourceUrl": "https://www.bhphotovideo.com/c/product/1887435-REG/corsair_cp_9020293_na_rme_series_rm850e_850w.html",
+      "image": "https://assets.corsair.com/image/upload/c_scale,q_auto,w_1200/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_01.png",
+      "imageAlt": "Corsair RM850e 850W white modular power supply"
+    },
+    {
+      "id": "2026-12-23-deal-nzxt-h7-flow",
+      "date": "2026-12-23",
+      "kind": "deal",
+      "title": "NZXT H7 Flow (2024) case is $69.99 at B&H",
+      "summary": "This roomy white mid-tower ATX case is $60 off its $129.99 price, with free delivery.",
+      "body": "B&H Photo currently lists the white 2024 edition of the NZXT H7 Flow mid-tower case (model CM-H72FW-01) in stock for $69.99, saving $60.00 off its $129.99 price with Holiday Savings and free delivery. It fits ATX, micro-ATX, mini-ITX, and E-ATX motherboards with clear tempered glass and plenty of airflow room for a quiet gaming or work build. Prices change quickly, so verify before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "B&H Photo",
+      "sourceUrl": "https://www.bhphotovideo.com/c/product/1832873-REG/nzxt_cm_h72fw_01_h7_flow_mid_tower_case.html",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/case-nzxt-h7flow-2024.webp",
+      "imageAlt": "NZXT H7 Flow 2024 white mid-tower ATX PC case"
+    },
+    {
+      "id": "2026-12-23-tip-check-seller",
+      "date": "2026-12-23",
+      "kind": "tip",
+      "title": "Check who actually sells the part before buying",
+      "summary": "A lower price on a big shopping site is sometimes from a third-party seller or a returned unit.",
+      "body": "When comparing PC part prices online, take a second to check the \"Ships from\" and \"Sold by\" lines near the buy button. Buying directly from a major retailer or the brand's official store usually means a factory-new part, easier returns, and a full manufacturer warranty. Also watch out for \"Renewed\" or \"Resale\" labels—those are returned or used items, which can make sense for some buyers, just not when you expect brand-new hardware."
+    },
+    {
+      "id": "2026-12-23-shop-upgrade-or-rebuild",
+      "date": "2026-12-23",
+      "kind": "shop",
+      "title": "Not sure whether to upgrade or start fresh?",
+      "summary": "Tell us what you have now and what you want to do, and we will give you an honest answer.",
+      "body": "Sometimes a faster graphics card or extra storage gives an older computer years of extra life; other times a full rebuild makes better sense for the money. Custom PC Building works from your budget with no markup on parts, walks through the full list with you directly, and includes component testing and an unactivated copy of Windows 11 with every build (Windows activation keys are $30). Call (913) 730-5532 or email orders@custompcbuilding.com to set up an appointment. We do not sell individual parts."
+    },
     {
       "id": "2026-12-22-amd-driver-video-bug",
       "date": "2026-12-22",
@@ -148,84 +224,6 @@
       "title": "Restart your PC now and then, not just shut it down",
       "summary": "On Windows, shutting down does not always fully restart the system.",
       "body": "Windows has a feature called Fast Startup that saves part of the system when you shut down, so the next start is quicker. That means a shutdown and power-on is not always a full fresh start. If your PC is acting oddly, running slowly, or an update is waiting to finish, choose Restart instead of Shut down. Restart fully reloads Windows and often clears up small problems. It is also a good habit once a week or so."
-    },
-    {
-      "id": "2026-12-21-shop-questions",
-      "date": "2026-12-21",
-      "kind": "shop",
-      "title": "Not sure which parts fit your budget? Just ask",
-      "summary": "We talk through every parts list with you before anything is ordered.",
-      "body": "If a news item or price here raises a question, we are happy to help. Tell us what you want the PC to do and roughly what you want to spend, and we will put together a parts list and go over it with you directly. We are available by appointment, and you can reach us at (913) 730-5532 or orders@custompcbuilding.com."
-    },
-    {
-      "id": "2026-12-17-server-ram-prices-drop",
-      "date": "2026-12-17",
-      "kind": "news",
-      "title": "A small sign that memory prices could ease",
-      "summary": "Prices for one kind of server memory have dropped about 38% on the open market.",
-      "body": "Tom's Hardware reports that spot prices for finished 32GB DDR5 server memory sticks have fallen roughly 38%. Analysts at TrendForce think the big data center buyers are using up the memory they already stockpiled instead of ordering more. The bulk of memory is sold on long-term contracts, and those prices are still high, and the same report says spot prices for regular 16GB desktop sticks barely moved. So this is not a price cut you will see in stores this week. If the trend holds, desktop memory could get cheaper down the road. We will keep an eye on it for your parts list.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
-      "image": "https://cdn.mos.cms.futurecdn.net/f86Sa3Pvav4Mwqi8kRfG5n-1200-80.jpg",
-      "imageAlt": "DDR5 memory modules"
-    },
-    {
-      "id": "2026-12-17-amd-radeon-january-increase",
-      "date": "2026-12-17",
-      "kind": "news",
-      "title": "Radeon graphics card prices may rise again in January",
-      "summary": "A new report says AMD has told its card makers to expect another price increase.",
-      "body": "TechPowerUp, citing the Board Channels report, says AMD plans another round of Radeon price increases, likely starting in January. The main reason is memory: the graphics memory AMD bundles with its chips is reportedly going from about $50 to $60. It is not yet clear how much each card will go up. This lines up with the hint from Sapphire we shared earlier this week. If a Radeon card is already in your plans, waiting probably will not save you money.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/355883/amd-reportedly-plans-another-radeon-gpu-price-increase-for-early-2027",
-      "image": "https://www.techpowerup.com/img/ndx7yYXax5V9YRmX.jpg",
-      "imageAlt": "AMD Radeon graphics card"
-    },
-    {
-      "id": "2026-12-17-tsmc-texas-fab",
-      "date": "2026-12-17",
-      "kind": "news",
-      "title": "The company that makes AMD and Nvidia chips is building in Texas",
-      "summary": "TSMC announced a $22.6 billion chip factory in Brazos County, Texas.",
-      "body": "TSMC, which manufactures the processors and graphics chips for companies like AMD, Apple, and Nvidia, announced a $22.6 billion plant in Texas, according to Tom's Hardware. It will be TSMC's third production site in the U.S., after Washington and Arizona, and is expected to employ about 2,000 people. TSMC has not said when it will be finished, and new chip plants take years to build, so this will not change prices any time soon. It is still good news for a steadier U.S. chip supply in the years ahead.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
-      "image": "https://cdn.mos.cms.futurecdn.net/4eZrCtk8yyPbygdoere4cc-1200-80.jpg",
-      "imageAlt": "TSMC chip manufacturing facility"
-    },
-    {
-      "id": "2026-12-17-deal-990-evo-plus-2tb",
-      "date": "2026-12-17",
-      "kind": "deal",
-      "title": "Samsung 990 EVO Plus 2TB is $379.99 at B&H",
-      "summary": "Down from $549.00, and it ships.",
-      "body": "B&H Photo lists the 2TB Samsung 990 EVO Plus at $379.99 today, down from $549.00, and says it is in stock with free delivery. B&H also notes the price is for a limited supply. It is a fast drive with plenty of room for Windows, apps, and a good-sized game library. Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "B&H Photo",
-      "sourceUrl": "https://www.bhphotovideo.com/c/product/1855150-REG/samsung_mz_v9s2t0b_am_2tb_990_evo_plus.html"
-    },
-    {
-      "id": "2026-12-17-deal-ryzen-9-9900x",
-      "date": "2026-12-17",
-      "kind": "deal",
-      "title": "Ryzen 9 9900X is $309.99 at Micro Center",
-      "summary": "A 12-core processor marked down $190 from $499.99, for in-store pickup.",
-      "body": "Micro Center's page shows the AMD Ryzen 9 9900X at $309.99, down from $499.99. With 12 cores, it is a good fit for people who edit video, stream, or do other heavy work alongside gaming. It does not come with a cooler, so plan for one. The page lists it as in-store pickup only, and the sale price is for one per customer (two or more are $499.99 each). Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/682198/amd-ryzen-9-9900x-granite-ridge-am5-440ghz-12-core-boxed-processor-heatsink-not-included",
-      "image": "https://productimages.microcenter.com/0682198_721209.jpg",
-      "imageAlt": "AMD Ryzen 9 9900X processor box"
-    },
-    {
-      "id": "2026-12-17-deal-x870-aorus-elite",
-      "date": "2026-12-17",
-      "kind": "deal",
-      "title": "Gigabyte X870 AORUS ELITE WIFI7 is $248.99 at Micro Center",
-      "summary": "$71 off its $319.99 price, for in-store pickup.",
-      "body": "Micro Center lists the Gigabyte X870 AORUS ELITE WIFI7 motherboard at $248.99 today. It works with current AMD Ryzen processors, has Wi-Fi 7 built in, and has four slots for fast storage drives, which leaves lots of room to grow. The page says in-store pickup only. Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/685520/gigabyte-x870-aorus-elite-wifi7-amd-am5-atx-motherboard",
-      "image": "https://productimages.microcenter.com/0685520_755421.jpg",
-      "imageAlt": "Gigabyte X870 AORUS ELITE WIFI7 motherboard"
     }
   ]
 }

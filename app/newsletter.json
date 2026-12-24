@@ -2,9 +2,85 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-23T12:43:09.416Z"
+    "generatedAt": "2026-12-24T12:50:29.334Z"
   },
   "items": [
+    {
+      "id": "2026-12-24-nvidia-app-ssd-writes",
+      "date": "2026-12-24",
+      "kind": "news",
+      "title": "Bug in the Nvidia App may trigger extra SSD writes",
+      "summary": "A user report shows Nvidia's overlay repeatedly rewriting a small gallery index file after screenshots.",
+      "body": "Tom's Hardware reports that a GeForce forum user traced unusually high disk activity to the Nvidia App's capture gallery. After taking a screenshot, the overlay can get a mismatched checksum and rebuild its roughly 5.3 MB index file (UGCTracker.json) about 30,000 times on startup. Over seven weeks, Windows logged nearly 7 TB of app-level writes, though only an estimated 1.3 TB reached the SSD\u2014about 0.2% of a typical 1 TB drive's 600 TBW endurance rating, making it wasteful rather than an immediate drive killer. Users with huge screenshot libraries notice it most; recording a one-second video before shutting down reportedly avoids the rebuild.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "image": "https://cdn.mos.cms.futurecdn.net/wK5ZZwfQH5PtqWbXXVDRVG-1200-80.jpg",
+      "imageAlt": "Nvidia logo and graphics software graphic"
+    },
+    {
+      "id": "2026-12-24-intel-nova-lake-geekbench",
+      "date": "2026-12-24",
+      "kind": "news",
+      "title": "Early test results hint at Intel's next desktop CPUs",
+      "summary": "A leaked Geekbench 6 run puts an upcoming Nova Lake-S chip ahead in single-core speed, with big caveats.",
+      "body": "TechPowerUp reports that an early sample of Intel's upcoming Core Ultra 9 4950K (Nova Lake-S) scored 3,695 single-core and 23,804 multi-core in Geekbench 6. Compared with Club386's review of the current Core Ultra 7 270K Plus (3,311 and 23,318), that's roughly a 12% single-core lead and a modest 2% multi-core bump\u2014and with Intel's Binary Optimization Tool turned on, the 270K Plus actually edged ahead in multi-core. Remember that leaked pre-release benchmarks are only a rough preview, not a verdict on real gaming or everyday performance.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356095/early-geekbench-6-runs-put-intel-nova-lake-s-up-against-arrow-lake-s-and-amd-zen-6",
+      "image": "https://www.techpowerup.com/img/SxufXoEBivAmRCrL.jpg",
+      "imageAlt": "Early benchmark chart comparing upcoming desktop processors"
+    },
+    {
+      "id": "2026-12-24-biwin-m350a-ces-2027",
+      "date": "2026-12-24",
+      "kind": "news",
+      "title": "Biwin previews new SSDs and DDR5 memory for CES 2027",
+      "summary": "The lineup includes the M350A PCIe Gen 4 SSD, a low-power Gen 5 drive, and a DDR5-6000 memory kit.",
+      "body": "Ahead of CES 2027 in January, Biwin announced its M350A PCIe Gen 4 NVMe SSD, rated for up to 7,400 MB/s read and 6,600 MB/s write in 1 TB and 2 TB capacities (pricing hasn't been shared yet). TechPowerUp notes the company will also show its ROG-certified DW100 32 GB (2 \u00d7 16 GB) DDR5-6000 CL30 memory kit\u2014which can run at CL28 using a BIOS mode\u2014and its single-sided M560 PCIe Gen 5 SSD, rated up to 11,000 MB/s read with under 5.2 W average claimed power draw for laptops.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356084/biwin-reveals-m350a-pcie-gen-4-ssd-ahead-of-ces-2027",
+      "image": "https://www.techpowerup.com/img/HdELhPqEf1Fqslqx.jpg",
+      "imageAlt": "Biwin M350A PCIe Gen 4 NVMe solid-state drive"
+    },
+    {
+      "id": "2026-12-24-deal-ryzen-7-9850x3d",
+      "date": "2026-12-24",
+      "kind": "deal",
+      "title": "AMD Ryzen 7 9850X3D processor is $399.99 at B&H",
+      "summary": "Save $30 off the $429.99 price on an 8-core AM5 gaming CPU with free delivery.",
+      "body": "B&H Photo has the AMD Ryzen 7 9850X3D (8 cores, 16 threads, up to 5.6 GHz boost, 96 MB L3 cache, AM5 socket) in stock for $399.99\u2014$30.00 off its $429.99 regular price with Holiday Savings and free delivery. It's a strong fit for high-frame-rate gaming PCs on modern AM5 motherboards. Prices and stock change often, so double-check the page before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "B&H Photo",
+      "sourceUrl": "https://www.bhphotovideo.com/c/product/1944461-REG/amd_100_100001973wof_ryzen_7_9850x3d_4_7.html",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/cpu-r7-9850x3d.webp",
+      "imageAlt": "AMD Ryzen 7 9850X3D desktop processor"
+    },
+    {
+      "id": "2026-12-24-deal-corsair-rm850x",
+      "date": "2026-12-24",
+      "kind": "deal",
+      "title": "Corsair RM850x 850W power supply is $134.99 at Micro Center",
+      "summary": "Save $35 off $169.99 on a quiet, fully modular ATX 3.1 PSU that ships online.",
+      "body": "Micro Center has the Corsair RM850x 850W power supply in stock for shipping at $134.99\u2014$35.00 off its $169.99 original price (usually ships in 5\u20137 business days). It features Cybenetics Gold efficiency, ATX 3.1 compatibility, and flexible embossed modular cables so you only plug in what your build needs. Prices change often, so double-check the page before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/686841/corsair-rm850x-850-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/psu-corsair-rm850x.webp",
+      "imageAlt": "Corsair RM850x 850W fully modular power supply"
+    },
+    {
+      "id": "2026-12-24-tip-ssd-heatsink-film",
+      "date": "2026-12-24",
+      "kind": "tip",
+      "title": "Peel the film off your M.2 SSD heatsink pad",
+      "summary": "A quick check before tightening the screw keeps your drive cooler and running at full speed.",
+      "body": "Most modern motherboards include a metal cover over the main M.2 SSD slot with a soft thermal pad underneath. That pad almost always comes with a thin clear protective plastic film protecting it. Peeling that film off before screwing the heatsink down over your SSD helps heat move into the metal properly during big game installs and file transfers."
+    },
+    {
+      "id": "2026-12-24-shop-holiday-greeting",
+      "date": "2026-12-24",
+      "kind": "shop",
+      "title": "Happy holidays from Custom PC Building",
+      "summary": "Part prices keep updating all week whenever you're ready to plan a build.",
+      "body": "Whether you're unwrapping a gift card today or starting a list for the new year, we're here to help keep it simple. We work from your budget, walk through the parts list directly with you, and don't add a markup on parts. Every custom build includes full testing and an unactivated copy of Windows 11 ($300 build fee, or $185 if you supply your own parts; activation keys are $30). Happy holidays!"
+    },
     {
       "id": "2026-12-23-trendforce-nand-dram-2027",
       "date": "2026-12-23",
@@ -23,7 +99,7 @@
       "kind": "news",
       "title": "Free tool helps track down why PC games stutter",
       "summary": "Stuttometer watches what Windows is doing during a frame hitch so you can spot the culprit.",
-      "body": "Even when a game shows high average frame rates, brief stutters can ruin how smooth it feels. TechPowerUp highlights Stuttometer, a free open-source Windows utility that keeps a rolling record of system activity in memory. Whenever a stutter hits, it saves a short window around it and ranks likely causes such as misbehaving drivers, running out of video memory, slow storage, background apps, or shader compilation. It uses very little memory and CPU, though it requires administrator rights—so TechPowerUp recommends caution when running it alongside online games with strict anti-cheat.",
+      "body": "Even when a game shows high average frame rates, brief stutters can ruin how smooth it feels. TechPowerUp highlights Stuttometer, a free open-source Windows utility that keeps a rolling record of system activity in memory. Whenever a stutter hits, it saves a short window around it and ranks likely causes such as misbehaving drivers, running out of video memory, slow storage, background apps, or shader compilation. It uses very little memory and CPU, though it requires administrator rights\u2014so TechPowerUp recommends caution when running it alongside online games with strict anti-cheat.",
       "sourceName": "TechPowerUp",
       "sourceUrl": "https://www.techpowerup.com/356063/open-source-tool-stuttometer-finds-the-cause-behind-pc-game-stutters",
       "image": "https://www.techpowerup.com/img/iFEZ9Q0BtwiTRgpW.jpg",
@@ -35,7 +111,7 @@
       "kind": "news",
       "title": "Fifteen indicted in $8.2 million PC parts theft ring",
       "summary": "Federal prosecutors say a six-year crew targeted warehouses and trucks for GPUs and computer gear.",
-      "body": "According to Tom's Hardware, the U.S. Department of Justice has indicted 15 suspects accused of stealing $8.2 million in computer components—including graphics cards—over roughly six years. Prosecutors allege the group targeted warehouses and freight trucks in California and Arizona, including a single December 2024 warehouse heist worth $7 million, and unsuccessfully attempted to steal $5.2 million in goods from Chicago warehouses. The charges include conspiracy, interstate and foreign cargo theft, and conspiracy to commit Hobbs Act robbery.",
+      "body": "According to Tom's Hardware, the U.S. Department of Justice has indicted 15 suspects accused of stealing $8.2 million in computer components\u2014including graphics cards\u2014over roughly six years. Prosecutors allege the group targeted warehouses and freight trucks in California and Arizona, including a single December 2024 warehouse heist worth $7 million, and unsuccessfully attempted to steal $5.2 million in goods from Chicago warehouses. The charges include conspiracy, interstate and foreign cargo theft, and conspiracy to commit Hobbs Act robbery.",
       "sourceName": "Tom's Hardware",
       "sourceUrl": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
       "image": "https://cdn.mos.cms.futurecdn.net/v5x6nQVMgNVrxdV9ubtnPS-1920-80.jpg",
@@ -47,7 +123,7 @@
       "kind": "deal",
       "title": "Corsair RM850e 850W power supply is $99.99 at B&H",
       "summary": "Save $55 off the $154.99 price on a fully modular ATX 3.1 power supply with free delivery.",
-      "body": "B&H Photo currently has the Corsair RM850e 850W power supply (model CP-9020293-NA, white) in stock for $99.99—$55.00 off its $154.99 regular price with Holiday Savings and free delivery. It is fully modular so you only plug in the cables you need, and it supports ATX 3.1 and PCIe 5.1 with a native 12V-2x6 cable for modern graphics cards. Prices change often, so double-check the page before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
+      "body": "B&H Photo currently has the Corsair RM850e 850W power supply (model CP-9020293-NA, white) in stock for $99.99\u2014$55.00 off its $154.99 regular price with Holiday Savings and free delivery. It is fully modular so you only plug in the cables you need, and it supports ATX 3.1 and PCIe 5.1 with a native 12V-2x6 cable for modern graphics cards. Prices change often, so double-check the page before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
       "sourceName": "B&H Photo",
       "sourceUrl": "https://www.bhphotovideo.com/c/product/1887435-REG/corsair_cp_9020293_na_rme_series_rm850e_850w.html",
       "image": "https://assets.corsair.com/image/upload/c_scale,q_auto,w_1200/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_01.png",
@@ -71,7 +147,7 @@
       "kind": "tip",
       "title": "Check who actually sells the part before buying",
       "summary": "A lower price on a big shopping site is sometimes from a third-party seller or a returned unit.",
-      "body": "When comparing PC part prices online, take a second to check the \"Ships from\" and \"Sold by\" lines near the buy button. Buying directly from a major retailer or the brand's official store usually means a factory-new part, easier returns, and a full manufacturer warranty. Also watch out for \"Renewed\" or \"Resale\" labels—those are returned or used items, which can make sense for some buyers, just not when you expect brand-new hardware."
+      "body": "When comparing PC part prices online, take a second to check the \"Ships from\" and \"Sold by\" lines near the buy button. Buying directly from a major retailer or the brand's official store usually means a factory-new part, easier returns, and a full manufacturer warranty. Also watch out for \"Renewed\" or \"Resale\" labels\u2014those are returned or used items, which can make sense for some buyers, just not when you expect brand-new hardware."
     },
     {
       "id": "2026-12-23-shop-upgrade-or-rebuild",
@@ -99,7 +175,7 @@
       "kind": "news",
       "title": "AMD HDMI 2.1 support finally reaches Linux",
       "summary": "Linux 7.4 lets Radeon cards output 4K and 5K at 120 Hz over HDMI.",
-      "body": "TechPowerUp reports that Linux kernel 7.4 adds AMD's open-source HDMI 2.1 support to its Radeon graphics drivers. Until now, AMD cards on Linux were limited to HDMI 2.0 speeds, which held back high-refresh TVs and monitors connected by HDMI. With this update, Linux PCs using AMD graphics can run 4K or 5K at 120 Hz over HDMI—helpful news if you game on Linux or plug a PC into a modern TV.",
+      "body": "TechPowerUp reports that Linux kernel 7.4 adds AMD's open-source HDMI 2.1 support to its Radeon graphics drivers. Until now, AMD cards on Linux were limited to HDMI 2.0 speeds, which held back high-refresh TVs and monitors connected by HDMI. With this update, Linux PCs using AMD graphics can run 4K or 5K at 120 Hz over HDMI\u2014helpful news if you game on Linux or plug a PC into a modern TV.",
       "sourceName": "TechPowerUp",
       "sourceUrl": "https://www.techpowerup.com/356010/amds-open-source-hdmi-2-1-support-lands-in-linux-7-4",
       "image": "https://www.techpowerup.com/img/f5gMt9DyicsIWC4v.jpg",
@@ -111,7 +187,7 @@
       "kind": "news",
       "title": "Thermaltake brings back a classic early-2000s PC case",
       "summary": "The Xaser II Heritage keeps the retro X-shaped front with modern cooling and glass.",
-      "body": "For anyone who remembers LAN-party PCs from 2002, Thermaltake has listed the new Xaser II Heritage mid-tower case. According to TechPowerUp, it keeps the original's signature X-shaped front door—even hiding two classic 5.25-inch drive bays and the power button behind it—while adding a tempered glass side panel, front USB-C, room for graphics cards up to 400 mm long, and support for liquid coolers up to 360 mm.",
+      "body": "For anyone who remembers LAN-party PCs from 2002, Thermaltake has listed the new Xaser II Heritage mid-tower case. According to TechPowerUp, it keeps the original's signature X-shaped front door\u2014even hiding two classic 5.25-inch drive bays and the power button behind it\u2014while adding a tempered glass side panel, front USB-C, room for graphics cards up to 400 mm long, and support for liquid coolers up to 360 mm.",
       "sourceName": "TechPowerUp",
       "sourceUrl": "https://www.techpowerup.com/356019/thermaltake-launches-xaser-ii-heritage-mid-tower-chassis",
       "image": "https://www.techpowerup.com/img/DNgfRKb6BfRneZ47.jpg",
@@ -147,83 +223,7 @@
       "kind": "tip",
       "title": "Check whether your CPU comes with a cooler",
       "summary": "Many faster processors leave the cooler out of the box so you can pick your own.",
-      "body": "A common surprise for first-time builders is opening a brand-new processor box and not finding a fan inside. Budget chips like the Ryzen 5 7600 often include a basic cooler, while faster models like the Ryzen 5 7600X and Ryzen 7 7700X usually do not. Planning a separate cooler up front—whether a quiet air tower or a liquid cooler—keeps your budget accurate and saves a last-minute trip."
-    },
-    {
-      "id": "2026-12-22-shop-holiday-week",
-      "date": "2026-12-22",
-      "kind": "shop",
-      "title": "Planning a New Year PC build?",
-      "summary": "Share your budget and favorite games, and we will walk through a parts list with you.",
-      "body": "Holiday sales can be a great time to watch part prices, even if you plan to build after the rush. Custom PC Building does not sell individual parts or mark them up—we build around your budget, review the full parts list with you directly, and assemble and test the finished PC. Reach us anytime at orders@custompcbuilding.com or (913) 730-5532 (appointments available)."
-    },
-    {
-      "id": "2026-12-21-radeon-price-hike-delayed",
-      "date": "2026-12-21",
-      "kind": "news",
-      "title": "Radeon price increases reportedly pushed to January",
-      "summary": "AMD's card makers are said to be holding Radeon RX 9000 prices steady through December.",
-      "body": "TechPowerUp reports, citing the supply chain outlet ChannelGate, that the companies that build AMD Radeon graphics cards decided not to raise RX 9000 series prices in December and moved the increase to January instead. They are said to be focused on selling the cards they already have. The report expects the January increase to be even larger, but it does not say which models would be affected or by how much. If a Radeon card is on your list, December may be a calmer time to buy than January, though nothing is confirmed.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/355994/amd-board-partners-reportedly-delay-radeon-rx-9000-price-increase-to-january",
-      "image": "https://www.techpowerup.com/img/do9uEWUKELI2dj6j.jpg",
-      "imageAlt": "AMD Radeon graphics card"
-    },
-    {
-      "id": "2026-12-21-psu-built-in-battery",
-      "date": "2026-12-21",
-      "kind": "news",
-      "title": "Power supplies with a built-in backup battery",
-      "summary": "FSP announced PC power supplies that can keep a computer running for a few minutes after the power goes out.",
-      "body": "Tom's Hardware reports that FSP has released two PC power supplies, the EnerXCube 450-M and 550-M, with a small built-in battery. FSP says the battery could keep a PC drawing 550 watts running for about 10 more minutes, or longer if the PC is doing lighter work, which is enough time to save your work and shut down safely. It also has a 65-watt USB-C port meant to keep a monitor on during an outage. FSP has not announced a release date or price yet. For now, a separate battery backup unit is still the usual way to protect a PC from outages.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
-      "image": "https://cdn.mos.cms.futurecdn.net/zzDLSp2c7yBWL9FuKocWEA-1920-80.jpg",
-      "imageAlt": "FSP EnerXCube power supply with built-in battery backup"
-    },
-    {
-      "id": "2026-12-21-new-pcs-used-ram",
-      "date": "2026-12-21",
-      "kind": "news",
-      "title": "A PC builder in Japan is putting used memory in new gaming PCs",
-      "summary": "High memory prices have led one Japanese PC maker to offer new computers with refurbished RAM.",
-      "body": "Tom's Hardware reports that Unitcom, a Japanese PC builder, introduced a line of gaming PCs that ship with a single refurbished 16GB DDR4 memory stick alongside an AMD Ryzen 7 5700X processor. Unitcom says the used memory is checked before it goes into a PC. Used memory is usually reliable, but it is a sign of how expensive memory has become. Tom's Hardware also notes some hopeful signs, such as analysts who expect RAM prices to stabilize by 2027. When we plan a build with you, we go over the memory choice and price together.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
-      "image": "https://cdn.mos.cms.futurecdn.net/gFRiUEY6TqpGUqf35kYEM3-1920-80.png",
-      "imageAlt": "Computer memory modules"
-    },
-    {
-      "id": "2026-12-21-deal-fractal-north",
-      "date": "2026-12-21",
-      "kind": "deal",
-      "title": "Fractal Design North case is $115.99 at B&H",
-      "summary": "The wood-front case is $39 off its $154.99 price, and B&H shows it in stock.",
-      "body": "B&H Photo lists the Fractal Design North mid-tower, in charcoal black with a dark tinted glass side, at $115.99 today, marked down from $154.99 as a limited-time offer. Its front panel uses real wood slats, which gives a PC a warmer look than most cases, and it is built for good airflow. B&H lists it as in stock. Prices change often, so check the page before you order. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "B&H Photo",
-      "sourceUrl": "https://www.bhphotovideo.com/c/product/1752177-REG/fractal_design_fd_c_nor1c_02_north_mid_tower_atx_case.html",
-      "image": "https://www.bhphotovideo.com/images/fb/fractal_design_fd_c_nor1c_02_north_mid_tower_atx_case_1752177.jpg",
-      "imageAlt": "Fractal Design North mid-tower case with wood-slat front"
-    },
-    {
-      "id": "2026-12-21-deal-core-ultra-9-285k",
-      "date": "2026-12-21",
-      "kind": "deal",
-      "title": "Intel Core Ultra 9 285K is $379.99 at Micro Center",
-      "summary": "Intel's 24-core desktop processor is marked down from $649.99, for in-store pickup.",
-      "body": "Micro Center's page shows the Intel Core Ultra 9 285K at $379.99, down from $649.99. With 24 cores, it is aimed at people who do heavy work like video editing, 3D work, or streaming, as well as gaming. It uses Intel's LGA 1851 motherboards and does not include a cooler, so plan for one. The page says in-store pickup only, and the sale price applies to one processor (two or more are $649.99 each). Prices change often, so check the page before you go. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/685300/intel-core-ultra-9-285k-arrow-lake-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
-      "image": "https://productimages.microcenter.com/0685300_761098.jpg",
-      "imageAlt": "Intel Core Ultra 9 processor retail box"
-    },
-    {
-      "id": "2026-12-21-tip-restart-updates",
-      "date": "2026-12-21",
-      "kind": "tip",
-      "title": "Restart your PC now and then, not just shut it down",
-      "summary": "On Windows, shutting down does not always fully restart the system.",
-      "body": "Windows has a feature called Fast Startup that saves part of the system when you shut down, so the next start is quicker. That means a shutdown and power-on is not always a full fresh start. If your PC is acting oddly, running slowly, or an update is waiting to finish, choose Restart instead of Shut down. Restart fully reloads Windows and often clears up small problems. It is also a good habit once a week or so."
+      "body": "A common surprise for first-time builders is opening a brand-new processor box and not finding a fan inside. Budget chips like the Ryzen 5 7600 often include a basic cooler, while faster models like the Ryzen 5 7600X and Ryzen 7 7700X usually do not. Planning a separate cooler up front\u2014whether a quiet air tower or a liquid cooler\u2014keeps your budget accurate and saves a last-minute trip."
     }
   ]
 }

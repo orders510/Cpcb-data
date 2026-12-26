@@ -2,9 +2,85 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-25T12:40:55.356Z"
+    "generatedAt": "2026-12-26T12:40:11.978Z"
   },
   "items": [
+    {
+      "id": "2026-12-26-thermalright-lcd-sag-bracket",
+      "date": "2026-12-26",
+      "kind": "news",
+      "title": "Thermalright puts a 4.58-inch screen on a GPU anti-sag bracket",
+      "summary": "A new support stand props up heavy graphics cards while showing system stats or custom animations.",
+      "body": "The Thermalright GPU Bracket LCD 4.58 builds a 320x960 display with up to 500 nits of brightness right into the front of the stand that keeps heavy graphics cards from sagging. Using Thermalright's software over a USB connection, it can display CPU and GPU stats or cycle through images and animations. TechPowerUp reports the black version is listed at $59.90 on Newegg, with a white version also shown on Thermalright's site.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356124/thermalright-put-a-screen-on-a-gpu-anti-sag-bracket-because-why-not",
+      "image": "https://www.techpowerup.com/img/pHkA1qn9264v3ctX.jpg",
+      "imageAlt": "Thermalright GPU Bracket LCD 4.58 anti-sag bracket with built-in display"
+    },
+    {
+      "id": "2026-12-26-tcl-sqd-mini-led-monitor",
+      "date": "2026-12-26",
+      "kind": "news",
+      "title": "TCL previews its first SQD-Mini LED monitor for CES 2027",
+      "summary": "TCL is bringing its flagship TV backlight technology to desktop monitors in January.",
+      "body": "Ahead of CES 2027, TCL teased what it calls the world's first SQD-Mini LED desktop monitor. Short for Super Quantum Dot, the design uses blue LEDs paired with upgraded quantum dots and a finer color filter, which TCL says allows a wider color gamut and more precise dimming than standard designs. Size, resolution, refresh rate, and pricing haven't been shared yet, with full details expected at the January show.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january",
+      "image": "https://www.techpowerup.com/img/7UJXZI0SdqrL8cPT.jpg",
+      "imageAlt": "TCL SQD-Mini LED monitor preview for CES 2027"
+    },
+    {
+      "id": "2026-12-26-crowxis-single-slot-arc-a380",
+      "date": "2026-12-26",
+      "kind": "news",
+      "title": "Compact single-slot Intel Arc A380 card debuts in Japan",
+      "summary": "A slim 18 mm graphics card draws all its power straight from the motherboard slot.",
+      "body": "Hardware maker Crowxis announced a single-slot Intel Arc A380 6 GB graphics card aimed at tight small-form-factor PCs. It measures 18 mm thick and 146 mm long, weighs 192 g, ships with a low-profile bracket, and runs purely on PCIe slot power with one HDMI and one DisplayPort output. The card launches in Japan on December 26 around ¥47,800 (just under $300); wider availability hasn't been announced.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs",
+      "image": "https://www.techpowerup.com/img/eBdqXotL53bularB.jpg",
+      "imageAlt": "Crowxis single-slot low-profile Intel Arc A380 6 GB graphics card"
+    },
+    {
+      "id": "2026-12-26-deal-samsung-990-evo-plus-2tb",
+      "date": "2026-12-26",
+      "kind": "deal",
+      "title": "Samsung 990 EVO Plus 2TB SSD is $379.99 at B&H",
+      "summary": "Save $169.01 off B&H's regular $549.00 price with free delivery.",
+      "body": "B&H Photo has the Samsung 990 EVO Plus 2TB M.2 2280 NVMe SSD (PCIe 5.0 x2 / 4.0 x4) in stock for $379.99 during its Holiday Savings sale, down from $549.00. Free delivery is included, though B&H notes limited supply at this price. Remember this is an estimate from a major retailer—Custom PC Building does not sell individual parts.",
+      "sourceName": "B&H Photo",
+      "sourceUrl": "https://www.bhphotovideo.com/c/product/1855150-REG/samsung_mz_v9s2t0b_am_2tb_990_evo_plus.html",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/ssd-2tb.webp",
+      "imageAlt": "Samsung 990 EVO Plus 2TB M.2 NVMe SSD"
+    },
+    {
+      "id": "2026-12-26-deal-bequiet-pure-power-13m-1000w",
+      "date": "2026-12-26",
+      "kind": "deal",
+      "title": "be quiet! Pure Power 13 M 1000W PSU is $139.99 at Micro Center",
+      "summary": "Save $40 off the $179.99 regular price, with shipping available.",
+      "body": "Micro Center has the be quiet! Pure Power 13 M 1000W 80+ Gold fully modular power supply (ATX 3.1 compatible) for $139.99, down $40.00 from its regular $179.99 price. Shipping is available directly from Micro Center (usually ships in 5–7 business days). Prices are estimates and can change; Custom PC Building does not sell individual parts.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/700542/be-quiet-pure-power-13-m-1000-watt-80-plus-gold-atx-fully-modular-power-supply-atx-31-compatible",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/psu-bequiet-pp13m-1000.webp",
+      "imageAlt": "be quiet! Pure Power 13 M 1000W modular power supply"
+    },
+    {
+      "id": "2026-12-26-tip-enable-expo-xmp",
+      "date": "2026-12-26",
+      "kind": "tip",
+      "title": "Turn on EXPO or XMP so your memory runs at full speed",
+      "summary": "New RAM often runs slower than its box rating until one motherboard setting is enabled.",
+      "body": "When you install DDR4 or DDR5 memory, most motherboards start it at a safe default speed that can be well below what you paid for. Inside the motherboard BIOS, enabling EXPO (for AMD) or XMP (for Intel) loads the rated speed and timings your kit was designed for—usually a quick one-click toggle. If you have Custom PC Building assemble your PC, we configure and test that setting before you pick it up."
+    },
+    {
+      "id": "2026-12-26-shop-after-holiday-check",
+      "date": "2026-12-26",
+      "kind": "shop",
+      "title": "Unwrapping PC parts or gift cards this weekend?",
+      "summary": "Bring your own parts or let us map out a fresh list from your budget.",
+      "body": "If you picked up a few components on sale over the holidays—or want a second set of eyes before ordering the rest—send your list through the app and we'll review compatibility and talk through options with you directly. Prices shown here are estimates pointing to major retailers; Custom PC Building does not sell individual parts. Head to the Contact tab for our flat build fees and how to reach us."
+    },
     {
       "id": "2026-12-25-windows-11-native-nvme",
       "date": "2026-12-25",
@@ -148,82 +224,6 @@
       "title": "Peel the film off your M.2 SSD heatsink pad",
       "summary": "A quick check before tightening the screw keeps your drive cooler and running at full speed.",
       "body": "Most modern motherboards include a metal cover over the main M.2 SSD slot with a soft thermal pad underneath. That pad almost always comes with a thin clear protective plastic film protecting it. Peeling that film off before screwing the heatsink down over your SSD helps heat move into the metal properly during big game installs and file transfers."
-    },
-    {
-      "id": "2026-12-24-shop-holiday-greeting",
-      "date": "2026-12-24",
-      "kind": "shop",
-      "title": "Happy holidays from Custom PC Building",
-      "summary": "Part prices keep updating all week whenever you're ready to plan a build.",
-      "body": "Whether you're unwrapping a gift card today or starting a list for the new year, we're here to help keep it simple. We work from your budget, walk through the parts list directly with you, and don't add a markup on parts. Every custom build includes full testing and an unactivated copy of Windows 11 ($300 build fee, or $185 if you supply your own parts; activation keys are $30). Happy holidays!"
-    },
-    {
-      "id": "2026-12-23-trendforce-nand-dram-2027",
-      "date": "2026-12-23",
-      "kind": "news",
-      "title": "Memory and SSD supply could finally improve in 2027",
-      "summary": "Analyst firm TrendForce expects a mild flash-storage oversupply and better RAM availability next year.",
-      "body": "Tom's Hardware reports that analyst firm TrendForce sees the ongoing memory and storage chip squeeze easing in 2027. Stricter U.S. rules on remote AI chip access from China are expected to slow spending by cloud providers, while chipmakers keep expanding capacity. TrendForce estimates SSD flash contract prices could dip in the first half of 2027, with consumer memory prices potentially easing later in the year. Still, AI demand can shift quickly, so lower prices aren't guaranteed overnight.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
-      "image": "https://cdn.mos.cms.futurecdn.net/ofDR97Gr4RXxuMVVBxNAYi-1920-80.jpg",
-      "imageAlt": "Computer memory and storage chips"
-    },
-    {
-      "id": "2026-12-23-stuttometer-pc-stutter-tool",
-      "date": "2026-12-23",
-      "kind": "news",
-      "title": "Free tool helps track down why PC games stutter",
-      "summary": "Stuttometer watches what Windows is doing during a frame hitch so you can spot the culprit.",
-      "body": "Even when a game shows high average frame rates, brief stutters can ruin how smooth it feels. TechPowerUp highlights Stuttometer, a free open-source Windows utility that keeps a rolling record of system activity in memory. Whenever a stutter hits, it saves a short window around it and ranks likely causes such as misbehaving drivers, running out of video memory, slow storage, background apps, or shader compilation. It uses very little memory and CPU, though it requires administrator rights—so TechPowerUp recommends caution when running it alongside online games with strict anti-cheat.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356063/open-source-tool-stuttometer-finds-the-cause-behind-pc-game-stutters",
-      "image": "https://www.techpowerup.com/img/iFEZ9Q0BtwiTRgpW.jpg",
-      "imageAlt": "PC gaming stutter diagnostic tool Stuttometer"
-    },
-    {
-      "id": "2026-12-23-gpu-component-theft-ring",
-      "date": "2026-12-23",
-      "kind": "news",
-      "title": "Fifteen indicted in $8.2 million PC parts theft ring",
-      "summary": "Federal prosecutors say a six-year crew targeted warehouses and trucks for GPUs and computer gear.",
-      "body": "According to Tom's Hardware, the U.S. Department of Justice has indicted 15 suspects accused of stealing $8.2 million in computer components—including graphics cards—over roughly six years. Prosecutors allege the group targeted warehouses and freight trucks in California and Arizona, including a single December 2024 warehouse heist worth $7 million, and unsuccessfully attempted to steal $5.2 million in goods from Chicago warehouses. The charges include conspiracy, interstate and foreign cargo theft, and conspiracy to commit Hobbs Act robbery.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
-      "image": "https://cdn.mos.cms.futurecdn.net/v5x6nQVMgNVrxdV9ubtnPS-1920-80.jpg",
-      "imageAlt": "Illustration representing federal charges in a PC hardware theft case"
-    },
-    {
-      "id": "2026-12-23-deal-corsair-rm850e",
-      "date": "2026-12-23",
-      "kind": "deal",
-      "title": "Corsair RM850e 850W power supply is $99.99 at B&H",
-      "summary": "Save $55 off the $154.99 price on a fully modular ATX 3.1 power supply with free delivery.",
-      "body": "B&H Photo currently has the Corsair RM850e 850W power supply (model CP-9020293-NA, white) in stock for $99.99—$55.00 off its $154.99 regular price with Holiday Savings and free delivery. It is fully modular so you only plug in the cables you need, and it supports ATX 3.1 and PCIe 5.1 with a native 12V-2x6 cable for modern graphics cards. Prices change often, so double-check the page before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "B&H Photo",
-      "sourceUrl": "https://www.bhphotovideo.com/c/product/1887435-REG/corsair_cp_9020293_na_rme_series_rm850e_850w.html",
-      "image": "https://assets.corsair.com/image/upload/c_scale,q_auto,w_1200/products/Power-Supply-Units/base-rme-wht-2025-config/gallery/rm850e_wht_01.png",
-      "imageAlt": "Corsair RM850e 850W white modular power supply"
-    },
-    {
-      "id": "2026-12-23-deal-nzxt-h7-flow",
-      "date": "2026-12-23",
-      "kind": "deal",
-      "title": "NZXT H7 Flow (2024) case is $69.99 at B&H",
-      "summary": "This roomy white mid-tower ATX case is $60 off its $129.99 price, with free delivery.",
-      "body": "B&H Photo currently lists the white 2024 edition of the NZXT H7 Flow mid-tower case (model CM-H72FW-01) in stock for $69.99, saving $60.00 off its $129.99 price with Holiday Savings and free delivery. It fits ATX, micro-ATX, mini-ITX, and E-ATX motherboards with clear tempered glass and plenty of airflow room for a quiet gaming or work build. Prices change quickly, so verify before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "B&H Photo",
-      "sourceUrl": "https://www.bhphotovideo.com/c/product/1832873-REG/nzxt_cm_h72fw_01_h7_flow_mid_tower_case.html",
-      "image": "https://orders510.github.io/Cpcb-data/app/images/case-nzxt-h7flow-2024.webp",
-      "imageAlt": "NZXT H7 Flow 2024 white mid-tower ATX PC case"
-    },
-    {
-      "id": "2026-12-23-tip-check-seller",
-      "date": "2026-12-23",
-      "kind": "tip",
-      "title": "Check who actually sells the part before buying",
-      "summary": "A lower price on a big shopping site is sometimes from a third-party seller or a returned unit.",
-      "body": "When comparing PC part prices online, take a second to check the \"Ships from\" and \"Sold by\" lines near the buy button. Buying directly from a major retailer or the brand's official store usually means a factory-new part, easier returns, and a full manufacturer warranty. Also watch out for \"Renewed\" or \"Resale\" labels—those are returned or used items, which can make sense for some buyers, just not when you expect brand-new hardware."
     }
   ]
 }

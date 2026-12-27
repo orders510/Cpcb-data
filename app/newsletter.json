@@ -2,9 +2,85 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-26T12:40:11.978Z"
+    "generatedAt": "2026-12-27T12:54:31.282Z"
   },
   "items": [
+    {
+      "id": "2026-12-27-samsung-display-1100hz-qd-oled",
+      "date": "2026-12-27",
+      "kind": "news",
+      "title": "Samsung Display plans a 1,100Hz QD-OLED gaming monitor panel for CES 2027",
+      "summary": "A 27-inch panel could switch between 600Hz and 1,100Hz, well above today's 720Hz OLED ceiling.",
+      "body": "Samsung Display says it will show a 27-inch QD-OLED monitor panel at CES 2027 that uses Dual Mode: 600Hz at the higher resolution, or up to 1,100Hz in a high-refresh mode. TechPowerUp notes the fastest OLED monitors today top out at 720Hz. The same CES lineup includes a 31.5-inch 4K panel with three resolution and refresh-rate combinations, plus a 31.5-inch 5K model aimed at a launch in the second half of 2027. These are panels for upcoming monitors, not products you can buy yet.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
+      "image": "https://www.techpowerup.com/img/HT7U4k16N4YatRnr.jpg",
+      "imageAlt": "Samsung Display QD-OLED monitor panel announcement image"
+    },
+    {
+      "id": "2026-12-27-moore-threads-lushan-gpu-teaser",
+      "date": "2026-12-27",
+      "kind": "news",
+      "title": "Moore Threads teases a new gaming graphics card ahead of its December 29 event",
+      "summary": "The Chinese GPU maker claims big ray-tracing gains and as much as 64GB of video memory.",
+      "body": "Moore Threads says it will unveil its next desktop graphics card, codenamed Lushan, at its developer conference in Beijing on December 29-30. Compared with its older MTT S80 card, the company claims about 15 times the traditional game rendering performance, about 50 times the ray tracing, and about 64 times the AI performance. TechPowerUp reports the card is expected to carry around 64GB of VRAM, though full specifications have not been released. Treat the performance claims as the company's own until independent reviews appear.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
+      "image": "https://www.techpowerup.com/img/5BF6hOz1AZnxCm1B.jpg",
+      "imageAlt": "Moore Threads graphics card teaser image"
+    },
+    {
+      "id": "2026-12-27-adata-ces-2027-pcie6-ssd",
+      "date": "2026-12-27",
+      "kind": "news",
+      "title": "ADATA will show a PCIe Gen 6 enterprise SSD at CES 2027",
+      "summary": "The memory and storage maker says the new drive is more than twice as fast overall as PCIe Gen 5 SSDs.",
+      "body": "ADATA plans to exhibit at CES 2027 in Las Vegas from January 6 to 9, together with its enterprise brand TRUSTA and its gaming brand XPG. TRUSTA will debut a PCIe Gen 6 enterprise SSD rated for sequential reads up to 28,500 MB/s and writes up to 26,500 MB/s, which ADATA says is more than twice the overall performance of PCIe Gen 5 SSDs. It will also show a liquid-cooling-ready enterprise SSD and DDR5 server memory rated up to 8,000 MT/s. These are data-center products, but the same storage generations usually reach desktop PCs later.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356127/adata-showcases-ai-innovations-at-ces-2027",
+      "image": "https://www.techpowerup.com/img/OUKkvH6qnGjCoYSz.jpg",
+      "imageAlt": "ADATA CES 2027 showcase image"
+    },
+    {
+      "id": "2026-12-27-deal-corsair-rm1000x",
+      "date": "2026-12-27",
+      "kind": "deal",
+      "title": "Corsair RM1000x 1000W power supply is $159.99 at Micro Center",
+      "summary": "Save $50 off the $209.99 regular price, and Micro Center can ship it.",
+      "body": "Micro Center lists the Corsair RM1000x 1000W fully modular power supply (Cybenetics Gold, ATX 3.1 compatible) at $159.99, which is $50.00 below its $209.99 regular price. The page shows shipping is available, usually within 5-7 business days. A 1000W supply gives headroom for high-end graphics cards. Prices and stock can change, so check the page before you order. Custom PC Building does not sell individual parts; this link only shows where you can buy it.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/686842/corsair-rm1000x-1000-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
+      "image": "https://productimages.microcenter.com/0686842_769588.jpg",
+      "imageAlt": "Corsair RM1000x 1000W modular power supply"
+    },
+    {
+      "id": "2026-12-27-deal-ryzen-9-9900x3d",
+      "date": "2026-12-27",
+      "kind": "deal",
+      "title": "AMD Ryzen 9 9900X3D processor is $399.99 at Micro Center",
+      "summary": "Save $200 off the $599.99 regular price, for in-store pickup only.",
+      "body": "Micro Center has the AMD Ryzen 9 9900X3D (12 cores, 24 threads, AM5 socket, cooler not included) at $399.99, down $200.00 from its $599.99 regular price. This listing is available for in-store pickup only, so shipping is not offered. It is a strong choice if you game and also do heavy multitasking or content work. Prices and stock can change, so check the page before you go. Custom PC Building does not sell individual parts; this link only shows where you can buy it.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/691350/amd-ryzen-9-9900x3d-granite-ridge-am5-440ghz-12-core-boxed-processor-heatsink-not-included",
+      "image": "https://productimages.microcenter.com/0691350_815951.jpg",
+      "imageAlt": "AMD Ryzen 9 9900X3D processor retail box"
+    },
+    {
+      "id": "2026-12-27-tip-keep-receipts-and-boxes",
+      "date": "2026-12-27",
+      "kind": "tip",
+      "title": "Keep the boxes and receipts until your new PC is running well",
+      "summary": "Returns and warranty claims are much easier while you still have the original packaging.",
+      "body": "Holiday return windows are often longer than usual, but a store may refuse a return if the box, accessories, or receipt are missing. Hold on to packaging for the processor, graphics card, and other major parts for at least the length of the return period, and save order confirmations somewhere easy to find. Once everything has been tested and you are happy with the PC, you can recycle what you no longer need."
+    },
+    {
+      "id": "2026-12-27-shop-ces-wait-or-build",
+      "date": "2026-12-27",
+      "kind": "shop",
+      "title": "Wondering whether to wait for CES announcements?",
+      "summary": "We can help you decide if buying now or waiting makes sense for your build.",
+      "body": "CES 2027 starts in early January, and many new parts are shown there before they reach stores weeks or months later. If you need a PC soon, a current build is usually the practical choice; if you can wait, we can talk through what is coming. Send us your budget and what you want the PC to do, and we will put together a parts list and go over it with you directly. Prices in the app are estimates from major retailers, and Custom PC Building does not sell individual parts."
+    },
     {
       "id": "2026-12-26-thermalright-lcd-sag-bracket",
       "date": "2026-12-26",
@@ -148,82 +224,6 @@
       "title": "Plug your monitor into the graphics card, not the motherboard",
       "summary": "A common first-boot mistake that can leave games running much slower than expected.",
       "body": "When you plug in a new gaming PC, look near the bottom half of the back panel for the horizontal row of HDMI and DisplayPort slots—that's your graphics card. Plugging your monitor into the ports up higher near the USB plugs connects to the CPU's basic built-in graphics instead, which means either no picture at all or noticeably slower gaming performance. If your screen looks blank on first boot, check which slot the cable is in before anything else."
-    },
-    {
-      "id": "2026-12-25-shop-new-year-planning",
-      "date": "2026-12-25",
-      "kind": "shop",
-      "title": "Planning a PC build for the new year?",
-      "summary": "A quick look at how our simple, flat-fee custom builds work.",
-      "body": "If you're budgeting for a new PC in 2027, Custom PC Building keeps pricing straightforward. We work from your target budget, walk through the parts list directly with you, and don't add a markup on parts—all prices shown in the app are estimates with links to buy from major retailers. Our build fee is $300 (or $185 if you bring your own parts), and every build includes component testing and an unactivated copy of Windows 11. Windows activation keys are $30. We don't sell individual parts."
-    },
-    {
-      "id": "2026-12-24-nvidia-app-ssd-writes",
-      "date": "2026-12-24",
-      "kind": "news",
-      "title": "Bug in the Nvidia App may trigger extra SSD writes",
-      "summary": "A user report shows Nvidia's overlay repeatedly rewriting a small gallery index file after screenshots.",
-      "body": "Tom's Hardware reports that a GeForce forum user traced unusually high disk activity to the Nvidia App's capture gallery. After taking a screenshot, the overlay can get a mismatched checksum and rebuild its roughly 5.3 MB index file (UGCTracker.json) about 30,000 times on startup. Over seven weeks, Windows logged nearly 7 TB of app-level writes, though only an estimated 1.3 TB reached the SSD—about 0.2% of a typical 1 TB drive's 600 TBW endurance rating, making it wasteful rather than an immediate drive killer. Users with huge screenshot libraries notice it most; recording a one-second video before shutting down reportedly avoids the rebuild.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
-      "image": "https://cdn.mos.cms.futurecdn.net/wK5ZZwfQH5PtqWbXXVDRVG-1200-80.jpg",
-      "imageAlt": "Nvidia logo and graphics software graphic"
-    },
-    {
-      "id": "2026-12-24-intel-nova-lake-geekbench",
-      "date": "2026-12-24",
-      "kind": "news",
-      "title": "Early test results hint at Intel's next desktop CPUs",
-      "summary": "A leaked Geekbench 6 run puts an upcoming Nova Lake-S chip ahead in single-core speed, with big caveats.",
-      "body": "TechPowerUp reports that an early sample of Intel's upcoming Core Ultra 9 4950K (Nova Lake-S) scored 3,695 single-core and 23,804 multi-core in Geekbench 6. Compared with Club386's review of the current Core Ultra 7 270K Plus (3,311 and 23,318), that's roughly a 12% single-core lead and a modest 2% multi-core bump—and with Intel's Binary Optimization Tool turned on, the 270K Plus actually edged ahead in multi-core. Remember that leaked pre-release benchmarks are only a rough preview, not a verdict on real gaming or everyday performance.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356095/early-geekbench-6-runs-put-intel-nova-lake-s-up-against-arrow-lake-s-and-amd-zen-6",
-      "image": "https://www.techpowerup.com/img/SxufXoEBivAmRCrL.jpg",
-      "imageAlt": "Early benchmark chart comparing upcoming desktop processors"
-    },
-    {
-      "id": "2026-12-24-biwin-m350a-ces-2027",
-      "date": "2026-12-24",
-      "kind": "news",
-      "title": "Biwin previews new SSDs and DDR5 memory for CES 2027",
-      "summary": "The lineup includes the M350A PCIe Gen 4 SSD, a low-power Gen 5 drive, and a DDR5-6000 memory kit.",
-      "body": "Ahead of CES 2027 in January, Biwin announced its M350A PCIe Gen 4 NVMe SSD, rated for up to 7,400 MB/s read and 6,600 MB/s write in 1 TB and 2 TB capacities (pricing hasn't been shared yet). TechPowerUp notes the company will also show its ROG-certified DW100 32 GB (2 × 16 GB) DDR5-6000 CL30 memory kit—which can run at CL28 using a BIOS mode—and its single-sided M560 PCIe Gen 5 SSD, rated up to 11,000 MB/s read with under 5.2 W average claimed power draw for laptops.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356084/biwin-reveals-m350a-pcie-gen-4-ssd-ahead-of-ces-2027",
-      "image": "https://www.techpowerup.com/img/HdELhPqEf1Fqslqx.jpg",
-      "imageAlt": "Biwin M350A PCIe Gen 4 NVMe solid-state drive"
-    },
-    {
-      "id": "2026-12-24-deal-ryzen-7-9850x3d",
-      "date": "2026-12-24",
-      "kind": "deal",
-      "title": "AMD Ryzen 7 9850X3D processor is $399.99 at B&H",
-      "summary": "Save $30 off the $429.99 price on an 8-core AM5 gaming CPU with free delivery.",
-      "body": "B&H Photo has the AMD Ryzen 7 9850X3D (8 cores, 16 threads, up to 5.6 GHz boost, 96 MB L3 cache, AM5 socket) in stock for $399.99—$30.00 off its $429.99 regular price with Holiday Savings and free delivery. It's a strong fit for high-frame-rate gaming PCs on modern AM5 motherboards. Prices and stock change often, so double-check the page before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "B&H Photo",
-      "sourceUrl": "https://www.bhphotovideo.com/c/product/1944461-REG/amd_100_100001973wof_ryzen_7_9850x3d_4_7.html",
-      "image": "https://orders510.github.io/Cpcb-data/app/images/cpu-r7-9850x3d.webp",
-      "imageAlt": "AMD Ryzen 7 9850X3D desktop processor"
-    },
-    {
-      "id": "2026-12-24-deal-corsair-rm850x",
-      "date": "2026-12-24",
-      "kind": "deal",
-      "title": "Corsair RM850x 850W power supply is $134.99 at Micro Center",
-      "summary": "Save $35 off $169.99 on a quiet, fully modular ATX 3.1 PSU that ships online.",
-      "body": "Micro Center has the Corsair RM850x 850W power supply in stock for shipping at $134.99—$35.00 off its $169.99 original price (usually ships in 5–7 business days). It features Cybenetics Gold efficiency, ATX 3.1 compatibility, and flexible embossed modular cables so you only plug in what your build needs. Prices change often, so double-check the page before ordering. Custom PC Building does not sell individual parts; this is here to help you plan a parts list.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/686841/corsair-rm850x-850-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
-      "image": "https://orders510.github.io/Cpcb-data/app/images/psu-corsair-rm850x.webp",
-      "imageAlt": "Corsair RM850x 850W fully modular power supply"
-    },
-    {
-      "id": "2026-12-24-tip-ssd-heatsink-film",
-      "date": "2026-12-24",
-      "kind": "tip",
-      "title": "Peel the film off your M.2 SSD heatsink pad",
-      "summary": "A quick check before tightening the screw keeps your drive cooler and running at full speed.",
-      "body": "Most modern motherboards include a metal cover over the main M.2 SSD slot with a soft thermal pad underneath. That pad almost always comes with a thin clear protective plastic film protecting it. Peeling that film off before screwing the heatsink down over your SSD helps heat move into the metal properly during big game installs and file transfers."
     }
   ]
 }

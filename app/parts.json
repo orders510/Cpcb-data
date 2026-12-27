@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-26T12:40:11.978Z"
+    "generatedAt": "2026-12-27T12:54:31.282Z"
   },
   "categories": [
     {
@@ -1488,8 +1488,8 @@
             "price": 159.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1859546-REG/corsair_cp_9020271_na_rm1000x_1000w_cybenetics_gold.html",
-        "retailer": "B&H Photo"
+        "retailerUrl": "https://www.microcenter.com/product/686842/corsair-rm1000x-1000-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
+        "retailer": "Micro Center"
       },
       "wattage": 1000,
       "image": "images/psu-1000.webp",
@@ -1750,9 +1750,9 @@
         "streaming"
       ],
       "price": {
-        "current": 579,
-        "previous": 583.55,
-        "lastUpdated": "2026-12-21",
+        "current": 559.99,
+        "previous": 579,
+        "lastUpdated": "2026-12-27",
         "history": [
           {
             "date": "2026-12-11",
@@ -1765,10 +1765,14 @@
           {
             "date": "2026-12-21",
             "price": 579
+          },
+          {
+            "date": "2026-12-27",
+            "price": 559.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1878570-REG/amd_ryzen_9_9950x3d_4_4.html",
-        "retailer": "B&H Photo"
+        "retailerUrl": "https://www.microcenter.com/product/691349/amd-ryzen-9-9950x3d-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "image": "images/cpu-r9-9950x3d.webp",
       "socket": "AM5",
@@ -1841,9 +1845,9 @@
         "gaming"
       ],
       "price": {
-        "current": 309.99,
-        "previous": 299,
-        "lastUpdated": "2026-12-21",
+        "current": 169.99,
+        "previous": 309.99,
+        "lastUpdated": "2026-12-27",
         "history": [
           {
             "date": "2026-12-11",
@@ -1860,10 +1864,14 @@
           {
             "date": "2026-12-21",
             "price": 309.99
+          },
+          {
+            "date": "2026-12-27",
+            "price": 169.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1852494-REG/intel_bx80768245k_core_ultra_5_245k.html",
-        "retailer": "B&H Photo"
+        "retailerUrl": "https://www.microcenter.com/product/685302/intel-core-ultra-5-245k-arrow-lake-fourteen-core-lga-1851-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "image": "images/cpu-cu5-245k.webp",
       "socket": "LGA1851",
@@ -5067,9 +5075,9 @@
         "workstation"
       ],
       "price": {
-        "current": 89.99,
-        "previous": 69.99,
-        "lastUpdated": "2026-12-25",
+        "current": 109.99,
+        "previous": 89.99,
+        "lastUpdated": "2026-12-27",
         "history": [
           {
             "date": "2026-12-11",
@@ -5086,6 +5094,10 @@
           {
             "date": "2026-12-25",
             "price": 89.99
+          },
+          {
+            "date": "2026-12-27",
+            "price": 109.99
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0C89G9QDK",
@@ -5114,9 +5126,9 @@
         "workstation"
       ],
       "price": {
-        "current": 69.99,
+        "current": 139.99,
         "previous": 69.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-27",
         "history": [
           {
             "date": "2026-12-11",
@@ -5125,6 +5137,10 @@
           {
             "date": "2026-12-21",
             "price": 69.99
+          },
+          {
+            "date": "2026-12-27",
+            "price": 139.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1832873-REG/nzxt_cm_h72fw_01_h7_flow_mid_tower_case.html",
@@ -5152,9 +5168,9 @@
         "everyday"
       ],
       "price": {
-        "current": 59.99,
+        "current": 69.99,
         "previous": 59.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-27",
         "history": [
           {
             "date": "2026-12-11",
@@ -5163,6 +5179,10 @@
           {
             "date": "2026-12-21",
             "price": 59.99
+          },
+          {
+            "date": "2026-12-27",
+            "price": 69.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1935176-REG/nzxt_cc_h31fw_01_h3_flow_micro_atx_case.html",
@@ -5801,9 +5821,9 @@
         "streaming"
       ],
       "price": {
-        "current": 399.99,
-        "previous": 450.02,
-        "lastUpdated": "2026-12-24",
+        "current": 409.99,
+        "previous": 399.99,
+        "lastUpdated": "2026-12-27",
         "history": [
           {
             "date": "2026-12-11",
@@ -5820,10 +5840,14 @@
           {
             "date": "2026-12-24",
             "price": 399.99
+          },
+          {
+            "date": "2026-12-27",
+            "price": 409.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1944461-REG/amd_100_100001973wof_ryzen_7_9850x3d_4_7.html",
-        "retailer": "B&H Photo"
+        "retailerUrl": "https://www.microcenter.com/product/706001/amd-ryzen-7-9850x3d-granite-ridge-am5-470ghz-8-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "image": "images/cpu-r7-9850x3d.webp",
       "socket": "AM5",
@@ -5842,9 +5866,9 @@
         "streaming"
       ],
       "price": {
-        "current": 499.99,
+        "current": 399.99,
         "previous": 499.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-27",
         "history": [
           {
             "date": "2026-12-11",
@@ -5853,10 +5877,14 @@
           {
             "date": "2026-12-21",
             "price": 499.99
+          },
+          {
+            "date": "2026-12-27",
+            "price": 399.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1878569-REG/amd_ryzen_9_9900x3d_4_4.html",
-        "retailer": "B&H Photo"
+        "retailerUrl": "https://www.microcenter.com/product/691350/amd-ryzen-9-9900x3d-granite-ridge-am5-440ghz-12-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "image": "images/cpu-r9-9900x3d.webp",
       "socket": "AM5",
@@ -6967,13 +6995,17 @@
         "workstation"
       ],
       "price": {
-        "current": 619.99,
+        "current": 569.99,
         "previous": 619.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-27",
         "history": [
           {
             "date": "2026-12-21",
             "price": 619.99
+          },
+          {
+            "date": "2026-12-27",
+            "price": 569.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/675036/gigabyte-trx50-aero-d-amd-str5-eatx-motherboard",

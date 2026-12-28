@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-27T12:54:31.282Z"
+    "generatedAt": "2026-12-28T12:54:17.805Z"
   },
   "categories": [
     {
@@ -312,9 +312,9 @@
         "workstation"
       ],
       "price": {
-        "current": 244.99,
+        "current": 239.99,
         "previous": 244.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-28",
         "history": [
           {
             "date": "2026-12-11",
@@ -327,6 +327,10 @@
           {
             "date": "2026-12-21",
             "price": 244.99
+          },
+          {
+            "date": "2026-12-28",
+            "price": 239.99
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0CGJ9STNF",
@@ -1376,9 +1380,9 @@
         "workstation"
       ],
       "price": {
-        "current": 123.99,
+        "current": 129.99,
         "previous": 123.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-28",
         "history": [
           {
             "date": "2026-12-11",
@@ -1403,6 +1407,10 @@
           {
             "date": "2026-12-21",
             "price": 123.99
+          },
+          {
+            "date": "2026-12-28",
+            "price": 129.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1859549-REG/corsair_cp_9020285_na_rm750x_750w_cybenetics_gold.html",
@@ -1471,9 +1479,9 @@
         "workstation"
       ],
       "price": {
-        "current": 159.99,
-        "previous": 169.99,
-        "lastUpdated": "2026-12-21",
+        "current": 169.99,
+        "previous": 159.99,
+        "lastUpdated": "2026-12-28",
         "history": [
           {
             "date": "2026-12-11",
@@ -1486,6 +1494,10 @@
           {
             "date": "2026-12-21",
             "price": 159.99
+          },
+          {
+            "date": "2026-12-28",
+            "price": 169.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/686842/corsair-rm1000x-1000-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
@@ -2144,9 +2156,9 @@
         "everyday"
       ],
       "price": {
-        "current": 225.54,
-        "previous": 225.65,
-        "lastUpdated": "2026-12-26",
+        "current": 229.99,
+        "previous": 225.54,
+        "lastUpdated": "2026-12-28",
         "history": [
           {
             "date": "2026-12-11",
@@ -2159,6 +2171,10 @@
           {
             "date": "2026-12-26",
             "price": 225.54
+          },
+          {
+            "date": "2026-12-28",
+            "price": 229.99
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0DQLHVQSF",
@@ -2261,9 +2277,9 @@
         "everyday"
       ],
       "price": {
-        "current": 599.99,
+        "current": 529.99,
         "previous": 599.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-28",
         "history": [
           {
             "date": "2026-12-11",
@@ -2276,6 +2292,10 @@
           {
             "date": "2026-12-21",
             "price": 599.99
+          },
+          {
+            "date": "2026-12-28",
+            "price": 529.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/653734/gskill-trident-z5-neo-rgb-series-32gb-(2-x-16gb",
@@ -4121,9 +4141,9 @@
         "workstation"
       ],
       "price": {
-        "current": 279,
-        "previous": 272.5,
-        "lastUpdated": "2026-12-24",
+        "current": 272.5,
+        "previous": 279,
+        "lastUpdated": "2026-12-28",
         "history": [
           {
             "date": "2026-12-11",
@@ -4140,6 +4160,10 @@
           {
             "date": "2026-12-24",
             "price": 279
+          },
+          {
+            "date": "2026-12-28",
+            "price": 272.5
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1512571-REG/crucial_ct2000bx500ssd1_2tb_bx500_sata_iii.html",
@@ -4784,9 +4808,9 @@
         "everyday"
       ],
       "price": {
-        "current": 134.99,
-        "previous": 139.99,
-        "lastUpdated": "2026-12-24",
+        "current": 139.99,
+        "previous": 134.99,
+        "lastUpdated": "2026-12-28",
         "history": [
           {
             "date": "2026-12-11",
@@ -4799,6 +4823,10 @@
           {
             "date": "2026-12-24",
             "price": 134.99
+          },
+          {
+            "date": "2026-12-28",
+            "price": 139.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/686841/corsair-rm850x-850-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
@@ -5126,9 +5154,9 @@
         "workstation"
       ],
       "price": {
-        "current": 139.99,
-        "previous": 69.99,
-        "lastUpdated": "2026-12-27",
+        "current": 129.99,
+        "previous": 139.99,
+        "lastUpdated": "2026-12-28",
         "history": [
           {
             "date": "2026-12-11",
@@ -5141,6 +5169,10 @@
           {
             "date": "2026-12-27",
             "price": 139.99
+          },
+          {
+            "date": "2026-12-28",
+            "price": 129.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1832873-REG/nzxt_cm_h72fw_01_h7_flow_mid_tower_case.html",
@@ -5941,9 +5973,9 @@
         "everyday"
       ],
       "price": {
-        "current": 165.99,
+        "current": 159.99,
         "previous": 165.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-28",
         "history": [
           {
             "date": "2026-12-11",
@@ -5952,6 +5984,10 @@
           {
             "date": "2026-12-21",
             "price": 165.99
+          },
+          {
+            "date": "2026-12-28",
+            "price": 159.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1860687-REG/intel_bx80768225_core_ultra_5_225.html",

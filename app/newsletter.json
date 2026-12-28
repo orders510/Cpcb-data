@@ -2,9 +2,85 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-27T12:54:31.282Z"
+    "generatedAt": "2026-12-28T12:54:17.805Z"
   },
   "items": [
+    {
+      "id": "2026-12-28-asrock-ces-2027-z990-motherboards",
+      "date": "2026-12-28",
+      "kind": "news",
+      "title": "ASRock will show its first Intel Z990 motherboards at CES 2027",
+      "summary": "The lineup runs from flagship Taichi boards to a smaller Mini-ITX model, plus new coolers, monitors, and power supplies.",
+      "body": "ASRock says it will highlight a new generation of motherboards at CES 2027, including its first Intel Z990 boards. The Taichi family includes an overclocking model, a creator model, and white and Lite versions. Gaming boards such as the Z990 Nova WiFi place most of the fast M.2 slots above the graphics card for better cooling, and the Z990I Wi-Fi is the compact Mini-ITX option. ASRock also plans to show Taichi liquid coolers, a 32-inch 4K 240Hz monitor that can switch to 480Hz at 1080p, and high-wattage power supplies. These are show products for now, not items you can order yet.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027",
+      "image": "https://www.techpowerup.com/img/xAxIHz233Kz0JbiB.jpg",
+      "imageAlt": "ASRock CES 2027 motherboard and PC hardware announcement image"
+    },
+    {
+      "id": "2026-12-28-asus-ces-next-gen-gpu-wording",
+      "date": "2026-12-28",
+      "kind": "news",
+      "title": "Asus drops 'next-generation graphics cards' from its CES 2027 event teaser",
+      "summary": "The January 5 ROG event now promises innovative graphics card and power solutions, which lowers expectations for brand-new GPUs.",
+      "body": "Tom's Hardware reports that Asus changed the wording of its CES 2027 Republic of Gamers event announcement. A December 14 press release had said the lineup would feature next-generation graphics cards and power solutions. It now says innovative graphics card and power solutions instead. Asus still plans to introduce new graphics boards on January 5, but the new wording does not promise a new GPU generation. Reports cited by Tom's Hardware put AMD's next discrete gaming GPUs in the second half of 2027 and Nvidia's next generation possibly in 2028, though neither company has announced a schedule.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
+      "image": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-2560-80.jpg",
+      "imageAlt": "Graphics card image used with Tom's Hardware story about Asus CES 2027 plans"
+    },
+    {
+      "id": "2026-12-28-intel-core-ultra-9-4970k-listing",
+      "date": "2026-12-28",
+      "kind": "news",
+      "title": "Intel's upcoming Core Ultra 9 4970K appeared on a UK retailer listing",
+      "summary": "Screenshots showed the 28-core chip at about £558, ahead of an expected launch in early 2027.",
+      "body": "TechPowerUp reports that the Intel Core Ultra 9 4970K and Core Ultra 7 4870K briefly appeared on the UK retailer LambdaTek, ahead of an expected launch in the first quarter of 2027. Screenshots shared online listed the Core Ultra 9 at £557.99 and the Core Ultra 7 at £399.94. The listings no longer appear to be public, and those prices may not be the official launch prices. Treat this as an early retail sighting, not a confirmed US price.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356180/intel-core-ultra-9-4970k-bfc-shows-up-at-uk-retailer-with-gbp-558-price-tag",
+      "image": "https://www.techpowerup.com/img/4kLE5XG6BSpMcNGY.jpg",
+      "imageAlt": "Intel Core Ultra 9 processor listing image"
+    },
+    {
+      "id": "2026-12-28-deal-gskill-trident-z5-neo-rgb-32gb",
+      "date": "2026-12-28",
+      "kind": "deal",
+      "title": "G.Skill Trident Z5 Neo RGB 32GB DDR5-6000 memory is $529.99 at Micro Center",
+      "summary": "Save $470 off the $999.99 regular price. This kit is for in-store pickup only.",
+      "body": "Micro Center lists the G.Skill Trident Z5 Neo RGB 32GB kit (2 x 16GB, DDR5-6000, CL30) at $529.99, which is $470.00 below its $999.99 regular price. The page says the kit is available for in-store pickup only, and shipping is not offered. It is a popular match for AMD AM5 gaming builds that want fast memory with RGB lighting. Prices and stock can change, so check the page before you go. Custom PC Building does not sell individual parts; this link only shows where you can buy it.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/653734/gskill-trident-z5-neo-rgb-series-32gb-(2-x-16gb",
+      "image": "https://productimages.microcenter.com/0653734_440750.jpg",
+      "imageAlt": "G.Skill Trident Z5 Neo RGB DDR5 memory kit"
+    },
+    {
+      "id": "2026-12-28-deal-samsung-9100-pro-2tb",
+      "date": "2026-12-28",
+      "kind": "deal",
+      "title": "Samsung 9100 PRO 2TB SSD is $399.99 at Micro Center",
+      "summary": "Save $500 off the $899.99 regular price on this PCIe Gen 5 drive, for in-store pickup only.",
+      "body": "Micro Center has the Samsung 9100 PRO 2TB NVMe SSD at $399.99, down $500.00 from its $899.99 regular price. The listing is available for in-store pickup only, so shipping is not offered. A 2TB Gen 5 drive gives plenty of room for games and project files if your motherboard supports that slot speed. Prices and stock can change, so check the page before you go. Custom PC Building does not sell individual parts; this link only shows where you can buy it.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/691300/samsung-9100-pro-2tb-samsung-v-nand-tlc-nand-(v8",
+      "image": "https://productimages.microcenter.com/0691300_815258.jpg",
+      "imageAlt": "Samsung 9100 PRO 2TB NVMe SSD"
+    },
+    {
+      "id": "2026-12-28-tip-clean-dust-filters",
+      "date": "2026-12-28",
+      "kind": "tip",
+      "title": "Clean the dust filters so your PC can stay cool",
+      "summary": "A clogged filter makes fans work harder and can raise temperatures over time.",
+      "body": "Most cases have removable dust filters on the front, top, or bottom. When those filters fill up, less air gets through, so the fans spin faster and the parts inside can run warmer. Every month or two, power the PC off, slide the filters out, and rinse or brush them clean. Let them dry fully before putting them back. If your case sits on carpet, check the bottom filter more often."
+    },
+    {
+      "id": "2026-12-28-shop-parts-list-review",
+      "date": "2026-12-28",
+      "kind": "shop",
+      "title": "Want a second look at a parts list before you buy?",
+      "summary": "Send the list you are considering, and we will check fit and talk it through with you.",
+      "body": "If you have picked parts yourself, or you are comparing a few options, send the list through the app and we will review compatibility and talk through it with you directly. We build from your budget and go over the parts list with every customer. Prices in the app are estimates from major retailers, and Custom PC Building does not sell individual parts. The Contact tab has our build fees and how to reach us."
+    },
     {
       "id": "2026-12-27-samsung-display-1100hz-qd-oled",
       "date": "2026-12-27",
@@ -148,82 +224,6 @@
       "title": "Turn on EXPO or XMP so your memory runs at full speed",
       "summary": "New RAM often runs slower than its box rating until one motherboard setting is enabled.",
       "body": "When you install DDR4 or DDR5 memory, most motherboards start it at a safe default speed that can be well below what you paid for. Inside the motherboard BIOS, enabling EXPO (for AMD) or XMP (for Intel) loads the rated speed and timings your kit was designed for—usually a quick one-click toggle. If you have Custom PC Building assemble your PC, we configure and test that setting before you pick it up."
-    },
-    {
-      "id": "2026-12-26-shop-after-holiday-check",
-      "date": "2026-12-26",
-      "kind": "shop",
-      "title": "Unwrapping PC parts or gift cards this weekend?",
-      "summary": "Bring your own parts or let us map out a fresh list from your budget.",
-      "body": "If you picked up a few components on sale over the holidays—or want a second set of eyes before ordering the rest—send your list through the app and we'll review compatibility and talk through options with you directly. Prices shown here are estimates pointing to major retailers; Custom PC Building does not sell individual parts. Head to the Contact tab for our flat build fees and how to reach us."
-    },
-    {
-      "id": "2026-12-25-windows-11-native-nvme",
-      "date": "2026-12-25",
-      "kind": "news",
-      "title": "Microsoft is bringing a faster native NVMe driver to Windows 11",
-      "summary": "A long-requested storage upgrade could speed up modern SSDs and take load off your CPU.",
-      "body": "Tom's Hardware reports that Microsoft is preparing official native NVMe storage support for Windows 11, starting in Windows Insider Canary builds (29500 or newer). Right now, Windows translates NVMe SSD requests into older SCSI commands, which adds extra CPU work and slows down modern drives. After bringing a native NVMe driver to Windows Server last year, testing by StorageReview showed 4K random reads jumped by up to 64.89% with lower latency and reduced CPU usage across the board. It is still in testing, so most home PCs will wait for a wider rollout later.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-      "image": "https://cdn.mos.cms.futurecdn.net/gcvqJobK3ytR69aF9RYcmQ-1200-80.jpg",
-      "imageAlt": "Windows 11 logo with an NVMe SSD storage illustration"
-    },
-    {
-      "id": "2026-12-25-ai-7-year-memory-contracts",
-      "date": "2026-12-25",
-      "kind": "news",
-      "title": "AI companies are trying to lock in memory supply for up to 7 years",
-      "summary": "Big buyers are signing multi-year deals with Samsung, SK hynix, and Micron to secure DRAM.",
-      "body": "According to Tom's Hardware (citing Digitimes), major AI data center buyers are asking chipmakers like Samsung and SK hynix for seven-year memory contracts—and some are even seeking ten-year agreements—so shortages won't stall future server builds. Carmakers and phone brands are pushing for longer contracts too. Samsung has reportedly signed long-term deals with 10 major customers, SK hynix has committed more than half of its 2027–2028 production to 14 clients, and Micron disclosed 29 strategic customer agreements totaling $41 billion. Even if overall supply eases gradually, heavy corporate demand helps explain why RAM and SSD prices remain sensitive.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-      "image": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-1200-80.jpg",
-      "imageAlt": "Memory chips and semiconductor manufacturing illustration"
-    },
-    {
-      "id": "2026-12-25-gigabyte-z990-stealth-duo",
-      "date": "2026-12-25",
-      "kind": "news",
-      "title": "Gigabyte teases white cable-hiding Z990 motherboard ahead of CES 2027",
-      "summary": "The Z990 Stealth Duo X Ice moves power and USB plugs to the back for a cleaner look.",
-      "body": "TechPowerUp reports that Gigabyte teased its upcoming Z990 Stealth Duo X Ice motherboard on X ahead of CES 2027. Designed for Intel's next-generation Nova Lake-S processors (LGA 1954 socket), the white board tucks major plugs like the 24-pin power connector, USB-C header, and lighting headers onto the back so cables stay hidden behind the tray. It features two DDR5 slots, two full-length PCIe slots, and a small CQDIMM logo hinting at future high-capacity memory support. Keep in mind that rear-connector boards need a compatible PC case. Gigabyte plans to share full specs and pricing on January 5.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027",
-      "image": "https://www.techpowerup.com/img/wqWv1Q8WC5ZQCd9q.jpg",
-      "imageAlt": "Gigabyte Z990 Stealth Duo X Ice white rear-connector motherboard"
-    },
-    {
-      "id": "2026-12-25-deal-msi-mag-a650bn-psu",
-      "date": "2026-12-25",
-      "kind": "deal",
-      "title": "MSI MAG A650BN 650W power supply is $59.99 at Amazon",
-      "summary": "Save 14% off the $69.99 list price on an 80+ Bronze PSU sold directly by Amazon.",
-      "body": "Amazon has the MSI MAG A650BN PCIE5 III 650W non-modular power supply (80+ Bronze) in stock and sold by Amazon.com for $59.99—14% off its $69.99 list price. It's a straightforward budget-friendly power supply for entry and mid-range gaming PCs. Prices and stock change often, so double-check the seller and price before ordering. Custom PC Building does not sell individual parts; this link is just to help you plan your parts list.",
-      "sourceName": "Amazon",
-      "sourceUrl": "https://www.amazon.com/dp/B0G3CNY2VW",
-      "image": "https://m.media-amazon.com/images/I/61awxLWcxNL._AC_SL1024_.jpg",
-      "imageAlt": "MSI MAG A650BN 650W power supply"
-    },
-    {
-      "id": "2026-12-25-deal-ryzen-7-7800x3d",
-      "date": "2026-12-25",
-      "kind": "deal",
-      "title": "AMD Ryzen 7 7800X3D processor is $329.79 at Amazon",
-      "summary": "In stock and shipped by Amazon—well below B&H's $449 sale price today.",
-      "body": "Amazon has the AMD Ryzen 7 7800X3D (8 cores, 16 threads, AM5 socket, cooler not included) in stock and sold directly by Amazon.com for $329.79. That's $119.21 less than B&H Photo's $449.00 sale price today. If you live near a Micro Center and prefer in-store pickup, it's also listed at $309.99 there (save $140 off $449.99). Prices and stock change often, so double-check the page before ordering. Custom PC Building does not sell individual parts; links point to where you can buy them.",
-      "sourceName": "Amazon",
-      "sourceUrl": "https://www.amazon.com/dp/B0BTZB7F88",
-      "image": "https://m.media-amazon.com/images/I/51HqC0rU9HL._AC_SL1500_.jpg",
-      "imageAlt": "AMD Ryzen 7 7800X3D desktop processor"
-    },
-    {
-      "id": "2026-12-25-tip-monitor-cable-gpu",
-      "date": "2026-12-25",
-      "kind": "tip",
-      "title": "Plug your monitor into the graphics card, not the motherboard",
-      "summary": "A common first-boot mistake that can leave games running much slower than expected.",
-      "body": "When you plug in a new gaming PC, look near the bottom half of the back panel for the horizontal row of HDMI and DisplayPort slots—that's your graphics card. Plugging your monitor into the ports up higher near the USB plugs connects to the CPU's basic built-in graphics instead, which means either no picture at all or noticeably slower gaming performance. If your screen looks blank on first boot, check which slot the cable is in before anything else."
     }
   ]
 }

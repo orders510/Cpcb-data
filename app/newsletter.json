@@ -2,9 +2,85 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-28T12:54:17.805Z"
+    "generatedAt": "2026-12-29T12:58:18.126Z"
   },
   "items": [
+    {
+      "id": "2026-12-29-pc-makers-excess-inventory",
+      "date": "2026-12-29",
+      "kind": "news",
+      "title": "Major PC makers are sitting on a growing stock of computers",
+      "summary": "Asus, Acer, and MSI stocked up to avoid shortages, while high prices kept many shoppers away.",
+      "body": "According to TrendForce, the combined inventories of these three companies are nearly 140% higher than a year ago. Memory, storage, and graphics card costs have made new computers expensive, and many buyers are choosing to wait. The companies have already cut back on SSD orders, and TrendForce expects PC makers to look for simpler components to keep 2027 models more affordable.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs",
+      "image": "https://cdn.mos.cms.futurecdn.net/QvuzD2prAwEvyhMWMr7uGk-1920-80.jpg",
+      "imageAlt": "Asus V500 Mini Tower desktop computer"
+    },
+    {
+      "id": "2026-12-29-tokyo-vertical-gpu-memory",
+      "date": "2026-12-29",
+      "kind": "news",
+      "title": "Researchers arrange memory chips like books on a shelf",
+      "summary": "A University of Tokyo prototype aims to give graphics processors fast memory while using less power.",
+      "body": "The team built a working stack of 48 memory chips standing on their edges, although some chips in the prototype were dummy chips. Their analysis estimates that a stack could hold 84GB and use less than half the energy per bit transferred compared with similar high-speed memory. This is still research, so it is not something you will find in a gaming PC anytime soon.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
+      "image": "https://cdn.mos.cms.futurecdn.net/aDEAmVi3pcFRmSawYv6EWD-1920-80.jpg",
+      "imageAlt": "University of Tokyo research on stacked memory chips"
+    },
+    {
+      "id": "2026-12-29-cxmt-us-memory-restrictions",
+      "date": "2026-12-29",
+      "kind": "news",
+      "title": "US eases one restriction on a major Chinese memory maker",
+      "summary": "The change could open more channels for CXMT memory chips, but cheaper RAM is not expected right away.",
+      "body": "The US Department of Defense removed ChangXin Memory Technologies, or CXMT, from a list used to limit what Pentagon contractors can buy. A separate federal restriction remains in place until December 2027. CXMT makes chips used in DDR5 memory. Tom's Hardware reports that any extra supply is likely to offer only limited relief, and research firm IDC expects memory prices to stay high through most of 2028.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+      "image": "https://cdn.mos.cms.futurecdn.net/mCdXyTsm8Cz4dqh4Ay597L-1920-80.jpg",
+      "imageAlt": "CXMT memory displayed at the 2026 World Manufacturing Conference"
+    },
+    {
+      "id": "2026-12-29-deal-gigabyte-rx9070xt-gaming-oc",
+      "date": "2026-12-29",
+      "kind": "deal",
+      "title": "Gigabyte Radeon RX 9070 XT GAMING OC drops to $969.99",
+      "summary": "Micro Center now lists this 16GB graphics card for $230 less than its $1,199.99 original price.",
+      "body": "This is a useful option for gaming at 1440p with high refresh rates, and it can also handle 4K. The card is 288 mm long, so make sure your case has enough room for it. Micro Center offers this price for in-store pickup only, with no shipping. Stock and prices may change. Custom PC Building does not sell individual parts; the link goes directly to the retailer.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/690004/gigabyte-amd-radeon-rx-9070-xt-gaming-overclocked-triple-fan-16gb-gddr6-pcie-50-graphics-card",
+      "image": "https://productimages.microcenter.com/0690004_799841.jpg",
+      "imageAlt": "Gigabyte GAMING OC Radeon RX 9070 XT graphics card"
+    },
+    {
+      "id": "2026-12-29-deal-samsung-990-evo-plus-4tb",
+      "date": "2026-12-29",
+      "kind": "deal",
+      "title": "Samsung 990 EVO Plus 4TB SSD listed for $699.99 at Micro Center",
+      "summary": "This roomy drive is $350 below Micro Center's $1,049.99 original price.",
+      "body": "With 4TB, you can keep a large collection of games, videos, and project files on one fast M.2 drive. It is available only through in-store pickup at Micro Center, so check availability before making the trip. The price shown is an estimate and can change without notice. Custom PC Building does not sell individual parts.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/686634/samsung-990-evo-plus-4tb-samsung-v-nand-tlc-nand-pcie-gen-4-x4-and-pcie-gen-5-x2-nvme-m2-internal-ssd",
+      "image": "https://productimages.microcenter.com/0686634_762948.jpg",
+      "imageAlt": "Samsung 990 EVO Plus 4TB M.2 solid state drive"
+    },
+    {
+      "id": "2026-12-29-tip-use-own-psu-cables",
+      "date": "2026-12-29",
+      "kind": "tip",
+      "title": "Only use the cables that came with your power supply",
+      "summary": "Modular power supply cables can look identical but have different wiring inside.",
+      "body": "If you are replacing a power supply, replace its detachable cables too. A cable from another model, even one from the same brand, may connect the wires differently and damage your components. Never force a connector into place; turn off and unplug the power supply first, and check the manual if a plug does not fit."
+    },
+    {
+      "id": "2026-12-29-shop-customer-supplied-parts",
+      "date": "2026-12-29",
+      "kind": "shop",
+      "title": "Already bought your parts? We can build with those too",
+      "summary": "Send us your list and we will confirm that everything works together before we start.",
+      "body": "Our fee for building with customer-supplied parts is $185. That includes testing the components and installing a copy of Windows 11, which comes unactivated. If you are still shopping, bring us the list early so we can catch any fit or compatibility issues before you order."
+    },
     {
       "id": "2026-12-28-asrock-ces-2027-z990-motherboards",
       "date": "2026-12-28",
@@ -148,82 +224,6 @@
       "title": "Keep the boxes and receipts until your new PC is running well",
       "summary": "Returns and warranty claims are much easier while you still have the original packaging.",
       "body": "Holiday return windows are often longer than usual, but a store may refuse a return if the box, accessories, or receipt are missing. Hold on to packaging for the processor, graphics card, and other major parts for at least the length of the return period, and save order confirmations somewhere easy to find. Once everything has been tested and you are happy with the PC, you can recycle what you no longer need."
-    },
-    {
-      "id": "2026-12-27-shop-ces-wait-or-build",
-      "date": "2026-12-27",
-      "kind": "shop",
-      "title": "Wondering whether to wait for CES announcements?",
-      "summary": "We can help you decide if buying now or waiting makes sense for your build.",
-      "body": "CES 2027 starts in early January, and many new parts are shown there before they reach stores weeks or months later. If you need a PC soon, a current build is usually the practical choice; if you can wait, we can talk through what is coming. Send us your budget and what you want the PC to do, and we will put together a parts list and go over it with you directly. Prices in the app are estimates from major retailers, and Custom PC Building does not sell individual parts."
-    },
-    {
-      "id": "2026-12-26-thermalright-lcd-sag-bracket",
-      "date": "2026-12-26",
-      "kind": "news",
-      "title": "Thermalright puts a 4.58-inch screen on a GPU anti-sag bracket",
-      "summary": "A new support stand props up heavy graphics cards while showing system stats or custom animations.",
-      "body": "The Thermalright GPU Bracket LCD 4.58 builds a 320x960 display with up to 500 nits of brightness right into the front of the stand that keeps heavy graphics cards from sagging. Using Thermalright's software over a USB connection, it can display CPU and GPU stats or cycle through images and animations. TechPowerUp reports the black version is listed at $59.90 on Newegg, with a white version also shown on Thermalright's site.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356124/thermalright-put-a-screen-on-a-gpu-anti-sag-bracket-because-why-not",
-      "image": "https://www.techpowerup.com/img/pHkA1qn9264v3ctX.jpg",
-      "imageAlt": "Thermalright GPU Bracket LCD 4.58 anti-sag bracket with built-in display"
-    },
-    {
-      "id": "2026-12-26-tcl-sqd-mini-led-monitor",
-      "date": "2026-12-26",
-      "kind": "news",
-      "title": "TCL previews its first SQD-Mini LED monitor for CES 2027",
-      "summary": "TCL is bringing its flagship TV backlight technology to desktop monitors in January.",
-      "body": "Ahead of CES 2027, TCL teased what it calls the world's first SQD-Mini LED desktop monitor. Short for Super Quantum Dot, the design uses blue LEDs paired with upgraded quantum dots and a finer color filter, which TCL says allows a wider color gamut and more precise dimming than standard designs. Size, resolution, refresh rate, and pricing haven't been shared yet, with full details expected at the January show.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january",
-      "image": "https://www.techpowerup.com/img/7UJXZI0SdqrL8cPT.jpg",
-      "imageAlt": "TCL SQD-Mini LED monitor preview for CES 2027"
-    },
-    {
-      "id": "2026-12-26-crowxis-single-slot-arc-a380",
-      "date": "2026-12-26",
-      "kind": "news",
-      "title": "Compact single-slot Intel Arc A380 card debuts in Japan",
-      "summary": "A slim 18 mm graphics card draws all its power straight from the motherboard slot.",
-      "body": "Hardware maker Crowxis announced a single-slot Intel Arc A380 6 GB graphics card aimed at tight small-form-factor PCs. It measures 18 mm thick and 146 mm long, weighs 192 g, ships with a low-profile bracket, and runs purely on PCIe slot power with one HDMI and one DisplayPort output. The card launches in Japan on December 26 around ¥47,800 (just under $300); wider availability hasn't been announced.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356109/intels-arc-a380-resurfaces-as-a-single-slot-card-for-compact-pcs",
-      "image": "https://www.techpowerup.com/img/eBdqXotL53bularB.jpg",
-      "imageAlt": "Crowxis single-slot low-profile Intel Arc A380 6 GB graphics card"
-    },
-    {
-      "id": "2026-12-26-deal-samsung-990-evo-plus-2tb",
-      "date": "2026-12-26",
-      "kind": "deal",
-      "title": "Samsung 990 EVO Plus 2TB SSD is $379.99 at B&H",
-      "summary": "Save $169.01 off B&H's regular $549.00 price with free delivery.",
-      "body": "B&H Photo has the Samsung 990 EVO Plus 2TB M.2 2280 NVMe SSD (PCIe 5.0 x2 / 4.0 x4) in stock for $379.99 during its Holiday Savings sale, down from $549.00. Free delivery is included, though B&H notes limited supply at this price. Remember this is an estimate from a major retailer—Custom PC Building does not sell individual parts.",
-      "sourceName": "B&H Photo",
-      "sourceUrl": "https://www.bhphotovideo.com/c/product/1855150-REG/samsung_mz_v9s2t0b_am_2tb_990_evo_plus.html",
-      "image": "https://orders510.github.io/Cpcb-data/app/images/ssd-2tb.webp",
-      "imageAlt": "Samsung 990 EVO Plus 2TB M.2 NVMe SSD"
-    },
-    {
-      "id": "2026-12-26-deal-bequiet-pure-power-13m-1000w",
-      "date": "2026-12-26",
-      "kind": "deal",
-      "title": "be quiet! Pure Power 13 M 1000W PSU is $139.99 at Micro Center",
-      "summary": "Save $40 off the $179.99 regular price, with shipping available.",
-      "body": "Micro Center has the be quiet! Pure Power 13 M 1000W 80+ Gold fully modular power supply (ATX 3.1 compatible) for $139.99, down $40.00 from its regular $179.99 price. Shipping is available directly from Micro Center (usually ships in 5–7 business days). Prices are estimates and can change; Custom PC Building does not sell individual parts.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/700542/be-quiet-pure-power-13-m-1000-watt-80-plus-gold-atx-fully-modular-power-supply-atx-31-compatible",
-      "image": "https://orders510.github.io/Cpcb-data/app/images/psu-bequiet-pp13m-1000.webp",
-      "imageAlt": "be quiet! Pure Power 13 M 1000W modular power supply"
-    },
-    {
-      "id": "2026-12-26-tip-enable-expo-xmp",
-      "date": "2026-12-26",
-      "kind": "tip",
-      "title": "Turn on EXPO or XMP so your memory runs at full speed",
-      "summary": "New RAM often runs slower than its box rating until one motherboard setting is enabled.",
-      "body": "When you install DDR4 or DDR5 memory, most motherboards start it at a safe default speed that can be well below what you paid for. Inside the motherboard BIOS, enabling EXPO (for AMD) or XMP (for Intel) loads the rated speed and timings your kit was designed for—usually a quick one-click toggle. If you have Custom PC Building assemble your PC, we configure and test that setting before you pick it up."
     }
   ]
 }

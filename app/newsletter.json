@@ -2,9 +2,85 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-29T12:58:18.126Z"
+    "generatedAt": "2026-12-30T12:48:42.983Z"
   },
   "items": [
+    {
+      "id": "2026-12-30-trendforce-1q27-memory-outlook",
+      "date": "2026-12-30",
+      "kind": "news",
+      "title": "Flash storage chips may get cheaper early next year",
+      "summary": "TrendForce expects wholesale prices for the chips inside SSDs to fall in the first quarter of 2027.",
+      "body": "The research firm forecasts a drop of 3% to 8% from the previous quarter for NAND flash, the type of memory used in SSDs, as weaker demand leaves suppliers with extra supply. It still expects conventional DRAM, used for a computer's main memory, to rise 3% to 8%, though memory sold specifically for PCs should increase only slightly. These forecasts concern prices between manufacturers and their customers, so retail prices may not change by the same amounts.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356252/dram-contract-price-increases-to-moderate-in-1q27-nand-flash-prices-turn-downward-amid-tighter-u-s-export-controls-and-weak-consumer-demand",
+      "image": "https://www.techpowerup.com/img/Cv7MLLKjrnWnNqFU.jpg",
+      "imageAlt": "Illustration accompanying TrendForce's forecast for memory and flash storage prices"
+    },
+    {
+      "id": "2026-12-30-gigabyte-triple-mode-aorus-oled",
+      "date": "2026-12-30",
+      "kind": "news",
+      "title": "Gigabyte previews monitors that trade sharpness for speed",
+      "summary": "Ahead of CES 2027, Gigabyte has revealed seven monitors, five of which offer more than one display mode.",
+      "body": "The top model, the 31.5-inch AORUS FO32U36MP OLED, can run at 4K and 360Hz, or switch to lower resolutions for refresh rates as high as 680Hz. A higher refresh rate makes fast movement look smoother. The new monitors could arrive as early as the first quarter of 2027, but Gigabyte has not confirmed a release date.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356247/gigabyte-reveals-triple-mode-aorus-oled-monitors-ahead-of-ces-2027",
+      "image": "https://www.techpowerup.com/img/0uBfv8MDPYdHlfon.jpg",
+      "imageAlt": "Gigabyte monitor lineup previewed ahead of CES 2027"
+    },
+    {
+      "id": "2026-12-30-rebios-legacy-operating-systems",
+      "date": "2026-12-30",
+      "kind": "news",
+      "title": "Free tool brings older operating systems to modern PCs",
+      "summary": "ReBIOS lets computers that only support modern UEFI startup run older systems such as Windows 98 and Windows XP.",
+      "body": "Modern motherboards dropped the legacy BIOS startup method that many old operating systems rely on. ReBIOS restores that option by running a lightweight compatibility layer, without requiring a different BIOS to be installed on the motherboard. It is an open-source project mainly useful to hobbyists who want to revisit classic software and games.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems",
+      "image": "https://cdn.mos.cms.futurecdn.net/7bFRcVAJk4m7vXKrpMPRHY-2560-80.jpg",
+      "imageAlt": "Computer BIOS"
+    },
+    {
+      "id": "2026-12-30-deal-samsung-990pro-2tb",
+      "date": "2026-12-30",
+      "kind": "deal",
+      "title": "Samsung 990 PRO 2TB without a heatsink is $389.99 at B&H",
+      "summary": "B&H lists $230 in holiday savings on this PCIe 4.0 SSD, compared with its $619.99 reference price.",
+      "body": "This is the version without an attached heatsink, which can be a good match for a motherboard that already has its own M.2 drive cover. B&H showed the drive in stock with free delivery when we checked. The same capacity with a heatsink is a separate listing, so check which version you are ordering. Prices can change, and this link goes directly to the retailer.",
+      "sourceName": "B&H Photo",
+      "sourceUrl": "https://www.bhphotovideo.com/c/product/1726548-REG/samsung_mz_v9p2t0b_am_2tb_990_pro_pcie.html",
+      "image": "https://productimages.microcenter.com/0660429_516120.jpg",
+      "imageAlt": "Samsung 990 PRO 2TB M.2 SSD"
+    },
+    {
+      "id": "2026-12-30-deal-corsair-rm750e",
+      "date": "2026-12-30",
+      "kind": "deal",
+      "title": "Corsair RM750e 750W power supply ships for $89.99 from Micro Center",
+      "summary": "Micro Center has marked $25 off its original $114.99 price for this fully modular power supply.",
+      "body": "With a fully modular design, you connect only the cables your build needs, leaving fewer wires inside the case. The unit carries a Cybenetics Gold rating and supports the ATX 3.1 standard. Micro Center offers shipping for this model and says it usually ships within five to seven business days.",
+      "sourceName": "Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/689528/corsair-rme-series-rm750e-750-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
+      "image": "https://productimages.microcenter.com/0689528_790600.jpg",
+      "imageAlt": "Corsair RM750e 750W fully modular power supply"
+    },
+    {
+      "id": "2026-12-30-tip-set-monitor-refresh-rate",
+      "date": "2026-12-30",
+      "kind": "tip",
+      "title": "Make sure Windows is using your monitor's fastest refresh rate",
+      "summary": "A new high-refresh monitor may start out at a lower setting, even when you paid for smoother motion.",
+      "body": "In Windows 11, open Settings, then System, Display, and Advanced display. Select your monitor and choose the highest refresh rate available for the resolution you use. If the rate printed on the box is missing, try a different display cable or port, since some older cables and connections cannot carry the full signal."
+    },
+    {
+      "id": "2026-12-30-shop-move-files-before-delivery",
+      "date": "2026-12-30",
+      "kind": "shop",
+      "title": "Moving to a new PC? Tell us what you want to bring along",
+      "summary": "A short conversation before your build helps you decide how much storage you need for existing files and games.",
+      "body": "Before we settle on your parts list, let us know roughly how many photos, videos, documents, and games you have on your current computer. Keep a separate backup of anything important while you move your data. You can reach Custom PC Building at orders@custompcbuilding.com or (913) 730-5532."
+    },
     {
       "id": "2026-12-29-pc-makers-excess-inventory",
       "date": "2026-12-29",
@@ -148,82 +224,6 @@
       "title": "Clean the dust filters so your PC can stay cool",
       "summary": "A clogged filter makes fans work harder and can raise temperatures over time.",
       "body": "Most cases have removable dust filters on the front, top, or bottom. When those filters fill up, less air gets through, so the fans spin faster and the parts inside can run warmer. Every month or two, power the PC off, slide the filters out, and rinse or brush them clean. Let them dry fully before putting them back. If your case sits on carpet, check the bottom filter more often."
-    },
-    {
-      "id": "2026-12-28-shop-parts-list-review",
-      "date": "2026-12-28",
-      "kind": "shop",
-      "title": "Want a second look at a parts list before you buy?",
-      "summary": "Send the list you are considering, and we will check fit and talk it through with you.",
-      "body": "If you have picked parts yourself, or you are comparing a few options, send the list through the app and we will review compatibility and talk through it with you directly. We build from your budget and go over the parts list with every customer. Prices in the app are estimates from major retailers, and Custom PC Building does not sell individual parts. The Contact tab has our build fees and how to reach us."
-    },
-    {
-      "id": "2026-12-27-samsung-display-1100hz-qd-oled",
-      "date": "2026-12-27",
-      "kind": "news",
-      "title": "Samsung Display plans a 1,100Hz QD-OLED gaming monitor panel for CES 2027",
-      "summary": "A 27-inch panel could switch between 600Hz and 1,100Hz, well above today's 720Hz OLED ceiling.",
-      "body": "Samsung Display says it will show a 27-inch QD-OLED monitor panel at CES 2027 that uses Dual Mode: 600Hz at the higher resolution, or up to 1,100Hz in a high-refresh mode. TechPowerUp notes the fastest OLED monitors today top out at 720Hz. The same CES lineup includes a 31.5-inch 4K panel with three resolution and refresh-rate combinations, plus a 31.5-inch 5K model aimed at a launch in the second half of 2027. These are panels for upcoming monitors, not products you can buy yet.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
-      "image": "https://www.techpowerup.com/img/HT7U4k16N4YatRnr.jpg",
-      "imageAlt": "Samsung Display QD-OLED monitor panel announcement image"
-    },
-    {
-      "id": "2026-12-27-moore-threads-lushan-gpu-teaser",
-      "date": "2026-12-27",
-      "kind": "news",
-      "title": "Moore Threads teases a new gaming graphics card ahead of its December 29 event",
-      "summary": "The Chinese GPU maker claims big ray-tracing gains and as much as 64GB of video memory.",
-      "body": "Moore Threads says it will unveil its next desktop graphics card, codenamed Lushan, at its developer conference in Beijing on December 29-30. Compared with its older MTT S80 card, the company claims about 15 times the traditional game rendering performance, about 50 times the ray tracing, and about 64 times the AI performance. TechPowerUp reports the card is expected to carry around 64GB of VRAM, though full specifications have not been released. Treat the performance claims as the company's own until independent reviews appear.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
-      "image": "https://www.techpowerup.com/img/5BF6hOz1AZnxCm1B.jpg",
-      "imageAlt": "Moore Threads graphics card teaser image"
-    },
-    {
-      "id": "2026-12-27-adata-ces-2027-pcie6-ssd",
-      "date": "2026-12-27",
-      "kind": "news",
-      "title": "ADATA will show a PCIe Gen 6 enterprise SSD at CES 2027",
-      "summary": "The memory and storage maker says the new drive is more than twice as fast overall as PCIe Gen 5 SSDs.",
-      "body": "ADATA plans to exhibit at CES 2027 in Las Vegas from January 6 to 9, together with its enterprise brand TRUSTA and its gaming brand XPG. TRUSTA will debut a PCIe Gen 6 enterprise SSD rated for sequential reads up to 28,500 MB/s and writes up to 26,500 MB/s, which ADATA says is more than twice the overall performance of PCIe Gen 5 SSDs. It will also show a liquid-cooling-ready enterprise SSD and DDR5 server memory rated up to 8,000 MT/s. These are data-center products, but the same storage generations usually reach desktop PCs later.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356127/adata-showcases-ai-innovations-at-ces-2027",
-      "image": "https://www.techpowerup.com/img/OUKkvH6qnGjCoYSz.jpg",
-      "imageAlt": "ADATA CES 2027 showcase image"
-    },
-    {
-      "id": "2026-12-27-deal-corsair-rm1000x",
-      "date": "2026-12-27",
-      "kind": "deal",
-      "title": "Corsair RM1000x 1000W power supply is $159.99 at Micro Center",
-      "summary": "Save $50 off the $209.99 regular price, and Micro Center can ship it.",
-      "body": "Micro Center lists the Corsair RM1000x 1000W fully modular power supply (Cybenetics Gold, ATX 3.1 compatible) at $159.99, which is $50.00 below its $209.99 regular price. The page shows shipping is available, usually within 5-7 business days. A 1000W supply gives headroom for high-end graphics cards. Prices and stock can change, so check the page before you order. Custom PC Building does not sell individual parts; this link only shows where you can buy it.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/686842/corsair-rm1000x-1000-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
-      "image": "https://productimages.microcenter.com/0686842_769588.jpg",
-      "imageAlt": "Corsair RM1000x 1000W modular power supply"
-    },
-    {
-      "id": "2026-12-27-deal-ryzen-9-9900x3d",
-      "date": "2026-12-27",
-      "kind": "deal",
-      "title": "AMD Ryzen 9 9900X3D processor is $399.99 at Micro Center",
-      "summary": "Save $200 off the $599.99 regular price, for in-store pickup only.",
-      "body": "Micro Center has the AMD Ryzen 9 9900X3D (12 cores, 24 threads, AM5 socket, cooler not included) at $399.99, down $200.00 from its $599.99 regular price. This listing is available for in-store pickup only, so shipping is not offered. It is a strong choice if you game and also do heavy multitasking or content work. Prices and stock can change, so check the page before you go. Custom PC Building does not sell individual parts; this link only shows where you can buy it.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/691350/amd-ryzen-9-9900x3d-granite-ridge-am5-440ghz-12-core-boxed-processor-heatsink-not-included",
-      "image": "https://productimages.microcenter.com/0691350_815951.jpg",
-      "imageAlt": "AMD Ryzen 9 9900X3D processor retail box"
-    },
-    {
-      "id": "2026-12-27-tip-keep-receipts-and-boxes",
-      "date": "2026-12-27",
-      "kind": "tip",
-      "title": "Keep the boxes and receipts until your new PC is running well",
-      "summary": "Returns and warranty claims are much easier while you still have the original packaging.",
-      "body": "Holiday return windows are often longer than usual, but a store may refuse a return if the box, accessories, or receipt are missing. Hold on to packaging for the processor, graphics card, and other major parts for at least the length of the return period, and save order confirmations somewhere easy to find. Once everything has been tested and you are happy with the PC, you can recycle what you no longer need."
     }
   ]
 }

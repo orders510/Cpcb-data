@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-29T12:58:19.651Z"
+    "generatedAt": "2026-12-30T12:48:45.090Z"
   },
   "categories": [
     {
@@ -156,9 +156,9 @@
         "gaming"
       ],
       "price": {
-        "current": 329.79,
-        "previous": 335.62,
-        "lastUpdated": "2026-12-25",
+        "current": 309.99,
+        "previous": 329.79,
+        "lastUpdated": "2026-12-30",
         "history": [
           {
             "date": "2026-12-11",
@@ -187,10 +187,14 @@
           {
             "date": "2026-12-25",
             "price": 329.79
+          },
+          {
+            "date": "2026-12-30",
+            "price": 309.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/dp/B0BTZB7F88",
-        "retailer": "Amazon"
+        "retailerUrl": "https://www.microcenter.com/product/674503/amd-ryzen-7-7800x3d-raphael-am5-42ghz-8-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "socket": "AM5",
       "drawWatts": 120,
@@ -1388,9 +1392,9 @@
         "workstation"
       ],
       "price": {
-        "current": 129.99,
-        "previous": 123.99,
-        "lastUpdated": "2026-12-28",
+        "current": 123.99,
+        "previous": 129.99,
+        "lastUpdated": "2026-12-30",
         "history": [
           {
             "date": "2026-12-11",
@@ -1419,6 +1423,10 @@
           {
             "date": "2026-12-28",
             "price": 129.99
+          },
+          {
+            "date": "2026-12-30",
+            "price": 123.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1859549-REG/corsair_cp_9020285_na_rm750x_750w_cybenetics_gold.html",
@@ -2552,9 +2560,9 @@
         "everyday"
       ],
       "price": {
-        "current": 849.99,
+        "current": 859.99,
         "previous": 849.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-30",
         "history": [
           {
             "date": "2026-12-11",
@@ -2571,6 +2579,10 @@
           {
             "date": "2026-12-21",
             "price": 849.99
+          },
+          {
+            "date": "2026-12-30",
+            "price": 859.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/696363/xfx-amd-radeon-rx-9060-xt-swift-overclocked-triple-fan-16gb-gddr6-pcie-50-graphics-card",
@@ -4381,13 +4393,17 @@
         "workstation"
       ],
       "price": {
-        "current": 137.99,
+        "current": 108.99,
         "previous": 137.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-30",
         "history": [
           {
             "date": "2026-12-21",
             "price": 137.99
+          },
+          {
+            "date": "2026-12-30",
+            "price": 108.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1850030-REG/kingston_snv3s_500g_500gb_nv3_m_2_2280.html",
@@ -4557,17 +4573,21 @@
         "workstation"
       ],
       "price": {
-        "current": 349.99,
+        "current": 333.62,
         "previous": 349.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-30",
         "history": [
           {
             "date": "2026-12-21",
             "price": 349.99
+          },
+          {
+            "date": "2026-12-30",
+            "price": 333.62
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/632085/870-evo-1tb-ssd-3-bit-mlc-v-nand-sata-iii-6gb-s-25-internal-solid-state-drive",
-        "retailer": "Micro Center (in-store pickup)"
+        "retailerUrl": "https://www.bhphotovideo.com/c/product/1606520-REG/samsung_mz_77e1t0b_am_1tb_870_evo_sata.html",
+        "retailer": "B&H Photo"
       },
       "image": "images/ssd-samsung-870evo-1tb.webp",
       "capacityGb": 1000
@@ -7079,9 +7099,9 @@
         "workstation"
       ],
       "price": {
-        "current": 569.99,
-        "previous": 619.99,
-        "lastUpdated": "2026-12-27",
+        "current": 594.99,
+        "previous": 569.99,
+        "lastUpdated": "2026-12-30",
         "history": [
           {
             "date": "2026-12-21",
@@ -7090,6 +7110,10 @@
           {
             "date": "2026-12-27",
             "price": 569.99
+          },
+          {
+            "date": "2026-12-30",
+            "price": 594.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/675036/gigabyte-trx50-aero-d-amd-str5-eatx-motherboard",
@@ -7170,13 +7194,17 @@
         "workstation"
       ],
       "price": {
-        "current": 1199.99,
+        "current": 1258.99,
         "previous": 1199.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-30",
         "history": [
           {
             "date": "2026-12-21",
             "price": 1199.99
+          },
+          {
+            "date": "2026-12-30",
+            "price": 1258.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/709094/asus-w890e-sage-pro-ws-se-intel-lga-4710-2-eeb-motherboard",

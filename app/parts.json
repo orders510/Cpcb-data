@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-30T12:48:45.090Z"
+    "generatedAt": "2026-12-31T12:57:58.046Z"
   },
   "categories": [
     {
@@ -320,9 +320,9 @@
         "workstation"
       ],
       "price": {
-        "current": 244.99,
-        "previous": 239.99,
-        "lastUpdated": "2026-12-29",
+        "current": 239.99,
+        "previous": 244.99,
+        "lastUpdated": "2026-12-31",
         "history": [
           {
             "date": "2026-12-11",
@@ -343,6 +343,10 @@
           {
             "date": "2026-12-29",
             "price": 244.99
+          },
+          {
+            "date": "2026-12-31",
+            "price": 239.99
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0CGJ9STNF",
@@ -1392,9 +1396,9 @@
         "workstation"
       ],
       "price": {
-        "current": 123.99,
-        "previous": 129.99,
-        "lastUpdated": "2026-12-30",
+        "current": 129.99,
+        "previous": 123.99,
+        "lastUpdated": "2026-12-31",
         "history": [
           {
             "date": "2026-12-11",
@@ -1427,6 +1431,10 @@
           {
             "date": "2026-12-30",
             "price": 123.99
+          },
+          {
+            "date": "2026-12-31",
+            "price": 129.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1859549-REG/corsair_cp_9020285_na_rm750x_750w_cybenetics_gold.html",
@@ -1827,9 +1835,9 @@
         "everyday"
       ],
       "price": {
-        "current": 156.65,
-        "previous": 154.9,
-        "lastUpdated": "2026-12-26",
+        "current": 149.99,
+        "previous": 156.65,
+        "lastUpdated": "2026-12-31",
         "history": [
           {
             "date": "2026-12-11",
@@ -1858,10 +1866,14 @@
           {
             "date": "2026-12-26",
             "price": 156.65
+          },
+          {
+            "date": "2026-12-31",
+            "price": 149.99
           }
         ],
-        "retailerUrl": "https://www.amazon.com/dp/B0BBJDS62N",
-        "retailer": "Amazon"
+        "retailerUrl": "https://www.microcenter.com/product/674522/amd-ryzen-5-7600x-raphael-am5-47ghz-6-core-boxed-processor-heatsink-not-included",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "image": "images/cpu-r5-7600x.webp",
       "socket": "AM5",
@@ -4393,9 +4405,9 @@
         "workstation"
       ],
       "price": {
-        "current": 108.99,
-        "previous": 137.99,
-        "lastUpdated": "2026-12-30",
+        "current": 89.99,
+        "previous": 108.99,
+        "lastUpdated": "2026-12-31",
         "history": [
           {
             "date": "2026-12-21",
@@ -4404,6 +4416,10 @@
           {
             "date": "2026-12-30",
             "price": 108.99
+          },
+          {
+            "date": "2026-12-31",
+            "price": 89.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1850030-REG/kingston_snv3s_500g_500gb_nv3_m_2_2280.html",
@@ -6149,9 +6165,9 @@
         "gaming"
       ],
       "price": {
-        "current": 269.99,
+        "current": 229.99,
         "previous": 269.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2026-12-31",
         "history": [
           {
             "date": "2026-12-11",
@@ -6164,6 +6180,10 @@
           {
             "date": "2026-12-21",
             "price": 269.99
+          },
+          {
+            "date": "2026-12-31",
+            "price": 229.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-37ghz-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",

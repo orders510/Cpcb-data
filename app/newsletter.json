@@ -2,9 +2,97 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-30T12:48:42.983Z"
+    "generatedAt": "2026-12-31T12:57:59.720Z"
   },
   "items": [
+    {
+      "id": "2026-12-31-pcgamer-hardware-awards",
+      "date": "2026-12-31",
+      "kind": "news",
+      "title": "PC Gamer names its favorite computer hardware of 2026",
+      "summary": "PC Gamer chose Intel's Core Ultra 7 270K Plus as its best gaming processor and AMD's Radeon RX 9070 GRE as its best graphics card of the year.",
+      "body": "The year-end list also picked the Alienware AW3426DW as the best gaming monitor and the Corsair Air 5400 as the best PC case. The publication described 2026 as a difficult year for PC gamers because memory shortages pushed prices up, while noting that buyers had strong choices in gaming monitors and peripherals.",
+      "sourceName": "PC Gamer",
+      "sourceUrl": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+      "image": "https://cdn.mos.cms.futurecdn.net/cX9d7gHsx6BYt22XpFqbMA-1920-80.png",
+      "imageAlt": "PC Gamer's 2026 Hardware of the Year award graphic"
+    },
+    {
+      "id": "2026-12-31-crucial-warranty-replacement",
+      "date": "2026-12-31",
+      "kind": "news",
+      "title": "Delayed Crucial warranty claim ends with a bigger replacement drive",
+      "summary": "After a 57-day wait, a German customer received a 4TB Crucial T710 to replace a failing 2TB Crucial MX500.",
+      "body": "Micron stopped selling to everyday consumers in December 2025 but said it would continue honoring Crucial warranties. The customer first accepted a 2TB replacement, then contacted several departments when it failed to arrive. The larger replacement arrived on December 29, and Micron is reportedly looking into why the claim was delayed.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
+      "image": "https://cdn.mos.cms.futurecdn.net/VgQKVJy7EUFsHQvkT55ffN-1500-80.png",
+      "imageAlt": "Crucial MX500 SATA solid-state drive"
+    },
+    {
+      "id": "2026-12-31-asrock-osd-pilot",
+      "date": "2026-12-31",
+      "kind": "news",
+      "title": "ASRock app puts monitor settings on your Windows desktop",
+      "summary": "ASRock released a Windows app that lets you adjust compatible monitors without using the buttons on the screen itself.",
+      "body": "OSD Pilot can change brightness, contrast, picture presets, and the selected input. It also labels connected monitors to help you tell them apart, and it provides maintenance controls for supported OLED screens. The available settings depend on the ASRock monitor you own.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356259/asrock-launches-osd-pilot-for-intuitive-monitor-control-on-windows-pcs",
+      "image": "https://www.techpowerup.com/img/7zTqjAeTwsWWYmS3.jpg",
+      "imageAlt": "Image from ASRock's announcement of its OSD Pilot monitor app"
+    },
+    {
+      "id": "2026-12-31-older-nvidia-resizable-bar",
+      "date": "2026-12-31",
+      "kind": "news",
+      "title": "Community tool unlocks a memory feature on older Nvidia cards",
+      "summary": "A free, unofficial tool gives Nvidia's RTX 20-series and GTX 16-series graphics cards access to Resizable BAR, which can improve performance in some games.",
+      "body": "Resizable BAR lets the processor access the graphics card's memory more freely. The tool runs before the operating system starts and does not rewrite the card's firmware, but it must run again after every restart. Its developer cautions that results vary by game, and some games may run slightly slower, so it is best left to people comfortable changing startup settings.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+      "image": "https://cdn.mos.cms.futurecdn.net/zm66r2J6cQ7AFz72kNXjwA-2560-80.jpg",
+      "imageAlt": "Nvidia GeForce RTX 2080 Super graphics card"
+    },
+    {
+      "id": "2026-12-31-deal-intel-270k-plus",
+      "date": "2026-12-31",
+      "kind": "deal",
+      "title": "Intel Core Ultra 7 270K Plus is $229.99 at Micro Center",
+      "summary": "Micro Center lists this 24-core Intel processor for $229.99, down from the $349.99 original price shown on its page.",
+      "body": "The $229.99 price applies when buying one processor, and Micro Center offers this item for in-store pickup only. This processor uses the LGA 1851 socket, so check that your motherboard has the same socket. Confirm availability with the store before you make the trip.",
+      "sourceName": "Micro Center (in-store pickup)",
+      "sourceUrl": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-37ghz-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/cpu-cu7-270kplus.webp",
+      "imageAlt": "Intel Core Ultra 7 270K Plus desktop processor"
+    },
+    {
+      "id": "2026-12-31-deal-kingston-nv3-500gb",
+      "date": "2026-12-31",
+      "kind": "deal",
+      "title": "Kingston NV3 500GB SSD drops to $89.99 at B&H",
+      "summary": "B&H Photo has the new Kingston NV3 500GB SSD in OEM packaging in stock for $89.99.",
+      "body": "That is $19 less than the $108.99 listed here yesterday. The drive is a PCIe 4.0 M.2 model with enough room for Windows and a modest collection of apps or games. B&H notes that shipping charges apply.",
+      "sourceName": "B&H Photo",
+      "sourceUrl": "https://www.bhphotovideo.com/c/product/1850030-REG/kingston_snv3s_500g_500gb_nv3_m_2_2280.html",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/ssd-kingston-nv3-500gb.webp",
+      "imageAlt": "Kingston 500GB NV3 M.2 solid-state drive"
+    },
+    {
+      "id": "2026-12-31-tip-keep-system-drive-free",
+      "date": "2026-12-31",
+      "kind": "tip",
+      "title": "Leave some empty space on your Windows drive",
+      "summary": "Windows needs free storage to download updates and create temporary files, so avoid filling your main drive completely.",
+      "body": "In Windows 11, go to Settings, then System, then Storage to see what is taking up space. You can remove files you no longer need or uninstall games you have finished. Storage Sense, on the same page, can automatically clear certain temporary files; review its settings first if you want to control what it deletes."
+    },
+    {
+      "id": "2026-12-31-shop-learn-new-pc-basics",
+      "date": "2026-12-31",
+      "kind": "shop",
+      "title": "Tell us if this will be your first gaming PC",
+      "summary": "Knowing how familiar you are with desktop computers helps us explain your parts list in a way that makes sense to you.",
+      "body": "Before we finalize a build, feel free to ask what each part does or which pieces affect the games and programs you use. We talk through the parts list directly with every customer. Custom PC Building builds complete computers and does not sell individual parts."
+    },
     {
       "id": "2026-12-30-trendforce-1q27-memory-outlook",
       "date": "2026-12-30",
@@ -140,90 +228,6 @@
       "sourceUrl": "https://www.microcenter.com/product/686634/samsung-990-evo-plus-4tb-samsung-v-nand-tlc-nand-pcie-gen-4-x4-and-pcie-gen-5-x2-nvme-m2-internal-ssd",
       "image": "https://productimages.microcenter.com/0686634_762948.jpg",
       "imageAlt": "Samsung 990 EVO Plus 4TB M.2 solid state drive"
-    },
-    {
-      "id": "2026-12-29-tip-use-own-psu-cables",
-      "date": "2026-12-29",
-      "kind": "tip",
-      "title": "Only use the cables that came with your power supply",
-      "summary": "Modular power supply cables can look identical but have different wiring inside.",
-      "body": "If you are replacing a power supply, replace its detachable cables too. A cable from another model, even one from the same brand, may connect the wires differently and damage your components. Never force a connector into place; turn off and unplug the power supply first, and check the manual if a plug does not fit."
-    },
-    {
-      "id": "2026-12-29-shop-customer-supplied-parts",
-      "date": "2026-12-29",
-      "kind": "shop",
-      "title": "Already bought your parts? We can build with those too",
-      "summary": "Send us your list and we will confirm that everything works together before we start.",
-      "body": "Our fee for building with customer-supplied parts is $185. That includes testing the components and installing a copy of Windows 11, which comes unactivated. If you are still shopping, bring us the list early so we can catch any fit or compatibility issues before you order."
-    },
-    {
-      "id": "2026-12-28-asrock-ces-2027-z990-motherboards",
-      "date": "2026-12-28",
-      "kind": "news",
-      "title": "ASRock will show its first Intel Z990 motherboards at CES 2027",
-      "summary": "The lineup runs from flagship Taichi boards to a smaller Mini-ITX model, plus new coolers, monitors, and power supplies.",
-      "body": "ASRock says it will highlight a new generation of motherboards at CES 2027, including its first Intel Z990 boards. The Taichi family includes an overclocking model, a creator model, and white and Lite versions. Gaming boards such as the Z990 Nova WiFi place most of the fast M.2 slots above the graphics card for better cooling, and the Z990I Wi-Fi is the compact Mini-ITX option. ASRock also plans to show Taichi liquid coolers, a 32-inch 4K 240Hz monitor that can switch to 480Hz at 1080p, and high-wattage power supplies. These are show products for now, not items you can order yet.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356186/asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027",
-      "image": "https://www.techpowerup.com/img/xAxIHz233Kz0JbiB.jpg",
-      "imageAlt": "ASRock CES 2027 motherboard and PC hardware announcement image"
-    },
-    {
-      "id": "2026-12-28-asus-ces-next-gen-gpu-wording",
-      "date": "2026-12-28",
-      "kind": "news",
-      "title": "Asus drops 'next-generation graphics cards' from its CES 2027 event teaser",
-      "summary": "The January 5 ROG event now promises innovative graphics card and power solutions, which lowers expectations for brand-new GPUs.",
-      "body": "Tom's Hardware reports that Asus changed the wording of its CES 2027 Republic of Gamers event announcement. A December 14 press release had said the lineup would feature next-generation graphics cards and power solutions. It now says innovative graphics card and power solutions instead. Asus still plans to introduce new graphics boards on January 5, but the new wording does not promise a new GPU generation. Reports cited by Tom's Hardware put AMD's next discrete gaming GPUs in the second half of 2027 and Nvidia's next generation possibly in 2028, though neither company has announced a schedule.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
-      "image": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-2560-80.jpg",
-      "imageAlt": "Graphics card image used with Tom's Hardware story about Asus CES 2027 plans"
-    },
-    {
-      "id": "2026-12-28-intel-core-ultra-9-4970k-listing",
-      "date": "2026-12-28",
-      "kind": "news",
-      "title": "Intel's upcoming Core Ultra 9 4970K appeared on a UK retailer listing",
-      "summary": "Screenshots showed the 28-core chip at about £558, ahead of an expected launch in early 2027.",
-      "body": "TechPowerUp reports that the Intel Core Ultra 9 4970K and Core Ultra 7 4870K briefly appeared on the UK retailer LambdaTek, ahead of an expected launch in the first quarter of 2027. Screenshots shared online listed the Core Ultra 9 at £557.99 and the Core Ultra 7 at £399.94. The listings no longer appear to be public, and those prices may not be the official launch prices. Treat this as an early retail sighting, not a confirmed US price.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356180/intel-core-ultra-9-4970k-bfc-shows-up-at-uk-retailer-with-gbp-558-price-tag",
-      "image": "https://www.techpowerup.com/img/4kLE5XG6BSpMcNGY.jpg",
-      "imageAlt": "Intel Core Ultra 9 processor listing image"
-    },
-    {
-      "id": "2026-12-28-deal-gskill-trident-z5-neo-rgb-32gb",
-      "date": "2026-12-28",
-      "kind": "deal",
-      "title": "G.Skill Trident Z5 Neo RGB 32GB DDR5-6000 memory is $529.99 at Micro Center",
-      "summary": "Save $470 off the $999.99 regular price. This kit is for in-store pickup only.",
-      "body": "Micro Center lists the G.Skill Trident Z5 Neo RGB 32GB kit (2 x 16GB, DDR5-6000, CL30) at $529.99, which is $470.00 below its $999.99 regular price. The page says the kit is available for in-store pickup only, and shipping is not offered. It is a popular match for AMD AM5 gaming builds that want fast memory with RGB lighting. Prices and stock can change, so check the page before you go. Custom PC Building does not sell individual parts; this link only shows where you can buy it.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/653734/gskill-trident-z5-neo-rgb-series-32gb-(2-x-16gb",
-      "image": "https://productimages.microcenter.com/0653734_440750.jpg",
-      "imageAlt": "G.Skill Trident Z5 Neo RGB DDR5 memory kit"
-    },
-    {
-      "id": "2026-12-28-deal-samsung-9100-pro-2tb",
-      "date": "2026-12-28",
-      "kind": "deal",
-      "title": "Samsung 9100 PRO 2TB SSD is $399.99 at Micro Center",
-      "summary": "Save $500 off the $899.99 regular price on this PCIe Gen 5 drive, for in-store pickup only.",
-      "body": "Micro Center has the Samsung 9100 PRO 2TB NVMe SSD at $399.99, down $500.00 from its $899.99 regular price. The listing is available for in-store pickup only, so shipping is not offered. A 2TB Gen 5 drive gives plenty of room for games and project files if your motherboard supports that slot speed. Prices and stock can change, so check the page before you go. Custom PC Building does not sell individual parts; this link only shows where you can buy it.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/691300/samsung-9100-pro-2tb-samsung-v-nand-tlc-nand-(v8",
-      "image": "https://productimages.microcenter.com/0691300_815258.jpg",
-      "imageAlt": "Samsung 9100 PRO 2TB NVMe SSD"
-    },
-    {
-      "id": "2026-12-28-tip-clean-dust-filters",
-      "date": "2026-12-28",
-      "kind": "tip",
-      "title": "Clean the dust filters so your PC can stay cool",
-      "summary": "A clogged filter makes fans work harder and can raise temperatures over time.",
-      "body": "Most cases have removable dust filters on the front, top, or bottom. When those filters fill up, less air gets through, so the fans spin faster and the parts inside can run warmer. Every month or two, power the PC off, slide the filters out, and rinse or brush them clean. Let them dry fully before putting them back. If your case sits on carpet, check the bottom filter more often."
     }
   ]
 }

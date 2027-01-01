@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-31T12:57:58.046Z"
+    "generatedAt": "2027-01-01T13:06:30.171Z"
   },
   "categories": [
     {
@@ -420,9 +420,9 @@
         "everyday"
       ],
       "price": {
-        "current": 149.99,
-        "previous": 159.99,
-        "lastUpdated": "2026-12-23",
+        "current": 154.99,
+        "previous": 149.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -447,6 +447,10 @@
           {
             "date": "2026-12-23",
             "price": 149.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 154.99
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B0BHCCNSRH",
@@ -517,9 +521,9 @@
         "streaming"
       ],
       "price": {
-        "current": 249.99,
-        "previous": 248.99,
-        "lastUpdated": "2026-12-21",
+        "current": 259.99,
+        "previous": 249.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -544,6 +548,10 @@
           {
             "date": "2026-12-21",
             "price": 249.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 259.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/685520/gigabyte-x870-aorus-elite-wifi7-amd-am5-atx-motherboard",
@@ -1044,9 +1052,9 @@
         "workstation"
       ],
       "price": {
-        "current": 379.99,
+        "current": 329.99,
         "previous": 379.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -1071,10 +1079,14 @@
           {
             "date": "2026-12-21",
             "price": 379.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 329.99
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1855150-REG/samsung_mz_v9s2t0b_am_2tb_990_evo_plus.html",
-        "retailer": "B&H Photo"
+        "retailerUrl": "https://www.microcenter.com/product/686633/990_evo_plus_2tb_samsung_v_nand_tlc_nand_pcie_gen_4_x4_and_pcie_gen_5_x2_nvme_m2_internal_ssd",
+        "retailer": "Micro Center (in-store pickup)"
       },
       "capacityGb": 2000,
       "image": "images/ssd-2tb.webp"
@@ -1542,9 +1554,9 @@
         "everyday"
       ],
       "price": {
-        "current": 74.99,
-        "previous": 99.99,
-        "lastUpdated": "2026-12-21",
+        "current": 87.98,
+        "previous": 74.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -1569,10 +1581,14 @@
           {
             "date": "2026-12-21",
             "price": 74.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 87.98
           }
         ],
-        "retailerUrl": "https://www.bhphotovideo.com/c/product/1720373-REG/fractal_design_fd_c_por1m_06_pop_mini_air_rgb.html",
-        "retailer": "B&H Photo"
+        "retailerUrl": "https://www.amazon.com/dp/B08T1XD4V2",
+        "retailer": "Amazon"
       },
       "supportedFormFactors": [
         "ITX",
@@ -1596,9 +1612,9 @@
         "workstation"
       ],
       "price": {
-        "current": 74.99,
-        "previous": 104.99,
-        "lastUpdated": "2026-12-24",
+        "current": 104.99,
+        "previous": 74.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -1627,6 +1643,10 @@
           {
             "date": "2026-12-24",
             "price": 74.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 104.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/665996/fractal-design-pop-air-rgb-tempered-glass-atx-mid-tower-computer-case-black",
@@ -1655,9 +1675,9 @@
         "workstation"
       ],
       "price": {
-        "current": 115.99,
-        "previous": 154.99,
-        "lastUpdated": "2026-12-21",
+        "current": 154.99,
+        "previous": 115.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -1682,6 +1702,10 @@
           {
             "date": "2026-12-21",
             "price": 115.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 154.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1752177-REG/fractal_design_fd_c_nor1c_02_north_mid_tower_atx_case.html",
@@ -2815,9 +2839,9 @@
         "everyday"
       ],
       "price": {
-        "current": 89.99,
+        "current": 94.99,
         "previous": 89.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -2834,6 +2858,10 @@
           {
             "date": "2026-12-21",
             "price": 89.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 94.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/668906/msi-mag-a750gl-pcie5-750-watt-80-plus-gold-atx-fully-modular-power-supply-atx-30-compatible",
@@ -2856,9 +2884,9 @@
         "everyday"
       ],
       "price": {
-        "current": 99.99,
-        "previous": 124.99,
-        "lastUpdated": "2026-12-21",
+        "current": 124.99,
+        "previous": 99.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -2867,6 +2895,10 @@
           {
             "date": "2026-12-21",
             "price": 99.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 124.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1887435-REG/corsair_cp_9020293_na_rme_series_rm850e_850w.html",
@@ -3291,9 +3323,9 @@
         "everyday"
       ],
       "price": {
-        "current": 159.99,
-        "previous": 128.99,
-        "lastUpdated": "2026-12-21",
+        "current": 189.99,
+        "previous": 159.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -3302,6 +3334,10 @@
           {
             "date": "2026-12-21",
             "price": 159.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 189.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/659715/asus-b650-a-rog-strix-gaming-wifi-amd-am5-atx-motherboard",
@@ -3360,9 +3396,9 @@
         "everyday"
       ],
       "price": {
-        "current": 229.99,
-        "previous": 225,
-        "lastUpdated": "2026-12-26",
+        "current": 242.35,
+        "previous": 229.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -3379,6 +3415,10 @@
           {
             "date": "2026-12-26",
             "price": 229.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 242.35
           }
         ],
         "retailerUrl": "https://www.amazon.com/dp/B083R826VW",
@@ -3472,9 +3512,9 @@
         "everyday"
       ],
       "price": {
-        "current": 199.99,
-        "previous": 229.99,
-        "lastUpdated": "2026-12-21",
+        "current": 229.99,
+        "previous": 199.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -3487,6 +3527,10 @@
           {
             "date": "2026-12-21",
             "price": 199.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 229.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/702394/asus-b850m-plus-tuf-gaming-wifi7-amd-am5-microatx-motherboard",
@@ -3593,9 +3637,9 @@
         "workstation"
       ],
       "price": {
-        "current": 309.99,
-        "previous": 323.99,
-        "lastUpdated": "2026-12-21",
+        "current": 339.99,
+        "previous": 309.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -3604,6 +3648,10 @@
           {
             "date": "2026-12-21",
             "price": 309.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 339.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/689379/asus-b850-i-rog-strix-gaming-wifi-amd-am5-mini-itx-motherboard",
@@ -3667,9 +3715,9 @@
         "workstation"
       ],
       "price": {
-        "current": 289.99,
-        "previous": 288.99,
-        "lastUpdated": "2026-12-21",
+        "current": 309.99,
+        "previous": 289.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -3678,6 +3726,10 @@
           {
             "date": "2026-12-21",
             "price": 289.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 309.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/685518/gigabyte-x870e-aorus-elite-wifi7-amd-am5-atx-motherboard",
@@ -3702,9 +3754,9 @@
         "everyday"
       ],
       "price": {
-        "current": 209.99,
+        "current": 179.99,
         "previous": 209.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -3721,10 +3773,14 @@
           {
             "date": "2026-12-21",
             "price": 209.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 179.99
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/685414/asrock-x870-pro-rs-wifi-amd-am5-atx-motherboard",
-        "retailer": "Micro Center (in-store pickup)"
+        "retailerUrl": "https://www.amazon.com/dp/B0DGB9VXRY",
+        "retailer": "Amazon"
       },
       "image": "images/mb-asrock-x870-pro-rs.webp",
       "socket": "AM5",
@@ -3745,9 +3801,9 @@
         "workstation"
       ],
       "price": {
-        "current": 229.99,
-        "previous": 236.99,
-        "lastUpdated": "2026-12-21",
+        "current": 249.99,
+        "previous": 229.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -3756,6 +3812,10 @@
           {
             "date": "2026-12-21",
             "price": 229.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 249.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/684480/asus-x870-plus-tuf-gaming-wifi-amd-am5-atx-motherboard",
@@ -4165,9 +4225,9 @@
         "workstation"
       ],
       "price": {
-        "current": 187,
+        "current": 249.99,
         "previous": 187,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -4176,6 +4236,10 @@
           {
             "date": "2026-12-21",
             "price": 187
+          },
+          {
+            "date": "2027-01-01",
+            "price": 249.99
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1512570-REG/crucial_ct1000bx500ssd1_1tb_bx500_sata_iii.html",
@@ -4525,13 +4589,17 @@
         "workstation"
       ],
       "price": {
-        "current": 499.99,
+        "current": 838.99,
         "previous": 499.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-21",
             "price": 499.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 838.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/705637/wd-blue-sn5100-4tb-3d-qlc-nand-pcie-gen-4-x4-nvme-m2-internal-ssd",
@@ -4649,13 +4717,17 @@
         "workstation"
       ],
       "price": {
-        "current": 999,
+        "current": 1599,
         "previous": 999,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-21",
             "price": 999
+          },
+          {
+            "date": "2027-01-01",
+            "price": 1599
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1834725-REG/transcend_ts4tmts830s_4tb_830s_sata_iii.html",
@@ -4851,9 +4923,9 @@
         "everyday"
       ],
       "price": {
-        "current": 89.99,
+        "current": 114.99,
         "previous": 89.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -4862,6 +4934,10 @@
           {
             "date": "2026-12-21",
             "price": 89.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 114.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/689528/corsair-rme-series-rm750e-750-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
@@ -4925,9 +5001,9 @@
         "everyday"
       ],
       "price": {
-        "current": 179.99,
+        "current": 234.99,
         "previous": 179.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -4944,6 +5020,10 @@
           {
             "date": "2026-12-21",
             "price": 179.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 234.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/691915/corsair-rme-series-rm1200e-1200-watt-80-plus-gold-atx-fully-modular-power-supply-atx-30-compatible",
@@ -5444,9 +5524,9 @@
         "everyday"
       ],
       "price": {
-        "current": 69.99,
+        "current": 89.99,
         "previous": 69.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-11",
@@ -5459,6 +5539,10 @@
           {
             "date": "2026-12-21",
             "price": 69.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 89.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/651914/asus-prime-ap201-microatx-mini-tower-computer-case-black",
@@ -7214,9 +7298,9 @@
         "workstation"
       ],
       "price": {
-        "current": 1258.99,
-        "previous": 1199.99,
-        "lastUpdated": "2026-12-30",
+        "current": 1299.99,
+        "previous": 1258.99,
+        "lastUpdated": "2027-01-01",
         "history": [
           {
             "date": "2026-12-21",
@@ -7225,6 +7309,10 @@
           {
             "date": "2026-12-30",
             "price": 1258.99
+          },
+          {
+            "date": "2027-01-01",
+            "price": 1299.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/709094/asus-w890e-sage-pro-ws-se-intel-lga-4710-2-eeb-motherboard",

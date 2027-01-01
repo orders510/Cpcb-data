@@ -2,9 +2,97 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2026-12-31T12:57:59.720Z"
+    "generatedAt": "2027-01-01T13:06:31.713Z"
   },
   "items": [
+    {
+      "id": "2027-01-01-copper-fanless-pc-case",
+      "date": "2027-01-01",
+      "kind": "news",
+      "title": "A 52-pound copper case cools a gaming PC with no fans",
+      "summary": "Chinese maker Chengjue is now producing a small copper PC case that relies on its own metal construction to carry heat away.",
+      "body": "The VC2300 DT-S costs around $2,100 and is available in China. In a 30-minute gaming test, a Core Ultra 7 265K processor and an RTX 5060 graphics card both stayed under 75°C. A $420 aluminum version also exists, and with a single external fan blowing on it, that version ran cooler than the fanless copper one.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
+      "image": "https://cdn.mos.cms.futurecdn.net/fGAUFmh2c69KfXeYBqRJPM-2560-80.png",
+      "imageAlt": "Chengjue VC2300 DT-S fanless copper PC case"
+    },
+    {
+      "id": "2027-01-01-sapphire-third-party-cables",
+      "date": "2027-01-01",
+      "kind": "news",
+      "title": "Sapphire support raises warranty questions about other brands' power cables",
+      "summary": "A customer shared a reply from Sapphire support saying the company would deny a warranty claim if it found he had not used Sapphire's own cable.",
+      "body": "The customer had asked before connecting a Corsair power cable to his graphics card. Sapphire's description of its 9070 XT NITRO+ suggests that cables from a power supply with the matching connector are acceptable, but its EU warranty policy lets it refuse claims when unapproved accessories directly caused the problem. If you're unsure which cable to use, ask the manufacturer before connecting it.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356300/sapphire-warranty-may-not-cover-third-party-12v-2x6-cables",
+      "image": "https://www.techpowerup.com/img/FJ2zAF4wBiIc0GN0.jpg",
+      "imageAlt": "Image accompanying TechPowerUp's report on Sapphire graphics card warranty coverage"
+    },
+    {
+      "id": "2027-01-01-colorful-rtx5080-mini",
+      "date": "2027-01-01",
+      "kind": "news",
+      "title": "A smaller dual-fan RTX 5080 may be on the way",
+      "summary": "Colorful is reportedly working on a compact version of Nvidia's high-end GeForce RTX 5080, according to images reported by Videocardz.",
+      "body": "The company's earlier RTX 5070 and RTX 5060 Ti Mini OC cards have one fan each. The rumored RTX 5080 Mini would use two, which makes sense because the RTX 5080 uses more power. Its exact size, price, and release date are still unknown, though it could appear at CES 2027.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356302/colorful-preps-dual-fan-geforce-rtx-5080-mini",
+      "image": "https://www.techpowerup.com/img/INIQE6njEAuUJhFW.jpg",
+      "imageAlt": "Leaked image of Colorful's reported dual-fan GeForce RTX 5080 Mini"
+    },
+    {
+      "id": "2027-01-01-intel-arc-b580-linux",
+      "date": "2027-01-01",
+      "kind": "news",
+      "title": "Intel Arc B580 gaming on Linux got noticeably faster last year",
+      "summary": "Software updates made Intel's Arc B580 graphics card 55% faster on average in Linux tests comparing early new software with Ubuntu 25.10.",
+      "body": "The comparison, from Phoronix, used a pre-release Linux kernel and new graphics software. Cyberpunk 2077 ran 40% faster and Hitman 3 ran 44% faster than on Ubuntu 25.10, although not every game improved. These results are specific to Linux, so they don't mean the same gains apply to Windows PCs.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356295/intel-arc-b580-linux-driver-improvements-boosted-performance-by-55-in-2026",
+      "image": "https://www.techpowerup.com/img/1CqMW9AnDrdZfaKA.jpg",
+      "imageAlt": "Intel Arc B580 Linux performance report"
+    },
+    {
+      "id": "2027-01-01-deal-fractal-north-xl-white",
+      "date": "2027-01-01",
+      "kind": "deal",
+      "title": "Fractal Design North XL in white is $102.39 at Micro Center",
+      "summary": "Micro Center shows $102.39 for the white and oak Fractal Design North XL, a $97.60 reduction from the $199.99 original price.",
+      "body": "This large case comes with three 140mm fans and has a tinted tempered glass side panel. Because the North XL is a spacious case, measure the spot where your computer will sit before buying. This price is for in-store pickup only, so check with your local store that it has one.",
+      "sourceName": "Micro Center (in-store pickup)",
+      "sourceUrl": "https://www.microcenter.com/product/677280/fractal-design-north-xl-tempered-tinted-glass-eatx-mid-tower-computer-case-white-oak",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/case-fractal-northxl.webp",
+      "imageAlt": "White Fractal Design North XL PC case with wood front"
+    },
+    {
+      "id": "2027-01-01-deal-asrock-x870-pro-rs",
+      "date": "2027-01-01",
+      "kind": "deal",
+      "title": "ASRock X870 Pro RS WiFi motherboard sells for $179.99 on Amazon",
+      "summary": "Amazon lists this full-size motherboard for $179.99, sold by ASRock USA, compared with the $279.99 list price shown on the page.",
+      "body": "The X870 Pro RS WiFi works with AMD's AM5 processors and uses DDR5 memory. Amazon shows free delivery and the item in stock. Make sure the processor you choose uses the AM5 socket before ordering this board.",
+      "sourceName": "Amazon",
+      "sourceUrl": "https://www.amazon.com/dp/B0DGB9VXRY",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/mb-asrock-x870-pro-rs.webp",
+      "imageAlt": "ASRock X870 Pro RS WiFi ATX motherboard"
+    },
+    {
+      "id": "2027-01-01-tip-disable-startup-apps",
+      "date": "2027-01-01",
+      "kind": "tip",
+      "title": "Choose which apps start when you turn on your PC",
+      "summary": "Some programs launch automatically when you sign in to Windows, which can make startup slower and use memory in the background.",
+      "body": "In Windows 11, open Settings, select Apps, and then choose Startup. Turn off apps you don't need right away, such as game launchers or music players; you can still open them yourself later. Leave security software and anything you don't recognize alone, or look up its name first."
+    },
+    {
+      "id": "2027-01-01-shop-monitor-details",
+      "date": "2027-01-01",
+      "kind": "shop",
+      "title": "Let us know which monitor you already use",
+      "summary": "The model of your monitor tells us the screen resolution and refresh rate your new computer should be built around.",
+      "body": "You can usually find the model number on a label on the back of the monitor. If you plan to use two screens, or buy a new one soon, include that when we discuss your build. We'll keep your whole setup in mind when suggesting parts."
+    },
     {
       "id": "2026-12-31-pcgamer-hardware-awards",
       "date": "2026-12-31",
@@ -140,94 +228,6 @@
       "sourceUrl": "https://www.bhphotovideo.com/c/product/1726548-REG/samsung_mz_v9p2t0b_am_2tb_990_pro_pcie.html",
       "image": "https://productimages.microcenter.com/0660429_516120.jpg",
       "imageAlt": "Samsung 990 PRO 2TB M.2 SSD"
-    },
-    {
-      "id": "2026-12-30-deal-corsair-rm750e",
-      "date": "2026-12-30",
-      "kind": "deal",
-      "title": "Corsair RM750e 750W power supply ships for $89.99 from Micro Center",
-      "summary": "Micro Center has marked $25 off its original $114.99 price for this fully modular power supply.",
-      "body": "With a fully modular design, you connect only the cables your build needs, leaving fewer wires inside the case. The unit carries a Cybenetics Gold rating and supports the ATX 3.1 standard. Micro Center offers shipping for this model and says it usually ships within five to seven business days.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/689528/corsair-rme-series-rm750e-750-watt-cybenetics-gold-atx-fully-modular-power-supply-atx-31-compatible",
-      "image": "https://productimages.microcenter.com/0689528_790600.jpg",
-      "imageAlt": "Corsair RM750e 750W fully modular power supply"
-    },
-    {
-      "id": "2026-12-30-tip-set-monitor-refresh-rate",
-      "date": "2026-12-30",
-      "kind": "tip",
-      "title": "Make sure Windows is using your monitor's fastest refresh rate",
-      "summary": "A new high-refresh monitor may start out at a lower setting, even when you paid for smoother motion.",
-      "body": "In Windows 11, open Settings, then System, Display, and Advanced display. Select your monitor and choose the highest refresh rate available for the resolution you use. If the rate printed on the box is missing, try a different display cable or port, since some older cables and connections cannot carry the full signal."
-    },
-    {
-      "id": "2026-12-30-shop-move-files-before-delivery",
-      "date": "2026-12-30",
-      "kind": "shop",
-      "title": "Moving to a new PC? Tell us what you want to bring along",
-      "summary": "A short conversation before your build helps you decide how much storage you need for existing files and games.",
-      "body": "Before we settle on your parts list, let us know roughly how many photos, videos, documents, and games you have on your current computer. Keep a separate backup of anything important while you move your data. You can reach Custom PC Building at orders@custompcbuilding.com or (913) 730-5532."
-    },
-    {
-      "id": "2026-12-29-pc-makers-excess-inventory",
-      "date": "2026-12-29",
-      "kind": "news",
-      "title": "Major PC makers are sitting on a growing stock of computers",
-      "summary": "Asus, Acer, and MSI stocked up to avoid shortages, while high prices kept many shoppers away.",
-      "body": "According to TrendForce, the combined inventories of these three companies are nearly 140% higher than a year ago. Memory, storage, and graphics card costs have made new computers expensive, and many buyers are choosing to wait. The companies have already cut back on SSD orders, and TrendForce expects PC makers to look for simpler components to keep 2027 models more affordable.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs",
-      "image": "https://cdn.mos.cms.futurecdn.net/QvuzD2prAwEvyhMWMr7uGk-1920-80.jpg",
-      "imageAlt": "Asus V500 Mini Tower desktop computer"
-    },
-    {
-      "id": "2026-12-29-tokyo-vertical-gpu-memory",
-      "date": "2026-12-29",
-      "kind": "news",
-      "title": "Researchers arrange memory chips like books on a shelf",
-      "summary": "A University of Tokyo prototype aims to give graphics processors fast memory while using less power.",
-      "body": "The team built a working stack of 48 memory chips standing on their edges, although some chips in the prototype were dummy chips. Their analysis estimates that a stack could hold 84GB and use less than half the energy per bit transferred compared with similar high-speed memory. This is still research, so it is not something you will find in a gaming PC anytime soon.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
-      "image": "https://cdn.mos.cms.futurecdn.net/aDEAmVi3pcFRmSawYv6EWD-1920-80.jpg",
-      "imageAlt": "University of Tokyo research on stacked memory chips"
-    },
-    {
-      "id": "2026-12-29-cxmt-us-memory-restrictions",
-      "date": "2026-12-29",
-      "kind": "news",
-      "title": "US eases one restriction on a major Chinese memory maker",
-      "summary": "The change could open more channels for CXMT memory chips, but cheaper RAM is not expected right away.",
-      "body": "The US Department of Defense removed ChangXin Memory Technologies, or CXMT, from a list used to limit what Pentagon contractors can buy. A separate federal restriction remains in place until December 2027. CXMT makes chips used in DDR5 memory. Tom's Hardware reports that any extra supply is likely to offer only limited relief, and research firm IDC expects memory prices to stay high through most of 2028.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
-      "image": "https://cdn.mos.cms.futurecdn.net/mCdXyTsm8Cz4dqh4Ay597L-1920-80.jpg",
-      "imageAlt": "CXMT memory displayed at the 2026 World Manufacturing Conference"
-    },
-    {
-      "id": "2026-12-29-deal-gigabyte-rx9070xt-gaming-oc",
-      "date": "2026-12-29",
-      "kind": "deal",
-      "title": "Gigabyte Radeon RX 9070 XT GAMING OC drops to $969.99",
-      "summary": "Micro Center now lists this 16GB graphics card for $230 less than its $1,199.99 original price.",
-      "body": "This is a useful option for gaming at 1440p with high refresh rates, and it can also handle 4K. The card is 288 mm long, so make sure your case has enough room for it. Micro Center offers this price for in-store pickup only, with no shipping. Stock and prices may change. Custom PC Building does not sell individual parts; the link goes directly to the retailer.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/690004/gigabyte-amd-radeon-rx-9070-xt-gaming-overclocked-triple-fan-16gb-gddr6-pcie-50-graphics-card",
-      "image": "https://productimages.microcenter.com/0690004_799841.jpg",
-      "imageAlt": "Gigabyte GAMING OC Radeon RX 9070 XT graphics card"
-    },
-    {
-      "id": "2026-12-29-deal-samsung-990-evo-plus-4tb",
-      "date": "2026-12-29",
-      "kind": "deal",
-      "title": "Samsung 990 EVO Plus 4TB SSD listed for $699.99 at Micro Center",
-      "summary": "This roomy drive is $350 below Micro Center's $1,049.99 original price.",
-      "body": "With 4TB, you can keep a large collection of games, videos, and project files on one fast M.2 drive. It is available only through in-store pickup at Micro Center, so check availability before making the trip. The price shown is an estimate and can change without notice. Custom PC Building does not sell individual parts.",
-      "sourceName": "Micro Center",
-      "sourceUrl": "https://www.microcenter.com/product/686634/samsung-990-evo-plus-4tb-samsung-v-nand-tlc-nand-pcie-gen-4-x4-and-pcie-gen-5-x2-nvme-m2-internal-ssd",
-      "image": "https://productimages.microcenter.com/0686634_762948.jpg",
-      "imageAlt": "Samsung 990 EVO Plus 4TB M.2 solid state drive"
     }
   ]
 }

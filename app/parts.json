@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2027-01-01T13:06:30.171Z"
+    "generatedAt": "2027-01-02T13:04:13.156Z"
   },
   "categories": [
     {
@@ -2006,9 +2006,9 @@
         "workstation"
       ],
       "price": {
-        "current": 54.99,
+        "current": 35.9,
         "previous": 54.99,
-        "lastUpdated": "2026-12-21",
+        "lastUpdated": "2027-01-02",
         "history": [
           {
             "date": "2026-12-11",
@@ -2025,10 +2025,14 @@
           {
             "date": "2026-12-21",
             "price": 54.99
+          },
+          {
+            "date": "2027-01-02",
+            "price": 35.9
           }
         ],
-        "retailerUrl": "https://www.microcenter.com/product/704464/thermalright-phantom-spirit-120-se-cpu-air-cooler",
-        "retailer": "Micro Center (in-store pickup)"
+        "retailerUrl": "https://www.amazon.com/dp/B0BNDTJVPL",
+        "retailer": "Amazon"
       },
       "image": "images/cool-ps120se.webp",
       "sockets": [
@@ -4657,9 +4661,9 @@
         "workstation"
       ],
       "price": {
-        "current": 333.62,
-        "previous": 349.99,
-        "lastUpdated": "2026-12-30",
+        "current": 320.59,
+        "previous": 333.62,
+        "lastUpdated": "2027-01-02",
         "history": [
           {
             "date": "2026-12-21",
@@ -4668,6 +4672,10 @@
           {
             "date": "2026-12-30",
             "price": 333.62
+          },
+          {
+            "date": "2027-01-02",
+            "price": 320.59
           }
         ],
         "retailerUrl": "https://www.bhphotovideo.com/c/product/1606520-REG/samsung_mz_77e1t0b_am_1tb_870_evo_sata.html",
@@ -7298,9 +7306,9 @@
         "workstation"
       ],
       "price": {
-        "current": 1299.99,
-        "previous": 1258.99,
-        "lastUpdated": "2027-01-01",
+        "current": 1258.99,
+        "previous": 1299.99,
+        "lastUpdated": "2027-01-02",
         "history": [
           {
             "date": "2026-12-21",
@@ -7313,6 +7321,10 @@
           {
             "date": "2027-01-01",
             "price": 1299.99
+          },
+          {
+            "date": "2027-01-02",
+            "price": 1258.99
           }
         ],
         "retailerUrl": "https://www.microcenter.com/product/709094/asus-w890e-sage-pro-ws-se-intel-lga-4710-2-eeb-motherboard",

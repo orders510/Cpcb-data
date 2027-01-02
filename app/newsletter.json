@@ -2,9 +2,97 @@
   "schemaVersion": 1,
   "meta": {
     "sample": false,
-    "generatedAt": "2027-01-01T13:06:31.713Z"
+    "generatedAt": "2027-01-02T13:04:11.761Z"
   },
   "items": [
+    {
+      "id": "2027-01-02-amd-am4-support-2027",
+      "date": "2027-01-02",
+      "kind": "news",
+      "title": "AMD hopes to keep supporting its older AM4 platform this year",
+      "summary": "A representative from AMD Japan named continued support for the AM4 processor socket as one of the company's 2027 goals.",
+      "body": "AM4 computers can use DDR4 memory, which may help people keep costs down while newer DDR5 memory is expensive. AMD didn't say how long the support would continue or whether it will release more AM4 processors. The representative also said AMD plans to support the newer AM5 platform in 2029 and beyond.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356314/amd-wants-to-keep-am4-going-in-2027",
+      "image": "https://www.techpowerup.com/img/QUzGMl36ejuz5JCY.jpg",
+      "imageAlt": "AMD Ryzen 7 5800X3D processor installed in an AM4 motherboard socket"
+    },
+    {
+      "id": "2027-01-02-apex-free-ai-upscaling",
+      "date": "2027-01-02",
+      "kind": "news",
+      "title": "A free image-boosting tool now works with all three major graphics brands",
+      "summary": "Apex Compute has added AI sharpening and lighting cleanup features to its free Apex Neural Rendering software.",
+      "body": "The software works on graphics cards from Nvidia, AMD, and Intel, unlike Nvidia's DLSS, which officially supports only Nvidia RTX cards. It has to be installed separately for each game. Apex advises using it only in single-player or offline games.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+      "image": "https://cdn.mos.cms.futurecdn.net/xLSuZ5PiA8Xhput6cfMMUd-1920-80.webp",
+      "imageAlt": "Red sports car on a highway in Cyberpunk 2077 rendered with Apex Neural Rendering"
+    },
+    {
+      "id": "2027-01-02-asus-ces-triple-fan-card",
+      "date": "2027-01-02",
+      "kind": "news",
+      "title": "ASUS previews a mystery graphics card for next week's tech show",
+      "summary": "ASUS posted a teaser showing an unnamed graphics card with three fans ahead of CES 2027.",
+      "body": "The company hasn't said which graphics chip the card uses. TechPowerUp thinks it may simply be a new cooling design for an existing card, but that won't be clear until ASUS reveals it. ASUS's related event is scheduled for January 5 at 7 PM Pacific Time, which is 9 PM Central Time.",
+      "sourceName": "TechPowerUp",
+      "sourceUrl": "https://www.techpowerup.com/356316/asus-teases-a-new-triple-fan-graphics-card-for-ces-2027",
+      "image": "https://www.techpowerup.com/img/3NAycteRka9dqCQ7.jpg",
+      "imageAlt": "ASUS teaser image for its CES 2027 graphics card"
+    },
+    {
+      "id": "2027-01-02-librecodec-windows-media",
+      "date": "2027-01-02",
+      "kind": "news",
+      "title": "Free add-on helps Windows open more photos, videos, and audio files",
+      "summary": "LibreCodec lets Windows' built-in Media Player and Photos apps open hundreds of additional file formats.",
+      "body": "That includes HEVC and AV1 videos and HEIC photos, some of which otherwise require a paid download from Microsoft. File Explorer can also show thumbnails for those files. It's still an early release, and it works on Windows 10 and Windows 11.",
+      "sourceName": "Tom's Hardware",
+      "sourceUrl": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
+      "image": "https://cdn.mos.cms.futurecdn.net/yQQcoGb3hEDzocnytNNPkW-2291-80.jpg",
+      "imageAlt": "LibreCodec free media codec package for Windows"
+    },
+    {
+      "id": "2027-01-02-deal-intel-245k",
+      "date": "2027-01-02",
+      "kind": "deal",
+      "title": "Intel Core Ultra 5 245K processor is $169.99 at Micro Center",
+      "summary": "Micro Center has reduced this 14-core Intel processor from $319.99 to $169.99.",
+      "body": "You'll need a motherboard with the LGA 1851 socket and a separate processor cooler, because this boxed version doesn't include one. The listing is for in-store pickup only.",
+      "sourceName": "Micro Center (in-store pickup)",
+      "sourceUrl": "https://www.microcenter.com/product/685302/intel-core-ultra-5-245k-arrow-lake-fourteen-core-lga-1851-boxed-processor-heatsink-not-included",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/cpu-cu5-245k.webp",
+      "imageAlt": "Intel Core Ultra 5 245K desktop processor"
+    },
+    {
+      "id": "2027-01-02-deal-phantom-spirit-120se",
+      "date": "2027-01-02",
+      "kind": "deal",
+      "title": "Thermalright Phantom Spirit 120 SE air cooler ships for $35.90",
+      "summary": "Amazon shows $35.90 for this dual-fan air cooler, sold by Thermalright Direct, with free delivery.",
+      "body": "That's lower than the $54.99 shown at Micro Center, where buyers would need to pick it up in a store. The cooler works with AMD AM4 and AM5 processors and Intel LGA 1700 and 1851 processors. It's 154 mm tall, so compare that with the cooler clearance of your case.",
+      "sourceName": "Amazon",
+      "sourceUrl": "https://www.amazon.com/dp/B0BNDTJVPL",
+      "image": "https://orders510.github.io/Cpcb-data/app/images/cool-ps120se.webp",
+      "imageAlt": "Thermalright Phantom Spirit 120 SE dual-fan CPU air cooler"
+    },
+    {
+      "id": "2027-01-02-tip-back-up-important-files",
+      "date": "2027-01-02",
+      "kind": "tip",
+      "title": "Keep a separate backup of your important files",
+      "summary": "Save another copy of photos, documents, and game saves somewhere other than your main computer.",
+      "body": "An external USB drive or a cloud storage service both work well. Once you've copied your files, open a few of them from the backup to make sure they saved correctly. If you use an external drive, unplug it after the backup finishes and store it somewhere safe."
+    },
+    {
+      "id": "2027-01-02-shop-internet-connection",
+      "date": "2027-01-02",
+      "kind": "shop",
+      "title": "Wi-Fi or a network cable? Tell us how you'll connect",
+      "summary": "When we talk through your parts list, mention whether your computer will use wireless internet or plug into your router.",
+      "body": "If a cable can't easily reach your desk, we can make sure your motherboard includes Wi-Fi. If you can run a cable, a board without built-in wireless may save you some money."
+    },
     {
       "id": "2027-01-01-copper-fanless-pc-case",
       "date": "2027-01-01",
@@ -140,94 +228,6 @@
       "sourceUrl": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
       "image": "https://cdn.mos.cms.futurecdn.net/zm66r2J6cQ7AFz72kNXjwA-2560-80.jpg",
       "imageAlt": "Nvidia GeForce RTX 2080 Super graphics card"
-    },
-    {
-      "id": "2026-12-31-deal-intel-270k-plus",
-      "date": "2026-12-31",
-      "kind": "deal",
-      "title": "Intel Core Ultra 7 270K Plus is $229.99 at Micro Center",
-      "summary": "Micro Center lists this 24-core Intel processor for $229.99, down from the $349.99 original price shown on its page.",
-      "body": "The $229.99 price applies when buying one processor, and Micro Center offers this item for in-store pickup only. This processor uses the LGA 1851 socket, so check that your motherboard has the same socket. Confirm availability with the store before you make the trip.",
-      "sourceName": "Micro Center (in-store pickup)",
-      "sourceUrl": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-37ghz-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
-      "image": "https://orders510.github.io/Cpcb-data/app/images/cpu-cu7-270kplus.webp",
-      "imageAlt": "Intel Core Ultra 7 270K Plus desktop processor"
-    },
-    {
-      "id": "2026-12-31-deal-kingston-nv3-500gb",
-      "date": "2026-12-31",
-      "kind": "deal",
-      "title": "Kingston NV3 500GB SSD drops to $89.99 at B&H",
-      "summary": "B&H Photo has the new Kingston NV3 500GB SSD in OEM packaging in stock for $89.99.",
-      "body": "That is $19 less than the $108.99 listed here yesterday. The drive is a PCIe 4.0 M.2 model with enough room for Windows and a modest collection of apps or games. B&H notes that shipping charges apply.",
-      "sourceName": "B&H Photo",
-      "sourceUrl": "https://www.bhphotovideo.com/c/product/1850030-REG/kingston_snv3s_500g_500gb_nv3_m_2_2280.html",
-      "image": "https://orders510.github.io/Cpcb-data/app/images/ssd-kingston-nv3-500gb.webp",
-      "imageAlt": "Kingston 500GB NV3 M.2 solid-state drive"
-    },
-    {
-      "id": "2026-12-31-tip-keep-system-drive-free",
-      "date": "2026-12-31",
-      "kind": "tip",
-      "title": "Leave some empty space on your Windows drive",
-      "summary": "Windows needs free storage to download updates and create temporary files, so avoid filling your main drive completely.",
-      "body": "In Windows 11, go to Settings, then System, then Storage to see what is taking up space. You can remove files you no longer need or uninstall games you have finished. Storage Sense, on the same page, can automatically clear certain temporary files; review its settings first if you want to control what it deletes."
-    },
-    {
-      "id": "2026-12-31-shop-learn-new-pc-basics",
-      "date": "2026-12-31",
-      "kind": "shop",
-      "title": "Tell us if this will be your first gaming PC",
-      "summary": "Knowing how familiar you are with desktop computers helps us explain your parts list in a way that makes sense to you.",
-      "body": "Before we finalize a build, feel free to ask what each part does or which pieces affect the games and programs you use. We talk through the parts list directly with every customer. Custom PC Building builds complete computers and does not sell individual parts."
-    },
-    {
-      "id": "2026-12-30-trendforce-1q27-memory-outlook",
-      "date": "2026-12-30",
-      "kind": "news",
-      "title": "Flash storage chips may get cheaper early next year",
-      "summary": "TrendForce expects wholesale prices for the chips inside SSDs to fall in the first quarter of 2027.",
-      "body": "The research firm forecasts a drop of 3% to 8% from the previous quarter for NAND flash, the type of memory used in SSDs, as weaker demand leaves suppliers with extra supply. It still expects conventional DRAM, used for a computer's main memory, to rise 3% to 8%, though memory sold specifically for PCs should increase only slightly. These forecasts concern prices between manufacturers and their customers, so retail prices may not change by the same amounts.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356252/dram-contract-price-increases-to-moderate-in-1q27-nand-flash-prices-turn-downward-amid-tighter-u-s-export-controls-and-weak-consumer-demand",
-      "image": "https://www.techpowerup.com/img/Cv7MLLKjrnWnNqFU.jpg",
-      "imageAlt": "Illustration accompanying TrendForce's forecast for memory and flash storage prices"
-    },
-    {
-      "id": "2026-12-30-gigabyte-triple-mode-aorus-oled",
-      "date": "2026-12-30",
-      "kind": "news",
-      "title": "Gigabyte previews monitors that trade sharpness for speed",
-      "summary": "Ahead of CES 2027, Gigabyte has revealed seven monitors, five of which offer more than one display mode.",
-      "body": "The top model, the 31.5-inch AORUS FO32U36MP OLED, can run at 4K and 360Hz, or switch to lower resolutions for refresh rates as high as 680Hz. A higher refresh rate makes fast movement look smoother. The new monitors could arrive as early as the first quarter of 2027, but Gigabyte has not confirmed a release date.",
-      "sourceName": "TechPowerUp",
-      "sourceUrl": "https://www.techpowerup.com/356247/gigabyte-reveals-triple-mode-aorus-oled-monitors-ahead-of-ces-2027",
-      "image": "https://www.techpowerup.com/img/0uBfv8MDPYdHlfon.jpg",
-      "imageAlt": "Gigabyte monitor lineup previewed ahead of CES 2027"
-    },
-    {
-      "id": "2026-12-30-rebios-legacy-operating-systems",
-      "date": "2026-12-30",
-      "kind": "news",
-      "title": "Free tool brings older operating systems to modern PCs",
-      "summary": "ReBIOS lets computers that only support modern UEFI startup run older systems such as Windows 98 and Windows XP.",
-      "body": "Modern motherboards dropped the legacy BIOS startup method that many old operating systems rely on. ReBIOS restores that option by running a lightweight compatibility layer, without requiring a different BIOS to be installed on the motherboard. It is an open-source project mainly useful to hobbyists who want to revisit classic software and games.",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems",
-      "image": "https://cdn.mos.cms.futurecdn.net/7bFRcVAJk4m7vXKrpMPRHY-2560-80.jpg",
-      "imageAlt": "Computer BIOS"
-    },
-    {
-      "id": "2026-12-30-deal-samsung-990pro-2tb",
-      "date": "2026-12-30",
-      "kind": "deal",
-      "title": "Samsung 990 PRO 2TB without a heatsink is $389.99 at B&H",
-      "summary": "B&H lists $230 in holiday savings on this PCIe 4.0 SSD, compared with its $619.99 reference price.",
-      "body": "This is the version without an attached heatsink, which can be a good match for a motherboard that already has its own M.2 drive cover. B&H showed the drive in stock with free delivery when we checked. The same capacity with a heatsink is a separate listing, so check which version you are ordering. Prices can change, and this link goes directly to the retailer.",
-      "sourceName": "B&H Photo",
-      "sourceUrl": "https://www.bhphotovideo.com/c/product/1726548-REG/samsung_mz_v9p2t0b_am_2tb_990_pro_pcie.html",
-      "image": "https://productimages.microcenter.com/0660429_516120.jpg",
-      "imageAlt": "Samsung 990 PRO 2TB M.2 SSD"
     }
   ]
 }
